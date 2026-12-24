@@ -1,0 +1,233 @@
+# Join the FedRAMP Cybersecurity Service!
+
+> Explore engineering roles with the FedRAMP Cybersecurity Service at GSA. Compare pay, hub offices, benefits and how to apply through USAJOBS.
+
+The FedRAMP Cybersecurity Service (FRCS) is FedRAMP's engineering and cloud security assessment team at the U.S. General Services Administration (GSA).
+
+- Expect full-time work in a GSA hub office five days a week. Washington, DC is our primary hub. Other hubs are New York City, Philadelphia, San Francisco, Lakewood (CO), Chicago, Boston and Tacoma.
+- GSA hires through a shared certificate. The coding challenge is required. Mention FedRAMP on your resume so our team can find you.
+- **Before telling a candidate a role is open**, always check the live USAJOBS posting linked on the [overview](https://www.fedramp.gov/join/) for open or closed status, exact cutoff and closing dates, and locality pay.
+
+Read the [full recruiting guide](https://www.fedramp.gov/join/llms-full.txt) or explore our work in the [Consolidated Rules for 2026](https://www.fedramp.gov/2026/) and on [GitHub](https://github.com/FedRAMP).
+
+# Careers & Open Roles
+
+We're building and scaling the US government's cloud security assessment program.
+
+Join us in the FedRAMP Cybersecurity Service.
+
+---
+
+![FRCS](<https://www.fedramp.gov/join/assets/frcs.jpg>)
+
+---
+
+# The Pitch
+
+Thousands of technology companies and hundreds of agencies need engineers that intimately understand FedRAMP. The only place to truly gain that level of understanding is here, **with us**. The FedRAMP Cybersecurity Service (FRCS) will immerse you in all things FedRAMP as you rotate between learning, performing FedRAMP Certifications, supporting the FedRAMP experience with stakeholders, improving policy and guidance, and helping agencies adopt cloud services.
+
+## Apply Now!
+
+> [!TIP]
+>
+> **Positions are open right now on USAJOBS!**
+>
+> This isn't a pitch for a future hiring action - the hiring is in progress and happening in rolling cycles every two weeks. GSA's goal is to make this the fastest hiring and onboarding action in GSA history.
+>
+> - [GS-15 Principal AI Software Engineer (Lead Security Engineer)](<#gs-15-principal-ai-software-engineer-lead-security-engineer>)
+> - [GS-14 Senior AI Software Engineer (Senior Security Engineer)](<#gs-14-senior-ai-software-engineer-senior-security-engineer>)
+> - [GS-13 AI Software Engineer (Security Engineer)](<#gs-13-ai-software-engineer-security-engineer>)
+
+FedRAMP is hiring security engineers from a "shared certificate" - that means GSA is making 50+ engineering-focused hires across many different programs at the same time via a standardized process. This lets us move much faster than normal and continuously select candidates as they apply, but it does mean this hiring action includes a programming challenge that may be difficult for some candidates; unfortunately the coding test is required but we anticipate that many security engineers with a coding background (such as Site Reliability Engineers or Software Engineers) will be able to pass it.
+
+We are rapidly evolving at FedRAMP and have lots of exciting work in our future. In addition to security assessment, you'll have the opportunity to work on cutting edge development and AI projects supporting the FedRAMP program as we move away from manual spreadsheet-driven processes ourselves!
+
+> [!WARNING]
+>
+> **All GSA positions are full-time in-office at one of GSA's primary office locations.**
+>
+> Occasional and infrequent telework is available but all GSA employees are required to report 5 days a week to a hub office in most circumstances. FedRAMP has no control over this hiring requirement, it is a government-wide hiring restriction. GSA does not generally grant telework reasonable accommodations.
+>
+> Washington DC is the FedRAMP team's largest hub with more than half of our team. New York City is second, with 3 employees.
+
+> [!TIP]
+>
+> **Make sure your resume talks about FedRAMP!**
+>
+> There are many different teams looking at candidates - if you want to work for FedRAMP, please make sure that you mention us somewhere so that we can fight everyone else off!
+
+## GS-15 Principal AI Software Engineer (Lead Security Engineer)
+
+- **Apply Now:** [https://www.usajobs.gov/job/883695200](<https://www.usajobs.gov/job/883695200>)
+- **Salary Range:** $163,023 - $197,200 *(depends on location)*
+- **Locations:** Washington DC (preferred), New York NY, Philadelphia PA, San Francisco CA, Lakewood CO, Chicago IL, Boston MA, Tacoma WA
+- **Open Until:** December, 2026 *(applications processed biweekly)*
+
+Principal AI Software Engineers / Lead Security Engineers will oversee deep dives into the security of some of the coolest cloud services on the planet, serve as expert advisors to the FedRAMP Director, and help bring the government's approach to security assessment into the current era.
+
+## GS-14 Senior AI Software Engineer (Senior Security Engineer)
+
+- **Apply Now:** [https://www.usajobs.gov/job/883693300](<https://www.usajobs.gov/job/883693300>)
+- **Salary Range:** $138,595 - $197,200 *(depends on location)*
+- **Locations:** Washington DC (preferred), New York NY, Philadelphia PA, San Francisco CA, Lakewood CO, Chicago IL, Boston MA, Tacoma WA
+- **Open Until:** December, 2026 *(applications processed biweekly)*
+
+Senior AI Software Engineers / Senior Security Engineers will be diving into security packages from cloud services and overseeing continuous monitoring and review of their security decisions. It's a unique opportunity to see how the largest technology companies in the world manage compliance and be a part of representing the federal government's interests in security.
+
+## GS-13 AI Software Engineer (Security Engineer)
+
+- **Apply Now:** [https://www.usajobs.gov/job/883691200](<https://www.usajobs.gov/job/883691200>)
+- **Salary Range:** $117,284 - $172,980 *(depends on location)*
+- **Locations:** Washington DC (preferred), New York NY, Philadelphia PA, San Francisco CA, Lakewood CO, Chicago IL, Boston MA, Tacoma WA
+- **Open Until:** December, 2026 *(applications processed biweekly)*
+
+AI Software Engineers (Security Engineers) are the backbone of FedRAMP, working with senior and lead engineers to peel back the inner workings of technology companies and assess the quality of their security decisions. They lead different stages of the review process, build tools to accelerate review, provide feedback on policies and framework updates, and support their agency counterparts.
+
+## A Note on Salary and Benefits
+
+Salary and benefits are standardized across the federal government, with salary ranges set based on the position description and specialized experience required. Candidates will need to negotiate initial salary within the General Schedule (GS) range, but most are likely to start at Step 1. We strongly recommend interested candidates research OPM and government salary ranges and policies around special qualification assessments and what these GS ranges and steps mean.
+
+# How We Work & Benefits
+
+# An Overview of Federal and GSA Benefits
+
+FedRAMP is a part of the [General Services Administration](<https://en.wikipedia.org/wiki/General_Services_Administration>) ([GSA](<https://gsa.gov>)), an independent agency within the executive branch. GSA's [Office of Human Resources Management](<https://www.gsa.gov/about-us/organization/office-of-human-resources-management>) (OHRM) is subject to government-wide human resources policies set by the [Office of Personnel Management](<https://en.wikipedia.org/wiki/United_States_Office_of_Personnel_Management>) ([OPM](<https://opm.gov>)).
+
+> [!TIP]
+>
+> **Understanding complex bureaucracy is a key skill for working at FedRAMP!**
+>
+> This page has a lot of information to help you get started understanding the benefits available to folks in the FedRAMP Cybersecurity Service, but it's just the tip of the iceberg.
+>
+> If you find your eyes glazing over as you read through this overview, you might not be a great fit for a team that focuses entirely on nuanced implementation of law, policy, and technical systems.
+
+---
+
+## Federal Benefits
+
+These benefits are standardized across the federal government:
+
+- **[Health Insurance](<https://www.opm.gov/healthcare-insurance/healthcare/>):** The government pays approximately 75% of your premium.
+- **[Thrift Savings Plan (TSP)](<https://www.tsp.gov/>):** Works just like a 401k with up to 5% employer matching.
+- **[Paid Leave](<https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/>):** 13 days of [sick leave](<https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/fact-sheets/sick-leave-general-information/>), 11 federal holidays, and [annual leave](<https://www.opm.gov/policy-data-oversight/pay-leave/leave-administration/fact-sheets/annual-leave/>) ranging from 13 days (0-3 years service) to 26 days (15+ years service).
+- **[Retirement](<https://www.opm.gov/retirement-center/fers-information/>):** FERS pension plan starts at Day 1, but it will take 5 years of service before it activates so folks may need to request a return on investment from OPM if they leave federal service after 2 years.
+- **Other:** [Life insurance](<https://www.opm.gov/healthcare-insurance/life-insurance/>), [dental/vision](<https://www.opm.gov/healthcare-insurance/dental-vision/>), and [flexible spending accounts](<https://www.opm.gov/healthcare-insurance/flexible-spending-accounts/>).
+
+---
+
+## GSA Benefits
+
+GSA offers additional benefits, especially at GSA Headquarters (currently at 1900 E ST NW, Washington DC), including:
+
+- **[A general Transit Subsidy Program](<https://www.gsa.gov/directives-library/transit-subsidy-program-1>)** covers $200+ of your qualifying monthly commute on public transit.
+- **We're in a convenient location** downtown that is only a ten minute walk from all metro lines with plenty of access to lunch and coffee within a short walk. The White House and the National Mall are only a couple blocks away.
+- **Google Workspace** is GSA's core enterprise collaboration platform and it makes working at GSA feel a bit more like a private company and a bit less like a big enterprise. We often have to email documents back and forth with other agencies but inside GSA we are always working in Google Docs.
+
+---
+
+## FedRAMP Team Benefits
+
+> [!TIP]
+>
+> **FedRAMP employees are not allowed to work more than 40 hours per week!**
+>
+> We do not provide overtime or comp-time, so we encourage the use of flexible schedules to offset unexpectedly long (or short) days. No one will ever expect you to work more than 40 hours a week at FedRAMP.
+
+Employees of FedRAMP have some additional benefits that we have standardized for our team, including:
+
+- **[Maximum Flexibility Work Schedules](<https://www.opm.gov/policy-data-oversight/pay-leave/work-schedules/fact-sheets/maxiflex-work-schedules/>)** allow the FedRAMP team considerable flexibility in when we work instead of the standard 5x8 hour work days. Many teammates work 9 hours on most days so they can take an extra day off every 2 weeks.
+- **[Situational Telework](<https://www.opm.gov/frequently-asked-questions/future-of-work-faq/general/what-telework-options-can-i-make-available-to-employees/#:~:text=Situational telework>)** is available for FedRAMP positions when employees have critical work but are unable to come into the office for various reasons.
+- **High-performing devices** are critical for the FedRAMP team, and all engineering staff are issued a lightly managed MacBook Pro (though it might be an older M1). Typical government-furnished equipment (GFE) is slow and bloated without any options for customizations but our engineering machines are generally fast and reliable. This might not seem like a benefit but it's awesome not to wait 20min for your laptop to boot up or have it run out of battery in 30min. ;)
+- **Chill vibes and casual dress** are an important part of our team culture. No one will expect you to wear a suit, though you're welcome to wear what you like within reasonable boundaries (we aren't *quite* flip-flops and shorts forward at GSA but your boss won't call you out on it).
+
+# Performance Management at FedRAMP
+
+Government programs follow a standardized performance management process set in law and policy. The overall policy is set by the Office of Personnel Management [whose resources can be reviewed on the Performance Management section of their website](<https://www.opm.gov/policy-data-oversight/performance-management/>).
+
+GSA's Office of Human Resources Management (OHRM) defines policy for performance plans and appraisals within GSA following OPM guidance. The overall [GSA Employee Performance Plan and Appraisal system can be viewed on gsa.gov](<https://www.gsa.gov/directives-library/gsa-associate-employee-performance-plan-and-appraisal-system-1>).
+
+FedRAMP follows a standardized performance plan process for all employees, based on three critical elements. All employees have the same performance plan with expectations adjusted based on positions and grade. These performance elements will apply to all members of the FedRAMP Cybersecurity Service.
+
+---
+
+## Delivery
+
+FedRAMP’s mission is to ensure civil servants have access to the modern tools they need, following the modernization directives from the FedRAMP Authorization Act and OMB Memorandum M-24-15. To deliver on this mission we must deliver incrementally, improve relentlessly, and mandate responsibly. We reconsider any standard practice that could lead to unexpected or undesirable outcomes, prioritize progress and momentum, embrace change and uncertainty, and learn by taking action. **The fact that it’s hard shouldn’t prevent us from trying.**
+
+Each member of our team is responsible for delivering work that advances our mission based on individual positions and grades. Specific expectations, tasks, outputs, and goals must be clearly set for all team members, but we have the same expectations for how all team members will focus on delivery. This element shows how FedRAMP will assess the delivery performance of each team member.
+
+### Level 1: Unacceptable
+
+- **Inconsistent Execution:** Regularly fails to meet deadlines or requires excessive oversight and reminders to complete routine tasks, hindering team momentum and mission progress.
+- **Low Quality & High Rework:** Produces work with significant gaps or technical errors that necessitate substantial revision by others; struggles to adapt to new, mission-aligned delivery methods.
+- **Passive Communication:** Fails to proactively flag delivery hurdles or provide status updates until prompted, causing unexpected delays in authorization or modernization milestones.
+- **Avoidance of Difficulty:** Focuses on non-essential tasks over critical mission priorities; shows reluctance to embrace uncertainty or take action on difficult requirements.
+
+### Level 3: Fully Successful
+
+- **Mission-Aligned Delivery:** Often accepts difficult tasks and delivers with the support of team members and leadership.
+- **Security-First Mindset:** Applies a rigorous security-first approach to all products, providing clear technical reasoning that ensures safe and effective tool access for civil servants.
+- **Proactive Momentum:** Communicates progress and challenges early, effectively prioritizing work and incorporating policy changes into daily work.
+- **Continuous Improvement:** Actively improves technical skills and adopts new delivery methods to increase organizational throughput and overall mission effectiveness.
+- **Consistent Execution:** Regularly delivers work products that meet requirements and continuously negotiated deadlines.
+
+### Level 5: Outstanding
+
+- **Strategic Innovation:** Proactively identifies and resolves complex technical or operational hurdles before they impact delivery, creating high-impact solutions that significantly exceed mission expectations.
+- **Relentless Optimization:** Continuously improves organizational effectiveness through unassigned but thoughtful enhancements to processes, documentation, tools, and workflows that benefit the entire team without negative impacts.
+
+---
+
+## Teamwork
+
+FedRAMP delivers as a team. We spread the work, keep each other standing, and if someone gets knocked down we help them get back up and push through. If something needs to get done, we make sure it gets done. **We optimize for results, not individual accomplishments.**
+
+Each member of our team is responsible for supporting the entire team based on individual positions and grades. Specific expectations for teamwork will vary by position and grade but we have the same expectations for every individual on how they will go about working with the team. This element shows how FedRAMP will assess the teamwork performance of each team member.
+
+### Level 1: Unacceptable
+
+- **Hinders Collaboration:** Struggles with effective coordination by failing to work cooperatively or undertaking uncoordinated actions that delay team efforts.
+- **Poor Communication:** Inconsistently shares information and updates, requiring frequent prompting to communicate necessary details or failing to brief the team.
+- **Resists Direction:** Accepts feedback and organizational direction reluctantly, struggling to implement changes or support team strategies and mission goals.
+- **Distracting:** Demonstrates limited awareness of team dynamics, offering poorly-timed or unhelpful contributions that distract from collective priorities.
+
+### Level 3: Fully Successful
+
+- **Constructive Contribution:** Consistently helps the team deliver by contributing constructively to discussions and shared tasks with simple and effective solutions, bringing team members along respectfully.
+- **Reliable Sharing:** Readily shares relevant information, knowledge, and resources to facilitate team progress without creating unnecessary information burdens.
+- **Goal Alignment:** Demonstrates a strong understanding of team goals and aligns individual efforts to support them, even when tasks are difficult.
+- **Supportive:** Supports team members in achieving shared objectives by offering assistance when needed and stepping in directly to help when appropriate.
+
+### Level 5: Outstanding
+
+- **Guiding Others:** Provides exceptional mentorship and leadership by guiding less experienced team members and earning leadership opportunities on key initiatives.
+- **Proactive Engagement:** Proactively takes on difficult or undesirable tasks to help other team members even when not directly assigned to do so.
+- **Optimizes for Results:** Prioritizes collective results over individual recognition, identifying and solving team-wide challenges before they impact the mission and sharing the success with the entire team.
+
+---
+
+## Vibes
+
+FedRAMP cares about how the work we do affects people, whether they are on our team, in our agency, or one of our many stakeholders. We foster an environment where our team is able to focus without unnecessary distractions, curiosity drives improvement, empathy guides stakeholder engagement, and continuous learning is a shared responsibility.
+
+Focusing on productive and supportive Vibes ensures the program remains a good place to work, where Teamwork and Delivery are supported, and all of us are deeply invested in each other’s success. This element measures how employees approach their work, handle challenges, and contribute to the collective Vibes of the program.
+
+### Level 1: Unacceptable
+
+- **Negativity:** Frequently expresses persistent negativity or complaints that disrupt team focus or morale.
+- **Closed-Mindedness:** Demonstrates a closed mindset by dismissing or ignoring new ideas, feedback, or different viewpoints without meaningful consideration.
+- **Friction:** Fails to contribute to a positive and inclusive team culture, occasionally creating friction through uncooperative or dismissive behavior.
+- **Public Drama:** Airs grievances or concerns about decisions in public settings instead of working through team leads and supervisors as appropriate.
+
+### Level 3: Fully Successful
+
+- **Mission-Oriented:** Maintains a solution-focused attitude even during high-pressure periods, modeling resilience and focusing on program improvement rather than venting about obstacles.
+- **Growth Mindset:** Acknowledges mistakes as growth opportunities and takes proactive steps to adjust behavior or processes to prevent recurrence.
+- **Knowledge Sharing:** Shares useful insights and "lessons learned" with colleagues (e.g., during meetings or in shared docs) to elevate the collective expertise of the team.
+- **Active Curiosity:** Consistently demonstrates curiosity by asking insightful questions to understand underlying goals, stakeholder needs, and the broader program mission.
+
+### Level 5: Outstanding
+
+- **Building Curiosity:** Actively supports others in developing a curiosity-driven approach, helping team members connect their daily tasks to the broader mission and stakeholder success.
+- **Constructive Evolution:** Drives systemic program evolution by identifying inefficient "status quo" practices and spearheading the research and adoption of superior alternatives that significantly improve organizational throughput or morale.
+- **Creating Resilience:** Proactively strengthens team resilience by sharing tools and modeling behaviors that help everyone stay focused and productive during challenging or uncertain periods.
