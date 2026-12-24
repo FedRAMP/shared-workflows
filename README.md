@@ -33,6 +33,12 @@ site's custom script. Both Pages builds and production imports verify that
 under `[project.theme]`, keep their customizations in `overrides/main.html`,
 and remove the old return link from `nav`. The copy exists only on the runner.
 
+The Documentation menu follows the build's `site_url`. On `preview.fedramp.gov`,
+it links to each site's GitHub Pages repository path. Production imports link
+to the paths on `www.fedramp.gov`. When the paths differ, pass the preview path
+as the second argument to `fedramp_docs_url` in the header. The logo, Community
+& Updates, FedRAMP 20x, and Marketplace always link to production.
+
 Release the header change through the usual `v1` process. Pages sites pick it up
 on their next publish. Run the fedramp.gov import to refresh production sites
 even when their own repositories have no new commits.

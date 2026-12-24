@@ -253,6 +253,15 @@
   }
 </style>
 
+{# GitHub Pages serves previews at the repository path, which can differ from production. #}
+{% macro fedramp_docs_url(path, preview_path="") -%}
+  {%- if config.site_url and config.site_url is startingwith("https://preview.fedramp.gov/") -%}
+    https://preview.fedramp.gov/{{ preview_path or path }}/
+  {%- else -%}
+    https://www.fedramp.gov/{{ path }}/
+  {%- endif -%}
+{%- endmacro %}
+
 <nav class="fedramp-nav" aria-label="FedRAMP.gov">
   <div class="fedramp-nav__inner md-grid">
     <div class="fedramp-nav__brand">
@@ -278,10 +287,10 @@
       <details name="fedramp-nav">
         <summary>Documentation</summary>
         <div class="fedramp-nav__panel">
-          <a href="https://www.fedramp.gov/2026/">Consolidated Rules for 2026</a>
-          <a href="https://www.fedramp.gov/legacy/">Legacy Rev5 Documentation Reference</a>
-          <a href="https://www.fedramp.gov/vdr-migration/">VDR/VER Migration Resources</a>
-          <a href="https://www.fedramp.gov/20x/phase4/">20x Phase 4 Initiatives</a>
+          <a href="{{ fedramp_docs_url('2026') }}">Consolidated Rules for 2026</a>
+          <a href="{{ fedramp_docs_url('legacy', 'docs-legacy') }}">Legacy Rev5 Documentation Reference</a>
+          <a href="{{ fedramp_docs_url('vdr-migration') }}">VDR/VER Migration Resources</a>
+          <a href="{{ fedramp_docs_url('20x/phase4', 'phase4') }}">20x Phase 4 Initiatives</a>
         </div>
       </details>
       <a href="https://www.fedramp.gov/20x/">FedRAMP 20x</a>
