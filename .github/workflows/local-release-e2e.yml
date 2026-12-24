@@ -120,9 +120,9 @@ jobs:
           ref: ${{ github.sha }}
           fetch-depth: 0
       - name: Set Up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.13'
+          python-version-file: .python-version
       - name: Restore Pipeline State
         uses: actions/download-artifact@v6
         with:
@@ -172,9 +172,9 @@ jobs:
           ref: ${{ github.sha }}
           fetch-depth: 0
       - name: Set Up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.13'
+          python-version-file: .python-version
       - name: Restore Pipeline State
         uses: actions/download-artifact@v6
         with:
@@ -224,9 +224,9 @@ jobs:
           ref: ${{ github.sha }}
           fetch-depth: 0
       - name: Set Up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.13'
+          python-version-file: .python-version
       - name: Restore Pipeline State
         uses: actions/download-artifact@v6
         with:
@@ -261,9 +261,9 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
       - name: Set Up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.13'
+          python-version-file: .python-version
       - name: Clean Test Resources
         env:
           GH_TOKEN: ${{ github.token }}
@@ -289,9 +289,9 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
       - name: Set Up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
-          python-version: '3.13'
+          python-version-file: .python-version
       - name: Restore Verified State
         uses: actions/download-artifact@v6
         with:

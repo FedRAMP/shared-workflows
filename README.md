@@ -330,6 +330,18 @@ intact. Consumers pinned to a version or SHA keep their original implementation.
 Consumers using `@v1` pick up a promotion or rollback on their next fresh workflow
 run. Moving a tag does not itself run workflows in consuming repositories.
 
+### Workflow tool versions
+
+All jobs that run Python use this repository's [`.python-version`](.python-version).
+The shared builder pins optional Bun in [`build-zensical-artifact.yml`](.github/workflows/build-zensical-artifact.yml)
+and installs Zensical from the hashed requirements. After changing the Python
+pin or [`requirements.in`](requirements.in), regenerate the Linux lock with
+
+```bash
+uv pip compile requirements.in --python-version "$(cat .python-version)" \
+  --python-platform x86_64-manylinux_2_17 --generate-hashes --output-file requirements.txt
+```
+
 ### Local quick checks
 
 GitHub jobs explicitly use `ubuntu-26.04`. Artifact transfers use

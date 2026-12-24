@@ -5,9 +5,9 @@ runs:
   steps:
     - name: Set Up Python
       id: python
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
       with:
-        python-version: '3.13'
+        python-version-file: .python-version
     - name: Install Workflow Linter
       id: linter
       shell: bash
@@ -33,6 +33,7 @@ runs:
       shell: bash
       env:
         PYTHON_RESULT: ${{ steps.python.outcome }}
+        PYTHON_VERSION: ${{ steps.python.outputs.python-version }}
         LINTER_RESULT: ${{ steps.linter.outcome }}
         CONTRACT_RESULT: ${{ steps.contracts.outcome }}
         TEST_RESULT: ${{ steps.tests.outcome }}
@@ -42,7 +43,7 @@ runs:
           echo
           echo '| Check | What it checked | Result |'
           echo '| --- | --- | --- |'
-          printf '| Python setup | Python 3.13 is available for validation and tests. | %s |\n' "$PYTHON_RESULT"
+          printf '| Python setup | Python %s for validation and tests. | %s |\n' "${PYTHON_VERSION:-unavailable}" "$PYTHON_RESULT"
           printf '| Workflow linter setup | The pinned actionlint download matches its expected checksum. | %s |\n' "$LINTER_RESULT"
           printf '| Workflow and script validation | Workflow syntax, reusable workflow inputs, permission boundaries, release/test safeguards, and Python and shell syntax. | %s |\n' "$CONTRACT_RESULT"
           printf '| Offline regression tests | Import source detection, archive handling, PR scope, release gates, tag promotion/retries, cleanup, and forced full-test builds using local fixtures and mocked GitHub calls. | %s |\n' "$TEST_RESULT"
