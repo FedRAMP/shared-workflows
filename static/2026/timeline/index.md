@@ -1,0 +1,23 @@
+# Important Dates for the Consolidated Rules for 2026
+
+| Date | Milestone | Explanation |
+| :--- | :--- | :--- |
+| July 4, 2026 | Optional Early Adoption | All stakeholders should begin incrementally adopting or transitioning to the Consolidated Rules for 2026. |
+| July 6, 2026 | Initial Implementation FedRAMP Marketplace Listings open | FedRAMP will begin allowing cloud service providers in the [Initial Implementation Phase](<https://www.fedramp.gov/2026/providers/implement/marketplace>) to be listed on the FedRAMP Marketplace following the Initial Implementation Rules. |
+| July 28, 2026 | **FedRAMP Ready goes Legacy** | No FedRAMP Ready submissions will be accepted after this date; providers should seek FedRAMP 20x Class A Certification instead. |
+| August 3, 2026 | FedRAMP Class A pipeline opens | FedRAMP will begin accepting applications for FedRAMP 20x Class A Certifications. |
+| August 31, 2026 | FedRAMP 20x Class B & C pipeline opens | FedRAMP will begin accepting applications for FedRAMP 20x Class B and C Certifications. |
+| January 1, 2027 | Mandatory Adoption | The Consolidated Rules for 2026 take mandatory effect for all stakeholders, subject to specific overall applicability and effective dates within certain areas. Over the next year, all cloud service providers are required to follow these rules to maintain FedRAMP Certification. |
+| June 11, 2027 | **End of New Rev5 Certifications** | FedRAMP will no longer accept applications for new FedRAMP Rev5 Certifications. |
+
+## Rev5-Specific Deadlines for Cloud Service Providers
+
+The Cloud Service Provider's section of this site has a breakdown of Rev5-specific deadlines for each ruleset to help providers with an active FedRAMP Rev5 Certification plan their migration to the Consolidated Rules for 2026.
+
+[Rev5-Specific Deadlines](<https://www.fedramp.gov/2026/providers/updating/deadlines/rev5/index.md>)
+
+## 20x-Specific Deadlines for Cloud Service Providers
+
+The Cloud Service Provider's section of this site has a breakdown of 20x-specific deadlines for each ruleset to help providers with a pilot FedRAMP 20x Certification plan their migration to the Consolidated Rules for 2026.
+
+[20x-Specific Deadlines](<https://www.fedramp.gov/2026/providers/updating/deadlines/20x/index.md>)
