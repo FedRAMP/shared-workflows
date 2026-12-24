@@ -1,0 +1,61 @@
+# FedRAMP 20x Phase 4
+
+> FedRAMP 20x Phase 4 (2026–2027) covers Class D (High), Agency Cloud Use (CAMF) and A-130 Class G pilots, self-hosted and hybrid-hosted rules, and Rev5 closeout.
+
+For commercial cloud service providers, see the 2027 Class D pilot, rules in development for self-hosted and hybrid-hosted services, and Rev5 Program Closeout. The Agency Cloud Use (CAMF) and A-130 Class G pilots are government-only.
+
+FedRAMP expects to formalize most new pilot rules in CR27, starting with CR27.v01. For currently binding CR26 requirements, use the [Consolidated Rules for 2026 source guide](https://www.fedramp.gov/2026/sources/).
+
+Read the Phase 4 sources guide for agents in [Markdown](https://www.fedramp.gov/20x/phase4/sources/index.md) or [HTML](https://www.fedramp.gov/20x/phase4/sources/), or [search all Phase 4 pages in one file](https://www.fedramp.gov/20x/phase4/llms-full.txt).
+
+## Overview & Updates
+
+- [Phase 4 Overview and Initiatives](<https://www.fedramp.gov/20x/phase4/index.md>): Phase 4 dates and the five initiatives for providers and agencies.
+- [Phase 4 Changelog](<https://www.fedramp.gov/20x/phase4/changelog/index.md>): Dated site updates and the changelog RSS feed.
+- [Phase 4 Sources for Agents](<https://www.fedramp.gov/20x/phase4/sources/index.md>): How to cite published Markdown and distinguish pilot guidance from binding CR26 rules.
+
+## 20x Class D (High) Cloud-Hosted Pilot
+
+- [20x Class D (High) Cloud-Hosted Pilot](<https://www.fedramp.gov/20x/phase4/d/index.md>): How the pilot tests continuous assurance for High impact cloud services.
+- [20x Class D Pilot Schedule](<https://www.fedramp.gov/20x/phase4/d/schedule/index.md>): Tentative dates for proposals, package reviews and demonstrations.
+- [20x Class D Pilot Participation](<https://www.fedramp.gov/20x/phase4/d/participation/index.md>): Class C application criteria, commitments and how to present a pilot proposal.
+- [20x Class D Pilot Participants](<https://www.fedramp.gov/20x/phase4/d/who/index.md>): How FedRAMP selects participants and when to expect the list.
+- [20x Class D Pilot Rules](<https://www.fedramp.gov/20x/phase4/d/rules/index.md>): Rules are pending. See NTC-0023 for anticipated changes.
+- [20x Class D Pilot RFCs and Notices](<https://www.fedramp.gov/20x/phase4/d/rfcs/index.md>): Proposals and notices on development tracks and Class D requirements.
+
+## 20x Self-Hosted & Hybrid-Hosted Rules
+
+- [20x Self-Hosted and Hybrid-Hosted Rules Development](<https://www.fedramp.gov/20x/phase4/self-hosted/index.md>): How FedRAMP is developing criteria for services that operate their own infrastructure.
+- [Background on 20x Self-Hosted and Hybrid-Hosted Rules](<https://www.fedramp.gov/20x/phase4/self-hosted/background/index.md>): Why FedRAMP is exploring reuse of existing datacenter certifications.
+- [20x Self-Hosted and Hybrid-Hosted Rules Schedule](<https://www.fedramp.gov/20x/phase4/self-hosted/schedule/index.md>): Planned comment periods, industry discussions and CR27 milestones.
+- [20x Self-Hosted and Hybrid-Hosted Rules Participation](<https://www.fedramp.gov/20x/phase4/self-hosted/participation/index.md>): How providers and assessors can contribute through public comments.
+- [20x Self-Hosted and Hybrid-Hosted RFCs and Notices](<https://www.fedramp.gov/20x/phase4/self-hosted/rfcs/index.md>): The proposed development tracks and the FedRAMP Board’s recommendations.
+
+## Rev5 Program Closeout
+
+- [Rev5 Program Closeout](<https://www.fedramp.gov/20x/phase4/rev5/index.md>): Compare four eligibility paths and deadlines for new Rev5 applications.
+- [Rev5 Lost Sponsor (Cohort 2)](<https://www.fedramp.gov/20x/phase4/rev5/lost-sponsor/index.md>): Cohort 2 eligibility, pre-application and proof of lost or planned sponsorship.
+- [Rev5 Ready Conversion (Cohort 2)](<https://www.fedramp.gov/20x/phase4/rev5/ready/index.md>): How Cohort 2 applicants can use FedRAMP Ready work to pursue Class B or C.
+- [Rev5 Li-SaaS Conversion](<https://www.fedramp.gov/20x/phase4/rev5/li-saas/index.md>): Class B or C conversion criteria and assessment options for Li-SaaS providers.
+- [Rev5 Endgame Certification](<https://www.fedramp.gov/20x/phase4/rev5/endgame/index.md>): When a provider can transfer a late-stage agency review to FedRAMP.
+
+## Agency Cloud Use / CAMF Pilot (Government-Only)
+
+- [Agency Cloud Use Pilot (CAMF)](<https://www.fedramp.gov/20x/phase4/use/index.md>): How agencies can test CAMF when adopting 20x or Rev5 cloud services.
+- [Agency Cloud Use Pilot Schedule (CAMF)](<https://www.fedramp.gov/20x/phase4/use/schedule/index.md>): Planned dates for agency preparation, authorization support and feedback.
+- [Agency Cloud Use Pilot Participation (CAMF)](<https://www.fedramp.gov/20x/phase4/use/participation/index.md>): Sponsorship, staffing, service selection and application steps for agencies.
+- [CAMF Pilot Rotational Training](<https://www.fedramp.gov/20x/phase4/use/rotations/index.md>): Experience, time commitments and how to request a reimbursable detail.
+- [CAMF Pilot Agency Participants](<https://www.fedramp.gov/20x/phase4/use/who/index.md>): The list of participating agencies is pending until January 2027.
+- [Cloud Authorization Management Framework (CAMF) Pilot Edition](<https://www.fedramp.gov/20x/phase4/use/framework/index.md>): The pilot edition of CAMF, including authorization steps and shared responsibilities.
+- [CAMF Pilot Supplemental Materials](<https://www.fedramp.gov/20x/phase4/use/framework/supplemental/index.md>): Proposed templates and worksheets still under review.
+- [CAMF Pilot Edition PDF](<https://www.fedramp.gov/20x/phase4/use/framework/pdf/index.md>): Download the pilot PDF and check its version and expiration date.
+
+## A-130 Class G Pilot (Government-Only)
+
+- [A-130 Class G Pilot for Agency-Provided Offerings](<https://www.fedramp.gov/20x/phase4/g/index.md>): Pilot overview and offline guide for agencies providing shared cloud services.
+- [A-130 Class G Pilot Background](<https://www.fedramp.gov/20x/phase4/g/background/index.md>): How Class G uses an agency’s existing authorization and records impact levels.
+- [A-130 Class G Pilot Schedule](<https://www.fedramp.gov/20x/phase4/g/schedule/index.md>): Dates for developing and submitting Class G certification packages.
+- [A-130 Class G Pilot Participation](<https://www.fedramp.gov/20x/phase4/g/participation/index.md>): Eligibility criteria and how system owners can contact FedRAMP to join.
+- [A-130 Class G Pilot Participants](<https://www.fedramp.gov/20x/phase4/g/who/index.md>): Confirmed agency providers and links to their Marketplace offerings.
+- [A-130 Class G Pilot Rules for Agency-Provided Offerings](<https://www.fedramp.gov/20x/phase4/g/rules/index.md>): Agency-Provided Offerings rules for the Class G pilot.
+- [A-130 Class G Pilot RFCs and Notices](<https://www.fedramp.gov/20x/phase4/g/rfcs/index.md>): The Offerings By Government proposal, its outcome and the pilot announcement.

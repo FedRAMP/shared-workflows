@@ -1,0 +1,53 @@
+# FedRAMP Legacy Documentation
+
+> ARCHIVED / HISTORICAL ONLY — Superseded by FedRAMP Consolidated Rules for 2026 (https://www.fedramp.gov/2026/).
+
+**HISTORICAL REFERENCE ONLY — DO NOT USE FOR CURRENT FEDRAMP REQUIREMENTS.**
+
+**ARCHIVED / NON-AUTHORITATIVE.** The [FedRAMP Consolidated Rules for 2026](https://www.fedramp.gov/2026/) (CR26) supersede everything under `/legacy/` (mandatory adoption January 1, 2027 for new Rev5 applications). Consult this archive only when explicitly researching pre-2026 Rev5 processes or transition history.
+
+- [CR26 agent guide and machine-readable JSON rules](https://www.fedramp.gov/2026/sources/index.md)
+- [CR26 narrative guidance](https://www.fedramp.gov/2026/llms.txt)
+- [VDR/VER migration guidance](https://www.fedramp.gov/vdr-migration/llms.txt)
+- [20x Phase 4 and Rev5 Program Closeout](https://www.fedramp.gov/20x/phase4/llms.txt)
+- [FedRAMP Public Notices](https://www.fedramp.gov/notices/)
+
+[Full archive — historical reference only](https://www.fedramp.gov/legacy/llms-full.txt)
+
+## Overview & Archive Status (Archived Legacy)
+
+- [Historical Reference Only](<https://www.fedramp.gov/legacy/index.md>): Archived legacy Rev5 reference (superseded by CR26): system security plans, control baselines, assessment forms and monitoring templates.
+- [Changelog](<https://www.fedramp.gov/legacy/changelog/index.md>): Archived legacy Rev5 reference (superseded by CR26): changes to the FedRAMP legacy documentation site, including its publishing and RSS history.
+
+## Agency Authorization Playbook (Archived Legacy)
+
+- [The FedRAMP Marketplace](<https://www.fedramp.gov/legacy/playbook/agency/authorization/marketplace/index.md>): Archived legacy Rev5 reference (superseded by CR26): how agencies used FedRAMP Marketplace designations to find cloud services and assessors.
+- [Sponsoring Authorizations](<https://www.fedramp.gov/legacy/playbook/agency/authorization/sponsoring/index.md>): Archived legacy Rev5 reference (superseded by CR26): how agencies partnered with cloud providers to sponsor an initial FedRAMP certification.
+- [Preparation](<https://www.fedramp.gov/legacy/playbook/agency/authorization/preparation/index.md>): Archived legacy Rev5 reference (superseded by CR26): agency preparation for authorization, from readiness assessments to planning with providers.
+- [Authorization](<https://www.fedramp.gov/legacy/playbook/agency/authorization/authorization/index.md>): Archived legacy Rev5 reference (superseded by CR26): how agencies reviewed independent security assessments and issued authorization decisions.
+- [Continuous Monitoring](<https://www.fedramp.gov/legacy/playbook/agency/authorization/continuous-monitoring/index.md>): Archived legacy Rev5 reference (superseded by CR26): how agencies shared monitoring work and reviewed the security of authorized cloud services.
+
+## CSP Authorization Playbook (Archived Legacy)
+
+- [Cloud Service Providers](<https://www.fedramp.gov/legacy/playbook/csp/index.md>): Archived legacy Rev5 reference (superseded by CR26): provider playbooks for getting started, preparing authorization packages and monitoring services.
+- [Is FedRAMP Right For You?](<https://www.fedramp.gov/legacy/playbook/csp/authorization/getting-started/index.md>): Archived legacy Rev5 reference (superseded by CR26): how cloud providers evaluated federal customer needs and decided whether to pursue FedRAMP.
+- [Rev5 Authorization](<https://www.fedramp.gov/legacy/playbook/csp/authorization/agency-authorization-path/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers prepared for agency authorization, completed assessments and began monitoring.
+- [Partners](<https://www.fedramp.gov/legacy/playbook/csp/authorization/partners/index.md>): Archived legacy Rev5 reference (superseded by CR26): roles of FedRAMP, sponsoring agencies and third-party assessors in provider authorization.
+- [Important Considerations](<https://www.fedramp.gov/legacy/playbook/csp/authorization/considerations/index.md>): Archived legacy Rev5 reference (superseded by CR26): factors providers weighed when choosing agency partners, impact levels and deployment models.
+- [What's in an Authorization Package](<https://www.fedramp.gov/legacy/playbook/csp/authorization/what/index.md>): Archived legacy Rev5 reference (superseded by CR26): the plans, assessment reports and remediation records in a provider authorization package.
+- [Roles & Responsibilities](<https://www.fedramp.gov/legacy/playbook/csp/authorization/roles/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers and assessors divided the work of preparing and reviewing authorization packages.
+- [System Security Plan (SSP)](<https://www.fedramp.gov/legacy/playbook/csp/authorization/ssp/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers documented boundaries, data flows and controls in a System Security Plan (SSP).
+- [Security Assessment Plan (SAP)](<https://www.fedramp.gov/legacy/playbook/csp/authorization/sap/index.md>): Archived legacy Rev5 reference (superseded by CR26): how assessors documented test scope, methods and rules of engagement in a Security Assessment Plan (SAP).
+- [Security Assessment Report (SAR)](<https://www.fedramp.gov/legacy/playbook/csp/authorization/sar/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers reviewed test results and remaining risks in a Security Assessment Report (SAR).
+- [Plans of Action & Milestones](<https://www.fedramp.gov/legacy/playbook/csp/authorization/poam/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers tracked weaknesses and remediation in a Plan of Action and Milestones (POA&M).
+
+## CSP Continuous Monitoring Playbook (Archived Legacy)
+
+- [Introduction](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/intro/index.md>): Archived legacy Rev5 reference (superseded by CR26): the scope of the continuous monitoring playbook and the earlier guidance it consolidated.
+- [Overview of Expectations](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/overview/index.md>): Archived legacy Rev5 reference (superseded by CR26): continuous monitoring activities, provider and agency roles, and monthly reporting practices.
+- [Vulnerability Scanning](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/vulnerability-scanning/index.md>): Archived legacy Rev5 reference (superseded by CR26): provider scanning practices for systems and containers, sampling methods and monthly reports.
+- [Annual Assessment](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/annual-assessment/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers and assessors scheduled annual assessments, selected controls and updated evidence.
+- [Significant Changes](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/significant-changes/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers classified, assessed and submitted significant system changes for agency review.
+- [Incident Communication](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/incident-communication/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers reported security incidents to agencies and responded to emergency directives.
+- [Collaborative ConMon](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/collaborative-monitoring/index.md>): Archived legacy Rev5 reference (superseded by CR26): how providers and agencies drafted shared monitoring charters and held monthly reviews.
+- [Performance Management](<https://www.fedramp.gov/legacy/playbook/csp/continuous-monitoring/performance-management/index.md>): Archived legacy Rev5 reference (superseded by CR26): how agencies and FedRAMP escalated monitoring deficiencies and reviewed corrective actions.

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="510" viewBox="0 0 1080 510" role="img" aria-labelledby="title desc"><title id="title">RMF ring with CAMF callouts</title><desc id="desc">Seven RMF steps form a ring. Both cloud activity groups are labeled FedRAMP CAMF CSA. Implement connects to Review. Approval leads to Deploy. Deny is a separate outcome. Monitor connects to Observe.</desc><rect width="1080" height="510" fill="white"/>
+<path d="M575.7782716940451 173.1653920023693 A184 184 0 0 1 575.7782716940451 332.8346079976307" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M538.838548110046 190.9546253061892 L613.6189641459467 154.94227495943187" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(593.0 253.0) rotate(90.0)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Implement</text>
+</g>
+<path d="M575.7782716940451 332.8346079976307 A184 184 0 0 1 450.94385184796187 432.38673584145556" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M538.838548110046 315.0453746938108 L613.6189641459467 351.05772504056813" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(524.0986337401482 396.07516129164947) rotate(-38.571428571428555)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Assess</text>
+</g>
+<path d="M450.94385184796187 432.38673584145556 A184 184 0 0 1 295.277876457993 396.85699277411743" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M441.820493555753 392.4146914420008 L460.2897310741271 473.3337081530922" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(369.27866908599447 431.4118079292737) rotate(12.857142857142861)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Authorize</text>
+</g>
+<path d="M295.2778764579931 396.85699277411754 A184 184 0 0 1 226.0 253.00000000000003" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M320.84095833420116 364.8019019929283 L269.0913047799263 429.6939150377748" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(245.12269717385732 332.40072425851315) rotate(64.28571428571428)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Monitor</text>
+</g>
+<path d="M226.0 253.00000000000003 A184 184 0 0 1 295.277876457993 109.14300722588254" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M267.0 253.00000000000003 L184.0 253.00000000000003" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(245.1226971738573 173.59927574148688) rotate(295.7142857142857)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Prepare</text>
+</g>
+<path d="M295.277876457993 109.14300722588254 A184 184 0 0 1 450.943851847962 73.6132641585445" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M320.8409583342011 141.19809800707174 L269.0913047799262 76.3060849622253" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(369.2786690859946 74.58819207072625) rotate(347.14285714285717)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Categorize</text>
+</g>
+<path d="M450.9438518479618 73.61326415854447 A184 184 0 0 1 575.7782716940451 173.16539200236926" fill="none" stroke="#edf3f7" stroke-width="82" stroke-linejoin="round"/>
+<path d="M441.82049355575293 113.58530855799921 L460.289731074127 32.66629184690785" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/>
+<g transform="translate(524.0986337401482 109.92483870835053) rotate(38.571428571428555)">
+<text x="0" y="0" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#205575">Select</text>
+</g>
+<circle cx="410" cy="253" r="139" fill="#205575"/>
+<text x="410" y="235" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="white">NIST</text>
+<text x="410" y="282" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="53" font-weight="700" fill="white">RMF</text>
+<path d="M635 253 H684" fill="none" stroke="#006b63" stroke-width="2" stroke-linejoin="round"/>
+<path d="M788 253 h18 v-39 h20 M806 253 v39 h20 M935 214 h30" fill="none" stroke="#006b63" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 818 210 l 7 4 -7 4" fill="none" stroke="#006b63" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 818 288 l 7 4 -7 4" fill="none" stroke="#006b63" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 957 210 l 7 4 -7 4" fill="none" stroke="#006b63" stroke-width="2" stroke-linejoin="round"/>
+<rect x="684.0" y="230" width="104" height="46" rx="8" fill="#e9f5f2" stroke="#006b63" stroke-width="1.8"/>
+<text x="736" y="253" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#006b63">Review</text>
+<rect x="826.0" y="191" width="110" height="46" rx="8" fill="#e9f5f2" stroke="#006b63" stroke-width="1.8"/>
+<text x="881" y="214" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#006b63">Approve</text>
+<rect x="826.0" y="269" width="110" height="46" rx="8" fill="#e9f5f2" stroke="#006b63" stroke-width="1.8"/>
+<text x="881" y="292" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#006b63">Deny</text>
+<rect x="964.0" y="191" width="104" height="46" rx="8" fill="#e9f5f2" stroke="#006b63" stroke-width="1.8"/>
+<text x="1016" y="214" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#006b63">Deploy</text>
+<path d="M207.28200472195573 350.6238413014506 H157" fill="none" stroke="#006b63" stroke-width="2" stroke-linejoin="round"/>
+<rect x="41.0" y="327.6238413014506" width="116" height="46" rx="8" fill="#e9f5f2" stroke="#006b63" stroke-width="1.8"/>
+<text x="99" y="350.6238413014506" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#006b63">Observe</text>
+<text x="99" y="308.6238413014506" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006b63">FedRAMP CAMF CSA</text>
+<text x="876" y="172" text-anchor="middle" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#006b63">FedRAMP CAMF CSA</text>
+</svg>
