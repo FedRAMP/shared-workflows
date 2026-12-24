@@ -4,6 +4,8 @@
   Keep site-specific changes in main.html and the drawer logo in partials/logo.html.
 #}
 
+{% set fedramp_preview = config.site_url and config.site_url is startingwith("https://preview.fedramp.gov/") %}
+
 {# Source: https://www.fedramp.gov/fedramp-logo-inverse.svg #}
 {% macro fedramp_logo() %}
   <svg aria-hidden="true" focusable="false" viewBox="0 0 715 830" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -87,9 +89,9 @@
   }
 
   /* Only shrink the label when the logo and full-size text can't fit on one line. */
-  @container fedramp-brand (width < 191px) {
+  @container fedramp-brand (width < {{ 255 if fedramp_preview else 191 }}px) {
       .fedramp-nav__brand span {
-          width: min-content;
+          width: {{ "auto" if fedramp_preview else "min-content" }};
           font-size: 12px;
           line-height: 1.15;
       }
@@ -201,6 +203,9 @@
       .fedramp-nav__inner {
           flex-wrap: wrap;
           gap: 0 12px;
+          {% if fedramp_preview %}
+          padding-inline: min(.8rem, 3.5vw);
+          {% endif %}
       }
 
       .fedramp-nav__links {
@@ -255,7 +260,7 @@
 
 {# GitHub Pages serves previews at the repository path, which can differ from production. #}
 {% macro fedramp_docs_url(path, preview_path="") -%}
-  {%- if config.site_url and config.site_url is startingwith("https://preview.fedramp.gov/") -%}
+  {%- if fedramp_preview -%}
     https://preview.fedramp.gov/{{ preview_path or path }}/
   {%- else -%}
     https://www.fedramp.gov/{{ path }}/
@@ -268,7 +273,7 @@
       <a class="fedramp-nav__home" href="https://www.fedramp.gov/" aria-label="FedRAMP.gov home">
         {{ fedramp_logo() }}
       </a>
-      <span>Official Documentation</span>
+      <span>Official Documentation{% if fedramp_preview %} PREVIEW{% endif %}</span>
     </div>
     <button class="fedramp-nav__toggle" type="button"
             aria-expanded="false" aria-controls="fedramp-links">FedRAMP.gov</button>
