@@ -1,0 +1,114 @@
+# FedRAMP Consolidated Rules for 2026
+
+> Official FedRAMP Consolidated Rules for 2026 (CR26) with certification requirements, timelines, and guidance for cloud providers, federal agencies, assessors, and advisors.
+
+Find download URLs, the schema, and checksums in the [JSON manifest](https://www.fedramp.gov/2026/sources/latest/manifest.json) or browse [Latest Rules](https://www.fedramp.gov/2026/sources/rules/index.md) for downloads and release notes. For provider questions, use the JSON profile for the certification type and class. Use the consolidated rules for other actors and cross-profile questions. Follow the [agent guide](https://www.fedramp.gov/2026/sources/index.md#agents) to identify the release and cite a rule.
+
+Auto-generated rule, KSI, definition, and Rev5 control pages do not publish Markdown mirrors; use the JSON files listed in `manifest.json` or `sources/rules/index.md` instead.
+
+Use the page index below to find guidance, or search the [full narrative text](https://www.fedramp.gov/2026/llms-full.txt) and cite the published page URL.
+
+## Overview & Governance
+
+- [2026](<https://www.fedramp.gov/2026/index.md>): Find the 2026 FedRAMP rules, definitions, deadlines, and guidance for cloud service providers, federal agencies, independent assessors, and advisors.
+- [Using the Consolidated Rules](<https://www.fedramp.gov/2026/rules/index.md>): Learn how to read FedRAMP rulesets, subsets, definitions, and individual rules to identify which requirements apply to your organization.
+- [Important Dates](<https://www.fedramp.gov/2026/timeline/index.md>): Track key dates for the 2026 FedRAMP rules, including adoption milestones and transition deadlines for cloud providers using Rev5 and 20x.
+- [Changelog](<https://www.fedramp.gov/2026/changelog/index.md>): Track changes to the FedRAMP Consolidated Rules for 2026, including updates to agency guidance, provider references, and data downloads.
+- [Scope of FedRAMP](<https://www.fedramp.gov/2026/scope/index.md>): Use examples and exclusions to help federal agencies determine whether a specific use of a cloud product or service falls within FedRAMP.
+- [Getting Support](<https://www.fedramp.gov/2026/support/index.md>): Find FedRAMP documentation, community discussions, and support channels for providers and other participants, including limits on direct help.
+- [FedRAMP Marketplace](<https://www.fedramp.gov/2026/marketplace/index.md>): Learn what agencies can find on the FedRAMP Marketplace and how cloud providers, assessors, and advisors can get their services listed.
+- [Ruleset Reference](<https://www.fedramp.gov/2026/reference/index.md>): Find complete FedRAMP rulesets for all stakeholders, the full Rev5 control reference, and links to class-specific references for providers.
+
+## Cloud Service Providers
+
+- [Providers](<https://www.fedramp.gov/2026/providers/index.md>): Check whether your cloud service is eligible for FedRAMP Certification and find guidance on getting started or updating an existing certification.
+- [Getting Started - The Preparation Phase](<https://www.fedramp.gov/2026/providers/start/index.md>): Prepare for FedRAMP Certification by choosing an advisor, path, class, and certification type that fit your cloud service and agency customers.
+- [Finding an Advisor](<https://www.fedramp.gov/2026/providers/start/advisor/index.md>): Compare potential FedRAMP advisors for your cloud service by experience, qualifications, past performance, and knowledge of current practices.
+- [Choose a Path](<https://www.fedramp.gov/2026/providers/start/path/index.md>): Compare FedRAMP Program Certification and Agency Certification for cloud providers, including sponsorship and limits on the Rev5 program path.
+- [Choose a Class](<https://www.fedramp.gov/2026/providers/start/class/index.md>): Compare the cost, preparation, and assurance of FedRAMP Certification Classes to choose a starting class that fits your cloud service and customers.
+- [Choose a Type](<https://www.fedramp.gov/2026/providers/start/type/index.md>): Compare FedRAMP 20x and Rev5 to choose a certification type based on how your cloud service runs and who manages its infrastructure.
+- [The Initial Implementation Phase](<https://www.fedramp.gov/2026/providers/implement/index.md>): Plan the initial implementation of a FedRAMP Certification Profile, from listing a cloud service to preparing evidence for independent assessment.
+- [Getting Listed](<https://www.fedramp.gov/2026/providers/implement/marketplace/index.md>): Find out how providers can list a cloud service on the FedRAMP Marketplace during initial implementation and which listing rules apply.
+- [Do the Work](<https://www.fedramp.gov/2026/providers/implement/work/index.md>): Break FedRAMP implementation into steps for your cloud security and compliance teams, from reviewing applicable rules to preparing for assessment.
+- [Addressing Rules](<https://www.fedramp.gov/2026/providers/implement/rules/index.md>): Learn how cloud providers determine whether a FedRAMP rule applies, interpret its terms, and show how they follow the applicable requirements.
+- [Finding an Assessor](<https://www.fedramp.gov/2026/providers/implement/assessor/index.md>): Compare FedRAMP Recognized assessors by qualifications, experience, and past performance to find a good fit for your cloud service assessment.
+- [Getting Certified](<https://www.fedramp.gov/2026/providers/implement/get-certified/index.md>): Learn how cloud service providers apply for initial FedRAMP Certification, prepare for review, and respond to questions about their assessment.
+- [Updating to 2026 Rules](<https://www.fedramp.gov/2026/providers/updating/index.md>): Plan how to bring an existing cloud service or certification effort into the 2026 FedRAMP process as policy and program goals change.
+- [What's Changing](<https://www.fedramp.gov/2026/providers/updating/changes/index.md>): Review changes for cloud service providers in the 2026 FedRAMP rules, including new terminology, the move to 20x, and phased adoption.
+- [Overall Deadlines](<https://www.fedramp.gov/2026/providers/updating/deadlines/index.md>): Find adoption deadlines for FedRAMP 20x and Rev5 providers and learn how to read effective dates, grace periods, and expiration dates.
+- [FedRAMP 20x Certification Rules](<https://www.fedramp.gov/2026/providers/20x/index.md>): Choose a FedRAMP 20x provider reference by certification class and learn how Key Security Indicators measure the results of security practices.
+- [FedRAMP Rev5 Certification Rules](<https://www.fedramp.gov/2026/providers/rev5/index.md>): Find FedRAMP Rev5 rules and control guidance by certification class for cloud providers and learn how Balance Improvement Releases affect Rev5.
+
+## Federal Agencies
+
+- [Agencies](<https://www.fedramp.gov/2026/agencies/index.md>): Learn how federal agencies can use FedRAMP Certifications, reuse security evidence, sponsor a certification, and get help from FedRAMP.
+- [Getting Support from FedRAMP](<https://www.fedramp.gov/2026/agencies/support/index.md>): Find FedRAMP support for federal agency teams, including agency liaisons, group meetings, and help with cloud provider concerns.
+- [Liaisons Program](<https://www.fedramp.gov/2026/agencies/support/liaisons/index.md>): Learn how federal employees can work with their agency’s FedRAMP liaison, connect with program staff, or join the liaison program.
+- [Support Groups](<https://www.fedramp.gov/2026/agencies/support/groups/index.md>): Join FedRAMP support meetings where federal agency teams can ask reviewers about 20x Certifications and Rev5 Balance Improvement Releases.
+- [Reporting Concerns](<https://www.fedramp.gov/2026/agencies/support/concerns/index.md>): Learn how agency teams can raise a compliance concern with a provider, involve a contracting officer, and report unresolved issues to FedRAMP.
+- [CISA Directives](<https://www.fedramp.gov/2026/agencies/support/cisa-directives/index.md>): See how FedRAMP responds to CISA emergency and binding operational directives and where agencies can check cloud providers’ responses.
+- [Using a FedRAMP Certified Cloud Service](<https://www.fedramp.gov/2026/agencies/use/index.md>): Learn how federal agencies can reuse FedRAMP evidence to select a cloud service, authorize their own systems, and monitor ongoing risk.
+- [Certification Classes](<https://www.fedramp.gov/2026/agencies/use/classes/index.md>): Compare the assurance that FedRAMP Certification Classes offer agencies and see how classes relate to federal system impact levels.
+- [Accessing FedRAMP Certification Packages](<https://www.fedramp.gov/2026/agencies/use/packages/index.md>): Find out how federal agencies can access FedRAMP Certification Packages through a provider’s trust center or USDA Connect for security review.
+- [20x Certification Packages](<https://www.fedramp.gov/2026/agencies/use/packages/20x/index.md>): Learn how agency teams can evaluate current security evidence in a FedRAMP 20x Certification Package and request additional information.
+- [Rev5 Certification Packages](<https://www.fedramp.gov/2026/agencies/use/packages/rev5/index.md>): Review what a FedRAMP Rev5 Certification Package contains, how agencies can reuse the evidence, and when to request more information.
+- [Initial Agency Authorization](<https://www.fedramp.gov/2026/agencies/use/initial/index.md>): Follow the steps for an agency’s initial authorization, from defining security needs to evaluating a FedRAMP Certified service and documenting risk.
+- [Managing Your SSP](<https://www.fedramp.gov/2026/agencies/use/initial/ssp/index.md>): See how agency security teams can document cloud service use, provider capabilities, and control implementation in a System Security Plan.
+- [Ongoing Agency Authorization](<https://www.fedramp.gov/2026/agencies/use/ongoing/index.md>): Use FedRAMP monitoring data to help your agency assess changes, track risks, and maintain authorization for systems that use cloud services.
+- [Managing POA&Ms](<https://www.fedramp.gov/2026/agencies/use/ongoing/poams/index.md>): Decide when a provider finding calls for an agency Plan of Action and Milestones and which actions the agency needs to track or fund.
+- [Sponsoring a FedRAMP Certification](<https://www.fedramp.gov/2026/agencies/sponsoring/index.md>): Review when federal agencies may sponsor a FedRAMP Rev5 Certification, what sponsorship involves, and how to handle an existing sponsorship.
+- [Initial Certification](<https://www.fedramp.gov/2026/agencies/sponsoring/initial/index.md>): Find the legacy Rev5 process, application cutoff, and transition guidance for agencies sponsoring a provider’s initial FedRAMP Certification.
+- [Ongoing Certification](<https://www.fedramp.gov/2026/agencies/sponsoring/ongoing/index.md>): Learn when an agency’s sponsorship ends and how the provider, FedRAMP, and agency customers share ongoing monitoring after certification.
+- [Agency Specific Rules](<https://www.fedramp.gov/2026/agencies/rules/index.md>): Find rules for federal agencies on using cloud services, reusing FedRAMP assessments, reporting authorizations, and monitoring providers.
+
+## Independent Assessors
+
+- [Assessors](<https://www.fedramp.gov/2026/assessors/index.md>): Find guidance for independent assessment services on FedRAMP recognition, provider assessments, and the transition to the 2026 rules.
+- [Updating to 2026 Rules](<https://www.fedramp.gov/2026/assessors/updating/index.md>): Learn how third-party assessment organizations can transition to independent assessment services and apply the 2026 FedRAMP rules.
+- [What's Changing](<https://www.fedramp.gov/2026/assessors/updating/changes/index.md>): Compare changes to independent verification and validation for assessors working on agency-sponsored and program certifications in 2026.
+- [Performing FedRAMP Assessments](<https://www.fedramp.gov/2026/assessors/fedramp-assessments/index.md>): See how independent assessors use evidence and professional judgment to verify a provider’s security outcomes and report FedRAMP findings.
+- [20x Assessments](<https://www.fedramp.gov/2026/assessors/fedramp-assessments/20x/index.md>): Learn how independent assessors test a provider’s security measures, examine live evidence, and maintain independence during a FedRAMP 20x assessment.
+- [Rev5 Assessments](<https://www.fedramp.gov/2026/assessors/fedramp-assessments/rev5/index.md>): Compare what independent assessors review and deliver for legacy agency assessments and initial and annual FedRAMP Rev5 Program assessments.
+
+## Advisors
+
+- [Advisors](<https://www.fedramp.gov/2026/advisors/index.md>): Find FedRAMP Marketplace listing guidance for advisory services and learn how an advisor’s role differs from an independent assessor’s.
+
+## FedRAMP Responsibilities
+
+- [FedRAMP](<https://www.fedramp.gov/2026/responsibilities/fedramp/index.md>): See what FedRAMP does for agencies and cloud providers during certification and monitoring, and where the program’s responsibilities end.
+- [Federal Agencies](<https://www.fedramp.gov/2026/responsibilities/agencies/index.md>): Review agency responsibilities for using FedRAMP Certified cloud services, assessing security, and requesting additional capabilities.
+- [Cloud Service Providers](<https://www.fedramp.gov/2026/responsibilities/providers/index.md>): Review the responsibilities cloud service providers take on when they seek FedRAMP Certification and offer services to federal agencies.
+- [Independent Assessors](<https://www.fedramp.gov/2026/responsibilities/assessors/index.md>): Learn what independent assessors verify about cloud providers’ security evidence and how FedRAMP recognition relates to their responsibilities.
+- [Advisors](<https://www.fedramp.gov/2026/responsibilities/advisors/index.md>): Learn how advisory services help cloud providers navigate FedRAMP and how their responsibilities differ from those of independent assessors.
+- [The Federal Risk and Authorization Management Program](<https://www.fedramp.gov/2026/responsibilities/index.md>): Learn how FedRAMP works in 2026 and how federal agencies, cloud service providers, assessors, and advisors share responsibility for cloud security.
+
+## Authority (Law & M-24-15)
+
+- [FedRAMP Authorization Act](<https://www.fedramp.gov/2026/authority/law/index.md>): Find the sections of the FedRAMP Authorization Act that define the program and assign duties to GSA, OMB, federal agencies, and the Board.
+- [Definitions](<https://www.fedramp.gov/2026/authority/law/definitions/index.md>): Look up the statutory definitions that apply to agencies, cloud service providers, and assessors under the FedRAMP Authorization Act.
+- [GSA](<https://www.fedramp.gov/2026/authority/law/gsa/index.md>): Read how the FedRAMP Authorization Act establishes the program within GSA and assigns responsibilities to the GSA Administrator.
+- [FedRAMP Board](<https://www.fedramp.gov/2026/authority/law/board/index.md>): Read the FedRAMP Authorization Act provisions on the Board’s membership and its recommendations to GSA on cloud security assessments.
+- [Independent Assessment](<https://www.fedramp.gov/2026/authority/law/assessment/index.md>): Review the FedRAMP Authorization Act provisions on independent assessment services and declarations of foreign interests for assessors.
+- [Agencies](<https://www.fedramp.gov/2026/authority/law/agencies/index.md>): Read section 3613 of the FedRAMP Authorization Act on agency heads’ duties to promote cloud services and reuse security assessments.
+- [OMB](<https://www.fedramp.gov/2026/authority/law/omb/index.md>): Read section 3614 of the FedRAMP Authorization Act on the OMB Director’s role in issuing guidance for federal agencies and FedRAMP.
+- [Reports to Congress](<https://www.fedramp.gov/2026/authority/law/reports/index.md>): Review the FedRAMP Authorization Act’s reporting provisions for OMB and GAO, including what the annual report to Congress covers.
+- [FSCAC](<https://www.fedramp.gov/2026/authority/law/fscac/index.md>): Review the Federal Secure Cloud Advisory Committee’s purpose, duties, membership, and meeting procedures under the FedRAMP Authorization Act.
+- [OMB Memorandum M-24-15](<https://www.fedramp.gov/2026/authority/m-24-15/index.md>): Navigate OMB Memorandum M-24-15 for federal agencies, from FedRAMP’s scope and authorization process to monitoring and implementation.
+- [Background](<https://www.fedramp.gov/2026/authority/m-24-15/background/index.md>): Trace the history of FedRAMP and the changes that led OMB to update federal cloud security policy for agencies in Memorandum M-24-15.
+- [Vision](<https://www.fedramp.gov/2026/authority/m-24-15/vision/index.md>): Read OMB’s vision for FedRAMP in M-24-15, including how the program helps agencies adopt cloud services and reuse security assessments.
+- [Scope of FedRAMP](<https://www.fedramp.gov/2026/authority/m-24-15/scope/index.md>): Use the categories, exclusions, and examples in OMB M-24-15 to determine whether an agency’s use of a cloud service falls within FedRAMP.
+- [The FedRAMP Authorization Process](<https://www.fedramp.gov/2026/authority/m-24-15/process/index.md>): Read OMB M-24-15 on how agencies can reuse FedRAMP authorizations, apply the presumption of adequacy, and evaluate authorization paths.
+- [Automation and Efficiency](<https://www.fedramp.gov/2026/authority/m-24-15/automation/index.md>): Read OMB M-24-15 guidance for agencies on automating FedRAMP processes, exchanging data, maintaining service inventories, and reusing certifications.
+- [Continuous Monitoring](<https://www.fedramp.gov/2026/authority/m-24-15/monitoring/index.md>): Review OMB M-24-15 guidance for agencies on FedRAMP continuous monitoring, special reviews, emergency directives, and coordination with CISA.
+- [Roles and Responsibilities](<https://www.fedramp.gov/2026/authority/m-24-15/roles/index.md>): Find the FedRAMP responsibilities OMB M-24-15 assigns to GSA, the FedRAMP Board, the Technical Advisory Group, and federal agencies.
+- [Industry Engagement](<https://www.fedramp.gov/2026/authority/m-24-15/industry/index.md>): Read how OMB M-24-15 directs FedRAMP to work with the cloud industry and provide a central point of contact for service providers.
+- [Implementation](<https://www.fedramp.gov/2026/authority/m-24-15/implementation/index.md>): Find the implementation schedule in OMB M-24-15 for agency policy updates, GSA plans, and reporting on FedRAMP program activities.
+- [Rescissions](<https://www.fedramp.gov/2026/authority/m-24-15/rescissions/index.md>): Identify the 2011 federal cloud security memorandum that OMB rescinded in section X of M-24-15 and the date of the earlier policy.
+- [Policy and Program Implementation Assistance](<https://www.fedramp.gov/2026/authority/m-24-15/assistance/index.md>): Find the OMB Office of the Federal Chief Information Officer email address for questions about implementing FedRAMP policy under M-24-15.
+- [Rescinded 2011 Memo](<https://www.fedramp.gov/2026/authority/rescinded-2011-fedramp-memo/index.md>): Read the rescinded 2011 memorandum that established FedRAMP for federal agencies and described the original cloud authorization process.
+
+## Source Data
+
+- [Source Data](<https://www.fedramp.gov/2026/sources/index.md>): Find JSON rules, provider profiles, definitions, and guidance for people and AI agents on selecting a FedRAMP release and citing its records.
+- [Latest Rules (CR26.v33)](<https://www.fedramp.gov/2026/sources/rules/index.md>): Download FedRAMP Consolidated Rules for 2026 (CR26.v33) in JSON, including provider profiles, definitions, the schema, and release notes.

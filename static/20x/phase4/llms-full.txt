@@ -1,0 +1,1497 @@
+# FedRAMP 20x Phase 4
+
+> FedRAMP 20x Phase 4 (2026–2027) covers Class D (High), Agency Cloud Use (CAMF) and A-130 Class G pilots, self-hosted and hybrid-hosted rules, and Rev5 closeout.
+
+For commercial cloud service providers, see the 2027 Class D pilot, rules in development for self-hosted and hybrid-hosted services, and Rev5 Program Closeout. The Agency Cloud Use (CAMF) and A-130 Class G pilots are government-only.
+
+FedRAMP expects to formalize most new pilot rules in CR27, starting with CR27.v01. For currently binding CR26 requirements, use the [Consolidated Rules for 2026 source guide](https://www.fedramp.gov/2026/sources/).
+
+Read the Phase 4 sources guide for agents in [Markdown](https://www.fedramp.gov/20x/phase4/sources/index.md) or [HTML](https://www.fedramp.gov/20x/phase4/sources/), or [search all Phase 4 pages in one file](https://www.fedramp.gov/20x/phase4/llms-full.txt).
+
+# Overview & Updates
+
+# The latest on FedRAMP 20x Phase 4
+
+FedRAMP 20x Phase 4 is a 9-month pilot and development phase intended to transition all new commercial FedRAMP Certifications to FedRAMP 20x. It began on **October 1, 2026 (FY27 Q1)** and will run through **June 30, 2027 (FY27 Q3)**.
+
+At the completion of Phase 4, FedRAMP 20x will move into Phase 5 which will focus on creating a transition path for legacy Rev5 Certifications and continuously improving FedRAMP 20x.
+
+---
+
+## Industry Facing Initiatives
+
+---
+
+## **20x Class D Pilot**
+
+Developing and testing assurance requirements for FedRAMP 20x Class D (High). The 20x Class D Pilot will start in January 2027 and is open to qualifying participants.
+
+[20x Class D Pilot](<https://www.fedramp.gov/20x/phase4/d/index.md>)
+
+---
+
+## **20x Self-Hosted Rules**
+
+Collaborating with industry to identify effective existing commercial certifications and requirements that can be reused for self-hosted or hybrid-hosted services as an alternative to a traditional control-based approach for managing physical datacenter infrastructure.
+
+[20x Self-Hosted](<https://www.fedramp.gov/20x/phase4/self-hosted/index.md>)
+
+---
+
+## **Rev5 Program Closeout**
+
+Four closeout initiatives give eligible providers that have already invested in Rev5 a way to apply for Program Certification. Each initiative has its own eligibility criteria and application deadline. FedRAMP will close the Rev5 pipeline on June 11, 2027, and aims to complete outstanding reviews by the end of July 2027.
+
+[Rev5 Program Closeout](<https://www.fedramp.gov/20x/phase4/rev5/index.md>)
+
+---
+
+## Government Facing Initiatives
+
+---
+
+## **Agency Cloud Use Pilot**
+
+Developing and testing the new FedRAMP Board-approved Cloud Authorization Management Framework and Cloud Security Authorization process with agencies - for both FedRAMP Rev5 and 20x.
+
+[Agency Cloud Use Pilot](<https://www.fedramp.gov/20x/phase4/use/index.md>)
+
+---
+
+## **A-130 Class G Pilot**
+
+Working with agencies to implement government-specific expectations for agency-provided cloud service offerings created by government, for government.
+
+[A-130 Class G Pilot](<https://www.fedramp.gov/20x/phase4/g/index.md>)
+
+# Changelog
+
+This page contains a log of changes to this website since it has been published to help people stay up to date on the latest news.
+
+An [RSS feed for this page is available here](<https://www.fedramp.gov/20x/phase4/feed_rss_updated.xml>).
+
+## 2026-12-10 Added initial Cloud Authorization Management Framework content
+
+The [Agency Use Pilot](<https://www.fedramp.gov/20x/phase4/use/index.md>) page has been populated with initial information about the Cloud Authorization Management Framework and the related pilot.
+
+## 2026-12-08 Updated 20x Class D Pilot Page
+
+Updated the [20x Class D Pilot Page](<https://www.fedramp.gov/20x/phase4/d/index.md>) with additional information about the 20x Class D Pilot, including participation and application instructions.
+
+## 2026-12-01 Initial launch
+
+This page was formally published for initial launch on December 1, 2026. This changelog will track all changes made to the site after its initial launch state. Developers and SI agents can monitor the underlying GitHub Repository to see activities in realtime at [https://github.com/FedRAMP/phase4](<https://github.com/FedRAMP/phase4>).
+
+# Phase 4 Sources for Agents
+
+## Find and cite a page
+
+Start with [llms.txt](<https://www.fedramp.gov/20x/phase4/llms.txt>) for a short description of each page, grouped by initiative. Follow the link to the page's published Markdown on fedramp.gov. For example, this guide is available as [sources/index.md](<https://www.fedramp.gov/20x/phase4/sources/index.md>).
+
+Web and SI agents can search [llms-full.txt](<https://www.fedramp.gov/20x/phase4/llms-full.txt>) across all five initiatives. Cite the specific page and identify the initiative and audience. Use the published `index.md` files directly. There is no need to scrape HTML or fetch raw files from GitHub. Use [FedRAMP/phase4](<https://github.com/FedRAMP/phase4>) for commit history and pull requests.
+
+## Choose the right initiative
+
+Phase 4 runs from October 1, 2026 through June 30, 2027. It covers the 2027 pilots, rules under development and Rev5 Program Closeout.
+
+### Commercial cloud service providers (CSPs)
+
+- The [20x Class D (High) Cloud-Hosted Pilot](<https://www.fedramp.gov/20x/phase4/d/index.md>) tests additional assurance measures for services that have applied for 20x Class C.
+- FedRAMP is developing [20x Self-Hosted and Hybrid-Hosted Rules](<https://www.fedramp.gov/20x/phase4/self-hosted/index.md>) to assess providers' own physical infrastructure.
+- [Rev5 Program Closeout](<https://www.fedramp.gov/20x/phase4/rev5/index.md>) lists four paths for eligible providers to finish a Rev5 application. Check the specific initiative and cohort for deadlines and CR26 instructions.
+
+### Federal agencies only
+
+- The [Agency Cloud Use Pilot](<https://www.fedramp.gov/20x/phase4/use/index.md>) is for agencies **using** cloud services. They test the Cloud Authorization Management Framework (CAMF) with FedRAMP Certified 20x or Rev5 services.
+- The [A-130 Class G Pilot](<https://www.fedramp.gov/20x/phase4/g/index.md>) is for agencies **providing** shared cloud services to other agencies.
+
+Both pilots are government-only. Commercial providers can follow the work publicly.
+
+## Check the rules and release
+
+For **currently binding requirements**, start with the [Consolidated Rules for 2026 (CR26) source guide](<https://www.fedramp.gov/2026/sources/>). Check the machine-readable rule for the relevant party, certification type, class and effective date. Cite the rule ID and release. Use the [CR26 page index](<https://www.fedramp.gov/2026/llms.txt>) for explanations of the process.
+
+FedRAMP expects to formalize most new rules piloted here in the **Consolidated Rules for 2027 (CR27)**, starting with `CR27.v01`. Pilot guidance does not change CR26. For example, the [CAMF pilot edition](<https://www.fedramp.gov/20x/phase4/use/framework/index.md>) carries a `CR27.v01` label and remains optional until finalized. Follow [FedRAMP/rules](<https://github.com/FedRAMP/rules>) for upcoming CR27 releases.
+
+Check the status on each page before drawing conclusions. Requests for Comment (RFCs) describe proposals. Drafts and placeholders do not establish final requirements. The [Class D pilot rules](<https://www.fedramp.gov/20x/phase4/d/rules/index.md>) are still under development. The [CAMF participant list](<https://www.fedramp.gov/20x/phase4/use/who/index.md>) is pending until January 2027, so the page does not yet identify participating agencies.
+
+## Public Notices
+
+- [NTC-0018](<https://www.fedramp.gov/notices/0018/>) explains the FedRAMP Board's recommendations on Phase 4 timing and pilots.
+- [NTC-0019](<https://www.fedramp.gov/notices/0019/>) announces the A-130 Class G Pilot for agency-provided offerings.
+- [NTC-0020](<https://www.fedramp.gov/notices/0020/>) describes the four Rev5 Program Closeout initiatives.
+- [NTC-0023](<https://www.fedramp.gov/notices/0023/>) announces the 20x Class D Pilot and explains how public feedback shaped it.
+- [NTC-0024](<https://www.fedramp.gov/notices/0024/>) introduces CAMF and the Agency Cloud Use Pilot.
+
+## Track updates
+
+Follow edits to the [changelog](<https://www.fedramp.gov/20x/phase4/changelog/index.md>) with the [RSS feed by update date](<https://www.fedramp.gov/20x/phase4/feed_rss_updated.xml>). Feeds by creation date are available in [RSS](<https://www.fedramp.gov/20x/phase4/feed_rss_created.xml>) and [JSON](<https://www.fedramp.gov/20x/phase4/feed_json_created.json>). Use the [sitemap](<https://www.fedramp.gov/20x/phase4/sitemap.xml>) to discover the published HTML pages.
+
+# 20x Class D (High) Cloud-Hosted Pilot
+
+# The 20x Class D Cloud-Hosted Pilot
+
+> [!NOTE]
+>
+> **The 20x Class D Cloud-Hosted Pilot is an industry-facing initiative.**
+>
+> **Pilot Objective:** Develop additional FedRAMP 20x requirements to increase continuous ongoing assurance to a level roughly equivalent with the one-time assurance from a FedRAMP Rev5 Class D Certification, adjusted to account for modern changes in expectations.
+
+---
+
+## **Schedule**
+
+The 20x Class D Pilot officially begins in January 2027 with the expectation that interested cloud services apply in early January, develop a draft pilot package by late March, and submit a final package by the end of May.
+
+Learn more at [Schedule](<https://www.fedramp.gov/20x/phase4/d/schedule/index.md>)
+
+---
+
+## **Participation**
+
+Formal participation in the pilot is limited to companies that have applied for a FedRAMP 20x Class C Certification and present a successful pilot proposal to FedRAMP. Cloud services can always follow along with the Class D Pilot activities in public even if they don't make it into the formal pilot!
+
+Learn more at [Participation](<https://www.fedramp.gov/20x/phase4/d/participation/index.md>)
+
+---
+
+## **Who's In**
+
+It's always helpful to know who is actively participating in a formal way and learn a bit more about why they chose to participate.
+
+Learn more at [Who's In](<https://www.fedramp.gov/20x/phase4/d/who/index.md>)
+
+---
+
+## **Rules**
+
+The 20x Class D Cloud-Hosted Pilot builds on the existing 20x Class C rules. FedRAMP is still developing the Class D pilot rules and will publish them in a machine-readable format once finalized.
+
+Learn more at [Rules](<https://www.fedramp.gov/20x/phase4/d/rules/index.md>)
+
+---
+
+## **Related RFCs**
+
+FedRAMP has published draft guidance related to the pilot to the public to receive feedback and comments via its official Request For Comment (RFC) process.
+
+Learn more at [Related RFCs](<https://www.fedramp.gov/20x/phase4/d/rfcs/index.md>)
+
+---
+
+# 20x Class D Pilot Schedule
+
+> [!WARNING]
+>
+> **All dates are subject to change due to unanticipated events!**
+
+This pilot is currently anticipated to begin on **January 4, 2027**.
+
+| Start Date (2027) | End Date (2027) | Activities |
+| --- | --- | --- |
+| December 8, 2026 | January 7 | Application window for pilot participation. |
+| January 4 | January 15 | Pilot proposals! |
+| January 18 | January 29 | Initial discussions with pilot participants to ensure clear scoping and understanding of the requirements. |
+| March 15 | March 26 | Participants submit their draft pilot package for initial review. |
+| May 17 | May 28 | Participants submit their pilot package for final review. |
+| June | June | Participants demonstrate their pilot package government-wide at FedRAMP Day. |
+| July | August | CR27 rules are finalized and published. |
+
+# 20x Class D Pilot Participation
+
+Participation in the 20x Class D Pilot will be restricted to maximize efficiency and decrease risk. Cloud services are eligible to apply for participation in the 20x Class D Pilot if they meet the following criteria:
+
+1. The cloud service offering applied for a FedRAMP 20x Class C Certification before **January 7, 2027.**
+2. The FedRAMP 20x Class C application is complete and sufficient, addressing all applicable requirements with appropriate implementations.
+3. The FedRAMP 20x Class C application includes a broadly supportive independent verification and validation that is also complete and sufficient.
+4. The provider agrees to implement all FedRAMP 20x Class D Pilot requirements with independent verification and validation by **May 7, 2027.**
+
+> [!WARNING]
+>
+> **FedRAMP will select up to 10 cloud service providers for participation.**
+>
+> Pilot participation will be limited to minimize the impact to FedRAMP's operations. Cloud service providers who are not selected for the pilot will be able to follow along and engage publicly.
+
+## What Participation Looks Like
+
+Participation in a pilot is a heavy commitment and this commitment should not be made lightly. Participants should expect a high level of engagement with FedRAMP, agencies, and the community, including at least:
+
+- Initial draft implementations will be due in March, with final implementations due in early May
+- Independent assessment will be routine and cyclical, not a simple one-time gate at the end
+- Participants will meet with FedRAMP leadership multiple times to discuss progress
+- Participants will be expected to provide updates for Community Updates and participate in FedRAMP Community Special Events
+- Participants will work directly with current and potential agency customers, with FedRAMP's support, to demonstrate progress and assurance
+- Participants will be expected to present to a government-wide group of FedRAMP Agency Liaisons
+- And more!
+
+## Initial Application
+
+Initial application is available to eligible cloud service offerings from December 8, 2026 through January 7, 2027. Application is a multi-stage process, beginning with Initial Application and moving to the Pilot Proposal once approved. Interested and eligible providers should carefully review the entire application process and discuss it internally prior to applying.
+
+Eligible cloud services should fill out the following form to apply for participation in the 20x Class D Pilot: [\[CSPs\] 20x Class D Cloud-Hosted Pilot Application](<https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=59816665341211>).
+
+FedRAMP will review this information and contact you to schedule a Pilot Proposal.
+
+> [!WARNING]
+>
+> **You need to fill out the form even if you notified the FedRAMP Director of your intent previously!**
+
+## Pilot Proposals
+
+[Pilot Proposals were a highlight of the FedRAMP 20x Phase 2 pilot](<https://www.youtube.com/playlist?list=PL1orhY9kSkzQSN6_PiwZoyx0FaTfNE_MU>), so we are bringing them back with minor changes! Pilot Proposals help FedRAMP get to know you, learn about your company, and make an informed estimate of your ability to meet the requirements while providing meaningful feedback that will benefit FedRAMP and all other stakeholders. They also publicly demonstrate commitment and support up front because you'll need to agree to FedRAMP sharing the proposal with the community.
+
+For 20x Phase 4 Class D Pilot Proposals, we expect each company to bring the following participants:
+
+- A senior executive sponsor (they don't have to present but we want to know you have the juice).
+- Your GRC engineering and federal compliance team or equivalent (at least the senior folks).
+- A representative from your independent assessment service (more than one is even better) - unlike the Phase 2 pilot proposals, the assessor will not be required to present but this is still an opportunity to showcase a strong working relationship.
+
+> [!NOTE]
+>
+> **The FedRAMP Team**
+>
+> You can expect to be presenting to the FedRAMP Director (Pete), Security Director (Nicole), Chief of Staff (Ryan), Vanguard 20x Team Lead (Dan), and maybe a few other folks on the FedRAMP team.
+>
+> Be ready for both technical and non-technical questions from FedRAMP!
+
+## Pilot Proposal Content
+
+You will need to present the following information aligned with these general timelines:
+
+1. **Introduction and Background** (\~15 minutes)
+
+   - Introduce your team, including your assessor, and say hello!
+   - Provide a brief overview of your cloud service and history with FedRAMP.
+   - Explain why you want to participate in the 20x Class D pilot, and why you are confident in providing that level of assurance to the government.
+   - Tell us about your GRC environment, including a quick review of tools you are using vs building yourself.
+2. **Class D Pilot Approach** (\~30 minutes)
+
+   - Demonstrate how you plan to approach each of the new Key Security Indicators.
+   - Discuss any Class D-specific rules that you think are particularly interesting and how you will approach them.
+3. **Q&A w/ FedRAMP** (\~10 minutes)
+
+   - The FedRAMP team will ask follow-up questions based on your proposal.
+
+There is no template slide deck, specific order of approach for KSIs etc., or any such rigid structure. You should design this presentation to convey information most effectively for your service.
+
+> [!TIP]
+>
+> **Don't worry too much about perfect presentation but do plan it out!**
+>
+> You won't be judged primarily on the quality and polish of your presentation, but we do want to see that you're taking this seriously and investing time and effort into the process. We strongly recommend that you practice as a team and get feedback from folks within your company (and maybe your assessor!) to smooth off any sharp edges so that the team is confident and ready to go on proposal day.
+>
+> There's a good chance we'll have proposals or other meetings scheduled back-to-back, so keep an eye on the clock and make sure you don't run over or we'll miss out on critical information!
+
+> [!WARNING]
+>
+> **This is not a sales pitch!**
+>
+> We don't really care about what your cloud service itself does, and we don't want to hear about that in depth. You are certainly welcome to talk about it in your introduction but we expect the majority of the proposal to focus on **how** you will approach the pilot.
+>
+> This applies even for GRC tools - we don't want to hear about how your GRC tool works or what it will do, we want to hear about the technical and philosophical approach you will bring to using it.
+
+# 20x Class D Pilot Participants
+
+> [!NOTE]
+>
+> **Final participants will be selected and announced in early January 2027.**
+
+[FedRAMP Public Notice NTC-0023](<https://www.fedramp.gov/notices/0023>) was released on Tuesday, December 8, 2026. This notice formally introduced the 20x Class D Pilot.
+
+Participants will be determined in two phases:
+
+1. **Initial Application:** Participants notify FedRAMP via a form of their intent.
+2. **Pilot Proposals:** Participants present a Pilot Proposal to FedRAMP demonstrating their plan and commitment.
+
+## Initial Applications
+
+This page will be updated weekly to show the initial applicants who have been confirmed eligible by FedRAMP to present a Pilot Proposal in early January.
+
+# 20x Class D Pilot Rules
+
+> [!CAUTION]
+>
+> **The Class D Pilot rules have not been finalized yet!**
+
+Please review [FedRAMP Public Notice NTC-0023](<https://www.fedramp.gov/notices/0023>) for the most recent information on the anticipated rules for this pilot.
+
+FedRAMP will make the official rules available in a machine-readable format at [https://github.com/FedRAMP/rules](<https://github.com/FedRAMP/rules>) as soon as possible.
+
+# 20x Class D Pilot RFCs and Notices
+
+FedRAMP publishes formal Requests for Comment (RFCs) during the development of new guidance and strategies. These RFCs include FedRAMP's initial proposals for these updates but are never considered official or finalized guidance. FedRAMP is responsive to public comment and often changes the final outcome significantly based on public comment.
+
+Public Notices (NTCs) are formal notifications about RFC outcomes and other intended FedRAMP actions or updates. Public Notices are intended to ensure stakeholders are clearly aware of critical activities that FedRAMP will take.
+
+The following RFCs and NTCs relate specifically to the **20x Class D Pilot:**
+
+| Release Date | Type | Link |
+| --- | --- | --- |
+| 2026-09-09 | RFC | [RFC-0033 FedRAMP 20x Phase 4 Development Tracks for 20x Class D](<https://fedramp.gov/rfcs/0033>) |
+| 2026-10-14 | RFC | [RFC-0035 Cryptographic Module Use Rules Updates](<https://fedramp.gov/rfcs/0035>) |
+| 2026-10-15 | RFC | [RFC-0036 FedRAMP 20x Class D Cloud-Hosted Pilot Requirements](<https://fedramp.gov/rfcs/0036>) |
+| 2026-11-16 | NTC | [NTC-0018 Updates on the FedRAMP Board and Activities Proposed in RFC-0032, RFC-0033 & RFC-0034](<https://www.fedramp.gov/notices/0018>) |
+| 2026-12-08 | NTC | [NTC-0023 Announcing the FedRAMP 20x Class D Pilot](<https://www.fedramp.gov/notices/0023/>) |
+
+# 20x Self-Hosted & Hybrid-Hosted Rules
+
+# 20x Self/Hybrid-Hosted Rules Development
+
+> [!NOTE]
+>
+> **20x Self/Hybrid-Hosted Rules Development is an industry-facing initiative.**
+
+---
+
+## **Background**
+
+FedRAMP 20x originally focused on cloud-hosted services so expanding coverage to self-hosted and hybrid-hosted services requires the development of a new approach to including assessment of the security of datacenter infrastructure and physical environments into a FedRAMP 20x Certification.
+
+Learn more at [Background](<https://www.fedramp.gov/20x/phase4/self-hosted/background/index.md>)
+
+---
+
+## **Schedule**
+
+The development of 20x Self/Hybrid-Hosted rules will take place throughout 20x Phase 4, with public Requests For Comment and direct engagement with industry stakeholders.
+
+Learn more at [Schedule](<https://www.fedramp.gov/20x/phase4/self-hosted/schedule/index.md>)
+
+---
+
+## **Participation**
+
+Anyone will be able to participate in Requests For Comment and other public engagements, but some cloud service providers and independent assessment services that meet specific criteria will also have the opportunity to share their experience directly with FedRAMP.
+
+Learn more at [Participation](<https://www.fedramp.gov/20x/phase4/self-hosted/participation/index.md>)
+
+---
+
+## **Related RFCs**
+
+FedRAMP has published draft guidance related to the pilot to the public to receive feedback and comments via its official Request For Comment (RFC) process.
+
+Learn more at [Related RFCs](<https://www.fedramp.gov/20x/phase4/self-hosted/rfcs/index.md>)
+
+---
+
+# Background on 20x Self-Hosted and Hybrid-Hosted Rules
+
+To enable maximum speed and widest adoption, FedRAMP 20x Phase 1-3 focused exclusively on developing an updated path for cloud services that were hosted on infrastructure or platforms that were already FedRAMP Rev5 Certified. This provided a path for the majority of cloud services, but de-prioritized a path for the rare services that operate their own physical infrastructure.
+
+FedRAMP plans to remedy this in the Consolidated Rules for 2027 by offering an expanded set of criteria for self-hosted or hybrid-hosted services to qualify for a FedRAMP 20x Certification of any Class. We understand that most companies who are responsible for their own infrastructure are already expected or required to meet stringent government regulations and commercial guidelines to operate datacenters safely. We anticipate leveraging those existing investments to the maximum extent possible.
+
+> [!NOTE]
+>
+> **There is now a single Industry Engagement track for Phase 4.**
+>
+> [RFC-0033 Phase 4 Development Tracks for 20x Class D](<https://www.fedramp.gov/rfcs/0033/>) initially proposed 2 separate industry engagement tracks, one for cloud service providers and another for independent assessment services. We have reworked this into a single Industry Engagement track to ensure all activities align with the same schedule.
+
+During Phase 4, FedRAMP will gather data and perspectives directly from current FedRAMP Certified cloud service providers with self-hosted or hybrid-hosted services and their independent assessment services. We will focus on industry standard certifications that are most widely used by these providers, and the deltas between those certifications and the requirements from existing FedRAMP Rev5. Our goal, where possible, will be to identify existing reusable certifications and classifications that can be included directly in a FedRAMP 20x Certification to address infrastructure-related controls.
+
+FedRAMP will also publish at least 2 RFCs related to self-hosted and hybrid-hosted rules to ensure all stakeholders have the opportunity to participate.
+
+# Self-Hosted Industry Engagement Schedule
+
+> [!WARNING]
+>
+> **All dates are subject to change due to unanticipated events!**
+
+| Start Date | End Date | Activities |
+| --- | --- | --- |
+| January 2027 | February | FedRAMP will publish RFCs asking for feedback about changing self-hosted and hybrid-hosted rules. |
+| March | April | FedRAMP will engage with various stakeholders to better understand public comment and feedback. |
+| May | June | FedRAMP will publish an RFC with additional updates, including final proposed updates. |
+| July | August | Self-hosted and hybrid-hosted rules are finalized for the Consolidated Rules for 2027. |
+
+# Self-Hosted Industry Engagement Participation
+
+FedRAMP will engage with all stakeholders regarding self-hosted and hybrid-hosted requirements via the FedRAMP Request for Comment (RFC) process. The RFC processes ensures equal access and consideration for all stakeholders.
+
+# 20x Self-Hosted and Hybrid-Hosted RFCs and Notices
+
+FedRAMP publishes formal Requests for Comment (RFCs) during the development of new guidance and strategies. These RFCs include FedRAMP's initial proposals for these updates but are never considered official or finalized guidance. FedRAMP is responsive to public comment and often changes the final outcome significantly based on public comment.
+
+Public Notices (NTCs) are formal notifications about RFC outcomes and other intended FedRAMP actions or updates. Public Notices are intended to ensure stakeholders are clearly aware of critical activities that FedRAMP will take.
+
+The following RFCs and NTCs relate specifically to the **20x Self-Hosted and Hybrid-Hosted Rules Development** initiative:
+
+| Release Date | Type | Link |
+| --- | --- | --- |
+| 2026-09-09 | RFC | [RFC-0033 FedRAMP 20x Phase 4 Development Tracks for 20x Class D](<https://github.com/FedRAMP/community/discussions/170>) |
+| 2026-11-16 | NTC | [NTC-0018 Updates on the FedRAMP Board and Activities Proposed in RFC-0032, RFC-0033 & RFC-0034](<https://www.fedramp.gov/notices/0018>) |
+
+# Rev5 Program Closeout
+
+# Rev5 Program Closeout
+
+> [!CAUTION]
+>
+> **FedRAMP will close the pipeline for new Rev5 Certifications on **June 11, 2027**.**
+
+The FedRAMP Rev5 Program Closeout is a set of combined initiatives that will ensure that the majority of outstanding cloud service providers who have seriously invested in FedRAMP Rev5 will be able to receive a FedRAMP Rev5 Certification before FedRAMP stops accepting applications.
+
+Each initiative has a different purpose, with different eligibility criteria and deadlines. Cloud services can only apply for Rev5 Program Certification if they meet the eligibility criteria for one of these initiatives and have completed all CR26 requirements prior to the submission deadline.
+
+Some initiatives have pre-application and approval requirements. Please follow the instructions on the appropriate page before contacting FedRAMP.
+
+> [!WARNING]
+>
+> **Cloud Services MUST be Eligible for FedRAMP Certification!**
+>
+> To be listed in the FedRAMP Marketplace and qualify for FedRAMP Certification, cloud services must have one of the following government-wide use cases:
+>
+> 1. **Direct Government-Wide Use:** The service will be used directly by multiple federal agency customers for integration into federal information systems that fall within the scope of 44 USC § 3506.
+> 2. **Indirect Government-Wide Use:** The service will be used as a third-party information resource in other cloud services that have direct government-wide use.
+>
+> Cloud services may not apply for any FedRAMP Rev5 Program Closeout initiative unless they can verify these use cases and demonstrate that the cloud service is within the scope of FedRAMP.
+
+---
+
+> [!NOTE]
+>
+> **Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!**
+>
+> FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](<https://github.com/FedRAMP/community/discussions/203>) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+>
+> We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
+## **Lost Sponsor**
+
+If your offering lost its agency sponsor while listed as Agency Auth In Process, you may qualify for Lost Sponsor. You may also qualify if you completed a full FedRAMP assessment under an informal agreement with an agency to initiate sponsorship once the assessment was complete.
+
+**Deadline for Lost Sponsor Program Certification:** March 26, 2027
+
+Learn more at [Lost Sponsor](<https://www.fedramp.gov/20x/phase4/rev5/lost-sponsor/index.md>)
+
+---
+
+## **Ready Conversion**
+
+Ready Conversion gives providers a path from FedRAMP Ready to Rev5 Program Certification at full Class B or C.
+
+**Deadline for Ready Conversion Program Certification:** March 26, 2027
+
+Learn more at [Ready Conversion](<https://www.fedramp.gov/20x/phase4/rev5/ready/index.md>)
+
+---
+
+## **Li-SaaS Conversion**
+
+If your offering held an active Rev5 Li-SaaS Certification in 2026 and you have been preparing for full Rev5 Class B or C Certification, you can apply for a FedRAMP Rev5 Program Certification.
+
+**Deadline for Li-SaaS Conversion Program Certification:** April 26, 2027
+
+Learn more at [Li-SaaS Conversion](<https://www.fedramp.gov/20x/phase4/rev5/li-saas/index.md>)
+
+---
+
+## **Endgame Certification**
+
+If your offering has an agency sponsor but the agency may miss the Rev5 cutoff, Endgame Certification allows eligible providers to transfer a late-stage review to FedRAMP. The agency can then use the Program Certification materials to complete its own authorization to operate.
+
+**Deadline for Endgame Program Certification:** May 26, 2027
+
+Learn more at [Endgame Certification](<https://www.fedramp.gov/20x/phase4/rev5/endgame/index.md>)
+
+---
+
+# Lost Sponsor (Cohort 2)
+
+If your offering lost its agency sponsor or completed an assessment in anticipation of sponsorship, you may qualify to apply directly to FedRAMP for Rev5 Program Certification in Lost Sponsor Cohort 2.
+
+> [!TIP]
+>
+> **If you were already approved by FedRAMP for Lost Sponsor before November 2026 then you are in Cohort 1!**
+>
+> Cohort 1 Lost Sponsor applicants should continue to the follow the most recent instructions received from FedRAMP. The rules below, including CR26 compliance/etc., **do not apply to Cohort 1.** Thank you for participating in the Lost Sponsor initiative, carry on!
+
+---
+
+> [!NOTE]
+>
+> **Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!**
+>
+> FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](<https://github.com/FedRAMP/community/discussions/203>) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+>
+> We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
+## Eligibility
+
+Your offering must have met **at least one** of these conditions between January 2025 and December 2026:
+
+- Your offering was Agency Auth In Process on the FedRAMP Marketplace and lost its agency sponsorship.
+- Your offering completed a full FedRAMP assessment, including a Security Assessment Plan (SAP) and Security Assessment Report (SAR), under an informal agreement with an agency to initiate In Process status once the assessment was complete... but the agency wasn't able to follow through.
+
+## Application Timelines
+
+| Date | Action |
+| --- | --- |
+| December 15, 2026 | Pre-application window opens. |
+| January 26, 2027 | Pre-application window closes. |
+| March 26, 2027 | Final day for submitting an application for FedRAMP Certification |
+
+> [!NOTE]
+>
+> **Already accepted?**
+>
+> If you have met with FedRAMP and been accepted into Lost Sponsor, you have completed the first step. Your Certification application is still due March 26.
+
+## Pre-Application
+
+You must schedule a discussion with FedRAMP to verify you are eligible to apply and notify us of your intent to submit an application for Program Certification:
+
+- Use the "[\[CSPs\] Rev5 Lost Sponsor Form](<https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52061181133979>)" to begin the pre-application process - do **not** email info@.
+- Stand by for FedRAMP to contact you and schedule a meeting to review your materials and discuss eligibility
+
+## Application Process
+
+FedRAMP expects all cloud services applying for a Program Certification under the Lost Sponsor initiative to comply with the Consolidated Rules for 2026. This means you will need to submit an application by March 26, 2027.
+
+Most CR26 rulesets can be rapidly adopted without considerable investment or a new independent assessment. FedRAMP will allow applicants to apply using legacy rules in limited situations as long as the CR26 gaps are properly tracked as vulnerabilities and a Corrective Action Plan for migrating to each ruleset is in place.
+
+The following quick references will help providers understand where to focus their effort in preparing an application.
+
+> [!WARNING]
+>
+> **FedRAMP will be flexible in some cases depending on the amount of prior progress.**
+>
+> A cloud service that completed a full legacy Rev5 ATO process all the way down to the final signature but then lost the sponsor can request an initial Program Certification with Corrective Action Plans to adopt CR26 over the next year because they have already completed everything.
+>
+> A cloud service that lost their sponsor before finishing a full independent assessment or building a complete Certification Package would be expected to implement CR26 rules since they never completed the work against the legacy process.
+
+### Rulesets That Must Be Fully Implemented
+
+| Ruleset | Grace Period for Corrective Action | Notes |
+| --- | --- | --- |
+| [MKT (Marketplace Listing)](<https://www.fedramp.gov/2026/reference/marketplace-listing/#general-provider-responsibilities>) | None | Please ensure you have an Initial Implementation Phase listing in place if you are not otherwise listed on the Marketplace. |
+| [CPO (Certification Package Overview)](<https://www.fedramp.gov/2026/reference/certification-package-overview/>) | None | You must address all applicable CPO rules in your application, but some aspects of CPO-CSO-OVR (Overview of the Cloud Service Offering) may not apply if there is a partial implementation in other areas. |
+| [SCG (Secure Configuration Guide)](<https://www.fedramp.gov/2026/reference/secure-configuration-guide/>) | None | This has been mandatory since early 2026, you should already have it done. |
+| [MAS (Minimum Assessment Scope)](<https://www.fedramp.gov/2026/reference/minimum-assessment-scope/>) | None | Transition to the MAS from a historical boundary approach will benefit all cloud service providers. |
+| [CMU (Cryptographic Module Use)](<https://www.fedramp.gov/2026/reference/cryptographic-module-use/>) | None | This should already be baked into the cloud service offering's approach. |
+| [VDR (Vulnerability Detection and Response)](<https://www.fedramp.gov/2026/reference/vulnerability-detection-and-response/>) | Grace Period Ends 2027-03-07 | The VDR/VER Migration Rules apply - submission with a VDR/VER Migration Progress Report that includes Corrective Action Plans may be accepted if the gaps are not excessive. |
+| [VER (Vulnerability Evaluation and Reporting)](<https://www.fedramp.gov/2026/reference/vulnerability-evaluation-and-reporting/>) | Grace Period Ends 2027-03-07 | The VDR/VER Migration Rules apply - submission with a VDR/VER Migration Progress Report that includes Corrective Action Plans may be accepted if the gaps are not excessive. |
+| [CCM (Collaborative Continuous Monitoring)](<https://www.fedramp.gov/2026/reference/collaborative-continuous-monitoring/>) | None | All applicable CCM rules should be addressed in the application. |
+| [AFC (Addressing FedRAMP Communication)](<https://www.fedramp.gov/2026/reference/addressing-fedramp-communication/>) | None | This has been mandatory since early 2026. |
+| [IEC (Incident Evaluation and Communication)](<https://www.fedramp.gov/2026/reference/incident-evaluation-and-communication/>) | None | All applicable IEC rules should be addressed in the application. |
+| [SCN (Significant Change Notification)](<https://www.fedramp.gov/2026/reference/significant-change-notification/>) | None | All applicable SCN rules should be addressed in the application. |
+
+### Rulesets That May Be Partially Implemented
+
+| Ruleset | Grace Period for Corrective Action | Notes |
+| --- | --- | --- |
+| [FRC (FedRAMP Certification)](<https://www.fedramp.gov/2026/reference/fedramp-certification/>) | Until next annual assessment | You must address all applicable FRC rules in your application, but parts of some rules such as [FRC-CSO-PKG (FedRAMP Certification Package)](<https://www.fedramp.gov/2026/reference/fedramp-certification/#fedramp-certification-package>) may be partially implemented because the SDR ruleset may be partially implemented. In general, all other FRC rules should be addressable without rework. |
+| [IVV (Independent Verification and Validation)](<https://www.fedramp.gov/2026/reference/independent-verification-and-validation/>) | Until next annual assessment | If you have already completed an assessment following the legacy assessment rules, that is sufficient for initial application, however all IVV rules must be addressed by the next annual assessment. |
+| [SDR (Security Decision Record)](<https://www.fedramp.gov/2026/reference/security-decision-record/>) | Until the next annual assessment | You must supply a Security Decision Record that addresses all FedRAMP Rules, however [SDR-CSF-CTF (Rev5 Controls)](<https://www.fedramp.gov/2026/reference/security-decision-record/#rev5-controls>) may be partially implemented as legacy implementations do not require the provider to include their own verification and validation processes; simply supply the information in your control narratives instead. |
+| [CDS (Certification Data Sharing)](<https://www.fedramp.gov/2026/reference/certification-data-sharing/>) | Grace Period Ends 2028-02-01 | Trust Center rules are optional for initial application; all others are required. |
+
+# Ready Conversion (Cohort 2)
+
+Ready Conversion gives providers that have completed FedRAMP Ready work a path to apply for Rev5 Program Certification.
+
+> [!TIP]
+>
+> **If you were already approved by FedRAMP for Ready Conversion before November 2026 then you are in Cohort 1!**
+>
+> Cohort 1 Ready Conversion applicants should continue to the follow the most recent instructions received from FedRAMP. The rules below, including CR26 compliance/etc., **do not apply to Cohort 1.** Thank you for participating in the Ready Conversion initiative, carry on!
+
+> [!CAUTION]
+>
+> **Ready Conversion is only available for FedRAMP Rev5 Class B and Class C.**
+>
+> You may apply for a FedRAMP Rev5 Class D, however FedRAMP will only review and grant the certification at FedRAMP Rev5 Class C.
+
+---
+
+> [!NOTE]
+>
+> **Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!**
+>
+> FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](<https://github.com/FedRAMP/community/discussions/203>) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+>
+> We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
+## Eligibility
+
+Your offering must have met **at least one** of these conditions between January 2025 and December 1, 2026.
+
+- Your offering completed a FedRAMP Ready assessment with a Readiness Assessment Report (RAR).
+- Your offering achieved FedRAMP Ready status on the FedRAMP Marketplace.
+
+> [!WARNING]
+>
+> **You **must** be able to demonstrate agency use cases!**
+>
+> Please review [MKT-IIP-AGU (Agency Use Cases)](<https://www.fedramp.gov/2026/reference/marketplace-listing/#agency-use-cases>) and prepare proof that your cloud service is eligible for a Program Certification. This requirement was not in place for legacy FedRAMP Ready because it is a result of recent changes to the statutory and regulatory environment.
+>
+> If you have any doubts about being able to supply the necessary proof that your cloud service offering has direct or indirect agency use applications, please contact FedRAMP using "[\[CSPs\] Rev5 Ready Conversion Form to Class B or C](<https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52069750514459>)" before investing any further in a FedRAMP Certification.
+
+## Application Timelines
+
+Ready Conversion does not require pre-application but [contacting FedRAMP using this form](<https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52069750514459>) to confirm eligibility is recommended. Eligible cloud services can apply for a FedRAMP Rev5 Program Certification once they have a CR26 Certification Package and have met all requirements for FedRAMP Certification.
+
+> [!TIP]
+>
+> **You can confirm your eligibility with FedRAMP in advance!**
+>
+> To avoid any possible confusion, FedRAMP recommends [contacting us using this form](<https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52069750514459>) before investing any further in a FedRAMP Certification to ensure that your cloud service offering qualifies for this initiative.
+
+| Date | Action |
+| --- | --- |
+| March 26, 2027 | Final day for submitting an application for FedRAMP Certification |
+
+> [!NOTE]
+>
+> **Already accepted?**
+>
+> If you have met with FedRAMP and been accepted into Ready Conversion, you have completed the first step. Your Certification application is still due March 26.
+
+## Application Process
+
+FedRAMP expects all cloud services applying for a Program Certification under the Ready Conversion initiative to comply with the Consolidated Rules for 2026. This means you will need to submit an application by March 26, 2027.
+
+> [!TIP]
+>
+> **Applying for FedRAMP Certification**
+>
+> Simply follow the [Applying for FedRAMP Certification](<https://www.fedramp.gov/2026/reference/fedramp-certification/#applying-for-fedramp-certification>) rules when you are ready to apply.
+>
+> You must be prepared to demonstrate compliance with [MKT-IIP-AGU (Agency Use Cases)](<https://www.fedramp.gov/2026/reference/marketplace-listing/#agency-use-cases>) and qualification for the Ready Conversion initiative. Please contact FedRAMP using "[\[CSPs\] Rev5 Ready Conversion Form to Class B or C](<https://help.fedramp.gov/hc/en-us/requests/new?ticket_form_id=52069750514459>)" if you have any questions about eligibility (do not email info@).
+
+Most CR26 rulesets can be rapidly adopted without considerable investment or a new independent assessment. FedRAMP will allow applicants to apply using legacy rules in limited situations as long as the CR26 gaps are properly tracked as vulnerabilities and a Corrective Action Plan for migrating to each ruleset is in place.
+
+The following quick references will help providers understand where to focus their effort in preparing an application.
+
+> [!WARNING]
+>
+> **FedRAMP will be flexible in some cases depending on demonstrated progress and commitment.**
+>
+> In general, FedRAMP expects cloud services looking for a Ready Conversion to work through Feb 2027 to adopt CR26 and get a final assessment before submission. We will be flexible in some cases where a cloud service was unable to adopt all CR26 rules within that timeframe as long as they track all of the gaps as vulnerabilities and include Corrective Action Plans (with timelines) for every single vulnerability in a FedRAMP Practice.
+
+### Rulesets That Must Be Fully Implemented
+
+| Ruleset | Grace Period for Corrective Action | Notes |
+| --- | --- | --- |
+| [MKT (Marketplace Listing)](<https://www.fedramp.gov/2026/reference/marketplace-listing/#general-provider-responsibilities>) | None | Make sure you have addressed all the updated Marketplace Listing rules that apply. |
+| [CPO (Certification Package Overview)](<https://www.fedramp.gov/2026/reference/certification-package-overview/>) | None | You must address all applicable CPO rules in your application, but some aspects of CPO-CSO-OVR (Overview of the Cloud Service Offering) may not apply if there is a partial implementation in other areas. |
+| [SCG (Secure Configuration Guide)](<https://www.fedramp.gov/2026/reference/secure-configuration-guide/>) | None | This has been mandatory since early 2026. |
+| [MAS (Minimum Assessment Scope)](<https://www.fedramp.gov/2026/reference/minimum-assessment-scope/>) | None | Transition to the MAS from a historical boundary approach will benefit all cloud service providers. |
+| [CMU (Cryptographic Module Use)](<https://www.fedramp.gov/2026/reference/cryptographic-module-use/>) | None | This should already be baked into the cloud service offering's approach. |
+| [VDR (Vulnerability Detection and Response)](<https://www.fedramp.gov/2026/reference/vulnerability-detection-and-response/>) | Grace Period Ends 2027-03-07 | The VDR/VER Migration Rules apply - submission with a VDR/VER Migration Progress Report that includes Corrective Action Plans may be accepted if the gaps are not excessive. |
+| [VER (Vulnerability Evaluation and Reporting)](<https://www.fedramp.gov/2026/reference/vulnerability-evaluation-and-reporting/>) | Grace Period Ends 2027-03-07 | The VDR/VER Migration Rules apply - submission with a VDR/VER Migration Progress Report that includes Corrective Action Plans may be accepted if the gaps are not excessive. |
+| [CCM (Collaborative Continuous Monitoring)](<https://www.fedramp.gov/2026/reference/collaborative-continuous-monitoring/>) | None | All applicable CCM rules should be addressed in the application. |
+| [AFC (Addressing FedRAMP Communication)](<https://www.fedramp.gov/2026/reference/addressing-fedramp-communication/>) | None | This has been mandatory since early 2026. |
+| [IEC (Incident Evaluation and Communication)](<https://www.fedramp.gov/2026/reference/incident-evaluation-and-communication/>) | None | All applicable IEC rules should be addressed in the application. |
+| [SCN (Significant Change Notification)](<https://www.fedramp.gov/2026/reference/significant-change-notification/>) | None | All applicable SCN rules should be addressed in the application. |
+
+### Rulesets That May Be Partially Implemented
+
+| Ruleset | Grace Period for Corrective Action | Notes |
+| --- | --- | --- |
+| [FRC (FedRAMP Certification)](<https://www.fedramp.gov/2026/reference/fedramp-certification/>) | Until next annual assessment | You must address all applicable FRC rules in your application, but parts of some rules such as [FRC-CSO-PKG (FedRAMP Certification Package)](<https://www.fedramp.gov/2026/reference/fedramp-certification/#fedramp-certification-package>) may be partially implemented because the SDR ruleset may be partially implemented. In general, all other FRC rules should be addressable without rework. |
+| [IVV (Independent Verification and Validation)](<https://www.fedramp.gov/2026/reference/independent-verification-and-validation/>) | Until next annual assessment | If you have already completed an assessment following the legacy assessment rules, that is sufficient for initial application, however all IVV rules must be addressed by the next annual assessment. If you haven't completed an assessment yet, a hybrid model that mostly follows the original model is acceptable if you are not ready for a modern IVV assessment. |
+| [SDR (Security Decision Record)](<https://www.fedramp.gov/2026/reference/security-decision-record/>) | Until the next annual assessment | You must supply a Security Decision Record that addresses all FedRAMP Rules, however [SDR-CSF-CTF (Rev5 Controls)](<https://www.fedramp.gov/2026/reference/security-decision-record/#rev5-controls>) may be partially implemented as legacy implementations do not require the provider to include their own verification and validation processes; simply supply the information in your control narratives instead. |
+| [CDS (Certification Data Sharing)](<https://www.fedramp.gov/2026/reference/certification-data-sharing/>) | Grace Period Ends 2028-02-01 | Trust Center rules are optional for initial application; all others are required. |
+
+# Li-SaaS Conversion
+
+Cloud service offerings with a historical FedRAMP Rev5 Li-SaaS Certification have been combined into the FedRAMP Class B Certification category pending a transition to the full FedRAMP Class B rules. FedRAMP will separately announce timelines for the retirement of Li-SaaS and a mandatory transition to full FedRAMP Class B Certification.
+
+FedRAMP expects cloud service offerings to transition from a historical Li-Saas Certification to a full FedRAMP 20x Class B or C Certification. FedRAMP 20x is designed for many of the same use cases, the burden for maintaining a FedRAMP 20x Class B is much lower than a FedRAMP Rev5 Class B, and the FedRAMP 20x Certification type aligns better with typical private sector security programs.
+
+> [!WARNING]
+>
+> **FedRAMP 20x Class B or C is preferred!**
+>
+> FedRAMP Rev5 is actively approaching end of life itself, with FedRAMP anticipating the release of end of life notification by the end of 2027 with the expectation that all cloud services will transition to FedRAMP 20x within the next few years. Please consider carefully before converting to a FedRAMP Rev5 Program Certification at CR26 Class B or C.
+
+In rare cases, cloud services have invested heavily into a government-specific Rev5-based product platform and may not be well positioned to transition to FedRAMP 20x. This Rev5 Program Closeout Initiative is intended to help such Li-SaaS providers that have already invested in preparing for a full FedRAMP Class B or C Certification.
+
+> [!CAUTION]
+>
+> **The FedRAMP Rev5 Class B Li-SaaS designation will be retired!**
+>
+> FedRAMP is planning for end of life for all current FedRAMP Rev5 Class B Li-SaaS Certifications by the end of 2027. Cloud service providers that wish to convert to a FedRAMP Rev5 Class B or C Program Certification have a limited window, after which they will be required to migrate to a FedRAMP 20x Certification.
+
+---
+
+> [!NOTE]
+>
+> **Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!**
+>
+> FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](<https://github.com/FedRAMP/community/discussions/203>) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+>
+> We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
+## Eligibility
+
+Your offering must have held an active FedRAMP Li-SaaS (Class B) Certification between **January 2026 and December 2026**.
+
+Conversion is available for **Rev5 Class B or Class C** only.
+
+## Application Timelines
+
+| Date | Action |
+| --- | --- |
+| April 26, 2027 | Final day for submitting an application for FedRAMP Certification |
+
+## Delta Assessments
+
+If you have recently completed an annual assessment for Li-SaaS, you do not have to do a full re-assessment to apply for Li-SaaS Conversion. You only need to have the deltas (new controls or rules that you're implementing for Class B or C) assessed, and may defer low risk control assessments until your next annual assessment if you have a good reason to do so.
+
+## Application Process
+
+FedRAMP expects all cloud services applying for a Program Certification under the Li-SaaS Conversion initiative to comply with the Consolidated Rules for 2026. This means you will need to submit an application by April 26, 2027.
+
+> [!TIP]
+>
+> **Applying for FedRAMP Certification**
+>
+> Simply follow the [Applying for FedRAMP Certification](<https://www.fedramp.gov/2026/reference/fedramp-certification/#applying-for-fedramp-certification>) rules when you are ready to apply.
+
+Most CR26 rulesets can be rapidly adopted without considerable investment or a new independent assessment. FedRAMP will allow applicants to apply using legacy rules in limited situations as long as the CR26 gaps are properly tracked as vulnerabilities and a Corrective Action Plan for migrating to each ruleset is in place.
+
+The following quick references will help providers understand where to focus their effort in preparing an application.
+
+> [!WARNING]
+>
+> **FedRAMP will be flexible in some cases depending on demonstrated progress and commitment.**
+>
+> We understand that some cloud services may have recently completed a legacy assessment against legacy Rev5 rules and it might not make sense to invest in a full reassessment at this time. Cloud services with active Li-SaaS Certifications may apply for a FedRAMP Rev5 Class B or C Certification with CR26 partially implemented as long as all gaps are tracked as vulnerabilities and Corrective Action Plans are supplied to address these gaps before the next assessment.
+
+### Rulesets That Must Be Fully Implemented
+
+| Ruleset | Grace Period for Corrective Action | Notes |
+| --- | --- | --- |
+| [MKT (Marketplace Listing)](<https://www.fedramp.gov/2026/reference/marketplace-listing/#general-provider-responsibilities>) | None | Make sure you have addressed all the updated Marketplace Listing rules that apply. |
+| [CPO (Certification Package Overview)](<https://www.fedramp.gov/2026/reference/certification-package-overview/>) | None | You must address all applicable CPO rules in your application, but some aspects of CPO-CSO-OVR (Overview of the Cloud Service Offering) may not apply if there is a partial implementation in other areas. |
+| [SCG (Secure Configuration Guide)](<https://www.fedramp.gov/2026/reference/secure-configuration-guide/>) | None | This has been mandatory since early 2026. |
+| [MAS (Minimum Assessment Scope)](<https://www.fedramp.gov/2026/reference/minimum-assessment-scope/>) | None | Transition to the MAS from a historical boundary approach will benefit all cloud service providers with minimal negative impact. |
+| [CMU (Cryptographic Module Use)](<https://www.fedramp.gov/2026/reference/cryptographic-module-use/>) | None | You're already doing this. |
+| [VDR (Vulnerability Detection and Response)](<https://www.fedramp.gov/2026/reference/vulnerability-detection-and-response/>) | Grace Period Ends 2027-03-07 | The VDR/VER Migration Rules apply - submission with a VDR/VER Migration Progress Report that includes Corrective Action Plans may be accepted if the gaps are not excessive. |
+| [VER (Vulnerability Evaluation and Reporting)](<https://www.fedramp.gov/2026/reference/vulnerability-evaluation-and-reporting/>) | Grace Period Ends 2027-03-07 | The VDR/VER Migration Rules apply - submission with a VDR/VER Migration Progress Report that includes Corrective Action Plans may be accepted if the gaps are not excessive. |
+| [CCM (Collaborative Continuous Monitoring)](<https://www.fedramp.gov/2026/reference/collaborative-continuous-monitoring/>) | None | All applicable CCM rules should be addressed in the application, and you're already doing most of this (but now you get to do it quarterly instead of monthly!). |
+| [AFC (Addressing FedRAMP Communication)](<https://www.fedramp.gov/2026/reference/addressing-fedramp-communication/>) | None | This has been mandatory since early 2026. |
+| [IEC (Incident Evaluation and Communication)](<https://www.fedramp.gov/2026/reference/incident-evaluation-and-communication/>) | None | All applicable IEC rules should be addressed in the application, the updated rules should be easy to address. |
+| [SCN (Significant Change Notification)](<https://www.fedramp.gov/2026/reference/significant-change-notification/>) | None | All applicable SCN rules should be addressed in the application, and hopefully you've already adopted this ruleset. |
+
+### Rulesets That May Be Partially Implemented
+
+| Ruleset | Grace Period for Corrective Action | Notes |
+| --- | --- | --- |
+| [FRC (FedRAMP Certification)](<https://www.fedramp.gov/2026/reference/fedramp-certification/>) | Until next annual assessment | You must address all applicable FRC rules in your application, but parts of some rules such as [FRC-CSO-PKG (FedRAMP Certification Package)](<https://www.fedramp.gov/2026/reference/fedramp-certification/#fedramp-certification-package>) may be partially implemented because the SDR ruleset may be partially implemented. In general, all other FRC rules should be addressable without rework. |
+| [IVV (Independent Verification and Validation)](<https://www.fedramp.gov/2026/reference/independent-verification-and-validation/>) | Until next annual assessment | If you have already completed an assessment following the legacy assessment rules, that is sufficient for initial application, however all IVV rules must be addressed by the next annual assessment. If you haven't completed an assessment yet, a hybrid model that mostly follows the original model is acceptable if you are not ready for a modern IVV assessment. |
+| [SDR (Security Decision Record)](<https://www.fedramp.gov/2026/reference/security-decision-record/>) | Until the next annual assessment | You must supply a Security Decision Record that addresses all FedRAMP Rules, however [SDR-CSF-CTF (Rev5 Controls)](<https://www.fedramp.gov/2026/reference/security-decision-record/#rev5-controls>) may be partially implemented as legacy implementations do not require the provider to include their own verification and validation processes; simply supply the information in your control narratives instead. |
+| [CDS (Certification Data Sharing)](<https://www.fedramp.gov/2026/reference/certification-data-sharing/>) | Grace Period Ends 2028-02-01 | Trust Center rules are optional for initial application; all others are required. |
+
+# Endgame Certification
+
+FedRAMP will close the FedRAMP Rev5 Certification pipeline entirely on June 11, 2027 with the intent of completing all outstanding reviews by the end of July 2027. All technical review staff will be realigned to focus entirely on FedRAMP 20x at that time - FedRAMP is not able to maintain two separate review teams running entirely differently processes concurrently past July 2027 because our contract agreement for Rev5 support staff will have ended.
+
+Even with a year of advance warning, we anticipate that both agencies and cloud service providers will not be fully prepared for this deadline or that circumstances outside the agency’s control may lead to unexpected delays that prevent them from completing a review before this deadline.
+
+The Endgame Certification initiative is intended to proactively address this problem by allowing the transfer of late-stage sponsored Agency Certifications over to FedRAMP to complete as a Program Certification; the agency can then complete its ATO aligned to agency priorities based on the materials in the FedRAMP Certification.
+
+---
+
+> [!NOTE]
+>
+> **Please do NOT email info@fedramp.gov with questions about the Rev5 Program Closeout!**
+>
+> FedRAMP is hosting an [Official Rev5 Program Closeout Q&A Megathread](<https://github.com/FedRAMP/community/discussions/203>) in our GitHub Community to ensure that all stakeholders have equal access to all information related to these initiatives.
+>
+> We kindly ask members of our community to post all questions related to this initiatives publicly so that FedRAMP can efficiently use our limited resources to address questions transparently without needing to constantly respond to variations on the same questions from different parties.
+
+---
+
+## Eligibility
+
+Your offering must meet **all** of the following criteria.
+
+1. **Marketplace Status:** Your offering must formally hold Agency Auth in Process status on the FedRAMP Marketplace OR FedRAMP has been notified by an agency that they are sponsoring you by **March 1, 2027**
+2. **Certification Package:** You must have a CR26 FedRAMP Rev5 Certification Package. If you completed your package under the legacy rules, you will need to update it to meet CR26 before applying for Program Certification.
+3. **Sponsor Letter:** Your agency sponsor must provide a letter indicating that the agency may be unable to complete Agency Certification before **April 26, 2027**. This provides a buffer window that enables you to apply for Endgame Certification early and avoid any possible deadline slip that might move the agency's work past June 11, 2027.
+
+FedRAMP will perform a Program Certification at the same Certification Class that the original agency sponsor intended, including Class B, C, or D.
+
+> [!TIP]
+>
+> **Rev5 uplifts in progress are new FedRAMP Certifications!**
+>
+> If an agency is sponsoring an uplift from one FedRAMP Certification Class to a higher class, then the related FedRAMP Certification would be eligible for Endgame Certification.
+
+## Application Timelines
+
+| Date | Action |
+| --- | --- |
+| March 1, 2027 | Pre-application window opens. |
+| April 26, 2027 | Pre-application window closes. |
+| May 26, 2027 | Final day for submitting an application for FedRAMP Certification |
+
+## Pre-Application
+
+You must work with FedRAMP in advance to transfer the initial FedRAMP Certification Path from Agency Certification to Program Certification. This process may begin no earlier than March 1, 2027 and should be completed by April 26, 2027.
+
+> [!WARNING]
+>
+> **Pre-Application will not be available until March 1, 2027.**
+
+- You will be expected to submit a form with a copy of your sponsor letter and probably other information including status and timeline
+- After submitting the form, you will stand by for FedRAMP to contact you and schedule a meeting to review your materials and discuss eligibility
+- FedRAMP will confirm if you are eligible or not and help you create a plan
+
+## Application Process
+
+Follow the Consolidated Rules for 2026 to apply for a FedRAMP Rev5 Program Certification with a CR26 Certification Package prior to May 26, 2027.
+
+# Agency Cloud Use / CAMF Pilot (Government-Only)
+
+# Agency Cloud Authorization Management Framework Pilot
+
+> [!NOTE]
+>
+> **The Agency Cloud Authorization Management Framework Pilot is an internal government initiative.**
+>
+> The public may follow along with this initiative but it is targeted entirely at agency partners.
+
+The [FedRAMP Authorization Act](<https://www.fedramp.gov/2026/authority/law/>) established FedRAMP to provide a *"standardized, reusable approach to security assessment and authorization for cloud computing products and services that process unclassified information used by agencies."* It directs FedRAMP to develop and publish templates, best practices, technical assistance, and other materials to support the authorization of cloud computing products and services consistent with standards and guidelines established by NIST and relevant statutes.
+
+The FedRAMP Cloud Authorization Management Framework supplies modern guidance for agency assessment and authorization of cloud services that are within the [scope of FedRAMP](<https://www.fedramp.gov/2026/scope/>). This framework supplements the NIST Risk Management Framework by indicating specific actions agencies can take while building agency information systems that use external cloud services to process federal information.
+
+## Piloting Before Release
+
+FedRAMP is built on a tradition of piloting new guidance and methods to ensure they are responsive to stakeholder needs based on real-world feedback. The FedRAMP Cloud Authorization Management Framework Pilot will run from January 2027 through June 2027 to allow FedRAMP to work directly with a small set of agencies as they actively apply the Risk Management Framework to the deployment of new agency information systems that use external cloud services. FedRAMP will provide additional administrative support, gather feedback, and ensure that materials are clear and usable by all stakeholders.
+
+This pilot is a part of FedRAMP 20x Phase 4. This section of the website will remain the source of truth for latest information about the Agency Use Pilot, aka the FedRAMP Cloud Authorization Management Framework Pilot.
+
+---
+
+## **Schedule**
+
+The Agency Use Pilot begins in January 2027 for agencies looking to use FedRAMP Certified Rev5 or 20x cloud services.
+
+Learn more at [Schedule](<https://www.fedramp.gov/20x/phase4/use/schedule/index.md>)
+
+---
+
+## **Participation**
+
+Any agency planning to ATO a FedRAMP Certified cloud service between January and May 2027 should seriously consider participating in the new Cloud Authorization Management Framework Pilot.
+
+Learn more at [Participation](<https://www.fedramp.gov/20x/phase4/use/participation/index.md>)
+
+---
+
+## **Rotational Training**
+
+FedRAMP is also offering a reimbursable rotational assignment (or detail) program to receive agency staff for training and additional support during the pilot.
+
+Learn more at [Rotational Training](<https://www.fedramp.gov/20x/phase4/use/rotations/index.md>)
+
+---
+
+## **Who's In**
+
+It's always helpful to know who is actively participating in a formal way and learn a bit more about why they chose to participate.
+
+Learn more at [Who's In](<https://www.fedramp.gov/20x/phase4/use/who/index.md>)
+
+---
+
+## **FedRAMP CAMF**
+
+The FedRAMP Cloud Authorization Management Framework (CAMF) supplies the process for agency use of cloud services in alignment with the NIST Risk Management Framework.
+
+Learn more at [FedRAMP Cloud Authorization Management Framework](<https://www.fedramp.gov/20x/phase4/use/framework/index.md>)
+
+---
+
+# Cloud Authorization Management Framework Pilot Schedule
+
+> [!WARNING]
+>
+> **All dates are subject to change due to unanticipated events!**
+
+This pilot will run from January 2027 to June 2027. The schedule below summarizes key events.
+
+| Start Date (2027) | End Date (2027) | Activities |
+| --- | --- | --- |
+| January 11 | March 18 | Interested agencies prepare for participation in the pilot, select a target cloud service, and complete initial RMF and CAMF activities while engaging with FedRAMP. |
+| March 22 | May 27 | FedRAMP provides hands-on support to agencies as they complete any outstanding Cloud Service Authorization (CSA). |
+| June 1 | June 24 | Participants and FedRAMP collaborate in final feedback sessions to optimize and refine the Cloud Authorization Management Framework and related other materials for official inclusion in the Consolidated Rules. |
+| July 5 | July 29 | FedRAMP (including the FedRAMP Board) works with OMB to formalize the Cloud Authorization Management Framework and related other materials, including OMB's support. |
+| August | \-- | The Cloud Authorization Management Framework and other related materials are officially released and continuously improved. |
+
+# Cloud Authorization Management Framework Pilot Participation
+
+The Cloud Authorization Management Framework (CAMF) Pilot is open to any federal agency that is preparing to use a FedRAMP Certified cloud service in an agency information system. FedRAMP will provide a flexible level of support depending on the demand for participation.
+
+## What Participation Looks Like
+
+Participants will be expected to run a cloud service through the full Cloud Authorization Management Framework process from end to end. This will include identifying agency use cases and needed security capabilities, identifying and assessing FedRAMP Certified cloud services, completing a Cloud Service Authorization, and securely implementing the cloud service.
+
+This timeframe is a rapid turnaround for such a process for agencies that may typically spend many months on each stage of the RMF. Agencies will need to assign staff to coordinate directly with FedRAMP, review policies with their counsel as needed, and prepare pilot policies for use. Then the assessment and implementation work will need to be completed, including the creation of all necessary agency documentation.
+
+> [!TIP]
+>
+> **FedRAMP recommends piloting the CAMF with a low impact GRC automation or SI service.**
+>
+> Consider using this pilot to test out a cloud service for a short pilot period of your own. SI and GRC services (especially those available through OneGov) may consent to an extremely low-cost initial onboarding price that will allow you to test both the new Cloud Authorization Management Framework AND a cloud service you are considering using but aren't ready to commit to a full long-term agreement or ATO.
+
+Expect to have an initial engagement with FedRAMP to discuss plans and schedule, then ongoing engagement with our team on a regular basis as you work through the Cloud Service Authorization. You will have access to a dedicated point of contact to support you.
+
+> [!TIP]
+>
+> **You can improve participation even more through our Rotational Training program!**
+>
+> FedRAMP's [Rotational Training](<https://www.fedramp.gov/20x/phase4/use/rotations/index.md>) program will ensure your team has someone directly embedded in FedRAMP to learn from us during the pilot while also sharing your agency perspective directly with us. They will work part-time at FedRAMP and return with extensive hands-on experience in cloud service assessment and authorization.
+
+## Participation Criteria
+
+To ensure a smooth experience during the pilot, FedRAMP has established the following criteria for agency participation:
+
+1. An Authorizing Official must sponsor participation in the pilot.
+2. Limit 1 cloud service per agency during the pilot.
+3. FedRAMP strongly encourages targeting a low impact ATO for short-term testing or initial operating capacity.
+4. Sufficient staff should be focused on the pilot to ensure the agency can complete the process during the pilot period.
+
+## Applying for Participation
+
+FedRAMP will open official applications on January 11, 2027. We plan to provide a Pilot Charter that can be signed by your Authorizing Official to formally document participation in the pilot and authorize the use of the Cloud Authorization Management Framework for testing.
+
+The primary method for ongoing communication will be [FedRAMP's Agency Liaison Program](<https://www.fedramp.gov/2026/agencies/support/liaisons/>) and associated mailing list. Agencies who are interested in this pilot should ensure that they have a senior federal staff member assigned to participate in the FedRAMP Agency Liaison Program.
+
+If you would like to notify the FedRAMP Director in advance that you are interested in participation in this pilot, or would like to schedule a discussion about participation, please email Pete Waterman directly at pete@fedramp.gov.
+
+# FedRAMP Rotational Training Program
+
+FedRAMP has recently completed its first rotational training engagement and is working on expanding this opportunity to additional agencies. We understand that many programs, like FedRAMP, are struggling with resources and hiring in the current operating environment - but that makes rotational training even more important as it allows federal staff to learn new skills to support a changing set of expectations in a time when cloud security is becoming more important than ever.
+
+> [!TIP]
+>
+> **Details to FedRAMP will be fully reimbursable; there is no cost to the agency.**
+
+## Ideal Participants
+
+Information technology professionals at the GS-13 through GS-15 level will be the best participants, especially if they have the following background:
+
+1. Experience with the Risk Management Framework and your agency cloud security program.
+2. Understanding of agency user needs for cloud security, including both security program staff and end-users.
+3. Experience with security assessment, either hands-on or reviewing assessment reports.
+4. Experience navigating the complexity of continuous monitoring and coordination with system owners.
+
+FedRAMP's senior leadership and about 1/4 of our federal staff are located in GSA Headquarters at 1900 E ST NW, Washington DC. We have many staff working out of other locations and do not require detailees to report to our offices in DC, but it increases collaboration and provides a better rotational training experience if detailees are able to work directly with us in DC multiple times per week.
+
+## Time Commitment
+
+FedRAMP would like rotational training participants to commit to spending a significant amount of their time with us, but we also want them to maintain active connections with their home agency and keep their team and leadership up to date on their assignment.
+
+An ideal engagement, based on our first test, is a commitment to 32 hours per week for 6 month (4 full days per week at FedRAMP, 1 day at the home agency).
+
+We are willing to discuss options for 24 hours per week (3 days at FedRAMP, 2 days at the home agency) as well as shorter assignments such as 3 months. We are also open to longer or full time commitments if an agency is interested.
+
+## How to Apply
+
+FedRAMP will update this page soon to include a sample letter than participants can use to request permission from their supervisor. In the meantime, if you are interested in participating please show this page to your supervisor and discuss how participation might work.
+
+Supervisors or executives that would like to propose participation for one of their staff in this program should email the FedRAMP Director Pete Waterman at pete@fedramp.gov to discuss next steps.
+
+# Agency Participants in the CAMF Pilot
+
+This page will provide information about agency participants once they have formally committed to the CAMF Pilot.
+
+Check back in January to see who's in!
+
+# FedRAMP Cloud Authorization Management Framework (2026 Pilot Edition)
+
+| Version | CR27.v01 |
+| ---: | :--- |
+| **Released** | Thu Dec 10 11:18:08 EST 2026 |
+| **Expires** | July 31, 2027<br>Participating agencies must update to the latest version prior to July 31, 2027. |
+| **Distributed From** | FedRAMP 20x Phase 4 Agency Cloud Use Pilot: [https://www.fedramp.gov/20x/phase4/use](<https://www.fedramp.gov/20x/phase4/use>) |
+| **Web Version** | [https://www.fedramp.gov/20x/phase4/use/framework](<https://www.fedramp.gov/20x/phase4/use/framework>) |
+| **Structured Text Version (for LLMs)** | [https://www.fedramp.gov/20x/phase4/use/framework/index.md](<https://www.fedramp.gov/20x/phase4/use/framework/index.md>) |
+| **Authority** | [The FedRAMP Authorization Act](<https://www.fedramp.gov/2026/authority/law/>) *(44 USC § 3607 - 3616, established in Subtitle I, Title LIX, Subtitle C, Section 5921 of [Public Law 117-263 - James M. Inhofe National Defense Authorization Act for Fiscal Year 2023](<https://www.govinfo.gov/app/details/PLAW-117publ263>))*<br><br>[OMB Memorandum M-24-15](<https://www.fedramp.gov/2026/authority/m-24-15/>) *Modernizing the Federal Risk and Authorization Management Program (FedRAMP)* |
+| **Applicability** | Applies to the use of a FedRAMP 20x or FedRAMP Rev5 Certified cloud services in a new or renewed federal information system by any federal agency participating in the 20x Phase 4 Agency Use Pilot from January to July 2027. Use of this framework is optional until finalized. Future applicability of the finalized framework will be determined in coordination with OMB. |
+
+## **Background and Purpose**
+
+This paper proposes an updated approach to federal agency cloud authorization and management, aligned with the updated requirements for agencies in the 2022 FedRAMP Authorization Act[^/20x/phase4/use/framework/#1] and OMB Memorandum M-24-15[^/20x/phase4/use/framework/#2]. The FedRAMP Cloud Authorization Management Framework (CAMF) helps agencies meet their regulatory and statutory compliance requirements under FISMA et al while increasing the speed, effectiveness, and transparency of cloud service authorization.
+
+Traditionally, external cloud services have been assessed as if they are a federal information system and receive a standalone ATO as if the Authorizing Official is responsible for the operation of the third-party service. However, the Authorizing Official has no actual authority over or responsibility for the operation of the underlying external service itself; the authority and responsibility remain with the cloud service provider and the security expectations are enforced via contract. The Authorizing Official remains responsible for the security of federal information in the cloud service and the Cloud Authorization Management Framework provides a structured assurance process to discharge this responsibility.
+
+The Cloud Authorization Management Framework defines a new agency Cloud Service Authorization process for assessing and authorizing the use of a cloud service, consistent with NIST guidance, that is separate from the agency information system Authorization to Operate (ATO) and the cloud service provider's FedRAMP Certification. The Framework extends traditional FISMA guidance to include special considerations relevant to cloud services and helps agencies prioritize assessment activities. The Cloud Service Authorization is designed to document the assessment and authorization requirements for using the external cloud service within an agency information system.
+
+Agencies will follow the Cloud Service Authorization process to document the formal risk review and determination of the cloud service based on the materials provided in the FedRAMP Certification. The Cloud Service Authorization will document the risks identified and any mitigations required by the agency. The Cloud Service Authorization will be referenced within related control records of the agency's System Security Plan for their related agency information system(s).
+
+This process is developed under the authority and responsibility granted to the General Services Administration in 44 USC § 3609 (a)[^/20x/phase4/use/framework/#3], pursuant to the guidance issued in OMB Memorandum M-24-15, and is consistent with FISMA and OMB Circular A-130. FedRAMP Certification Packages are presumed adequate for use by agencies to meet their statutory and regulatory requirements under FISMA et al under 44 USC § 3613 (e)[^/20x/phase4/use/framework/#4]; this process supplies best practices to use these materials effectively.
+
+### Significant Changes to FedRAMP
+
+The FedRAMP Authorization Act established FedRAMP to accelerate the adoption of secure cloud services by providing "a standardized, reusable approach to security assessment and authorization for cloud computing products and services that process unclassified information used by agencies."[^/20x/phase4/use/framework/#5] This established new statutory authorities and responsibilities for FedRAMP, subject to guidance from the Director of OMB, to ensure FedRAMP was implemented in alignment with FISMA and related OMB guidance.
+
+The FedRAMP-specific guidance supplied by the Director of OMB in Memorandum M-24-15 to supplement Circular A-130 for cloud services opens with a clear and explicit charge that FedRAMP must change: "FedRAMP has provided significant value to date, but the program must change to meet the needs of Federal agencies and the evolving cloud marketplace."[^/20x/phase4/use/framework/#6]
+
+The same guidance explains repeatedly what changes must occur:
+
+- "FedRAMP is a security program that should, in consultation with industry and security experts across the Federal Government, focus Federal agencies and CSPs on the most impactful security features that protect Federal agencies from the most salient threats... FedRAMP is a bridge between industry and the Federal Government, and is expected to thoughtfully navigate situations where unthinking adherence to standard agency practices in a commercial cloud environment could lead to unexpected or undesirable security outcomes."
+- "FedRAMP should not incentivize or require commercial cloud providers to create separate, dedicated offerings for Federal use, whether through its application of Federal security frameworks or other program operations."
+- "FedRAMP is designed to enable use of innovative cloud technologies by Federal agencies in a way that appropriately manages risks. Accordingly, the FedRAMP \[Certification\] process should not only require CSPs to demonstrate security capabilities that meet the expectations of Federal agencies, but should also recognize the value of newer industry practices that offer alternative implementation methods that improve security and/or compensate for controls that would ordinarily be required."
+- "FedRAMP is encouraged to develop a framework that... Redesigns the process for overseeing changes to cloud computing products and services to one that primarily monitors the CSP's change process itself, rather than individual changes."
+- "FedRAMP is encouraged to develop a framework that... Avoids promoting the division of cloud services into commercially-focused and Government-focused instances. In general, to encourage both security and agility, Federal agencies should use the same infrastructure relied on by the rest of CSPs' commercial customer base."
+
+FedRAMP has invested considerable effort over the past 2 years since OMB Memorandum M-24-15, setting into motion a complete transformation of the industry-facing aspects of the program. The Cloud Authorization Management Framework Pilot will continue this transformation through government-wide development and testing of updated procedures for agency use of cloud services under the updated FedRAMP.
+
+Rev5 and 20x Certifications are converging on the same model: Certification Classes, Collaborative Continuous Monitoring through Ongoing Certification reports and Quarterly Reviews, and Certification Data that the provider maintains and shares directly with agencies. Many agencies have struggled to keep pace with these changes due to a lack of resources in the current operating environment, and still treat a FedRAMP package as a static set of documents to review, copy into agency System Security Plan, or supplement with agency-specific requirements on the provider. That is the duplicative work the presumption of adequacy in 44 USC § 3613 (e) is meant to end.
+
+Inspectors General and the Government Accountability Office also continue to cite agencies for not monitoring the cloud services they use in spite of clear instructions in M-24-15 that they retain this responsibility[^/20x/phase4/use/framework/#7]. Agencies need one consistent way to use any FedRAMP Certification, document their own risk decisions, and monitor certified services over time, regardless of Certification Path or Type. This is especially important in the current operating environment.
+
+The Cloud Authorization Management Framework provides guidance for agencies to update their policies and procedures in response to the transformation of FedRAMP. These updated policies and procedures will better meet the needs of agencies in an evolving cloud marketplace and ensure that agencies are responsive to changes in federal use of cloud services and the related statutory and regulatory environment. The Cloud Authorization Management Framework helps agencies align with an updated FedRAMP and maintain that alignment as FedRAMP is continuously updated.
+
+## **Cloud Authorization Management Framework Overview**
+
+This framework introduces a new process for agency review and reuse of FedRAMP Certifications, as required by the FedRAMP Authorization Act. This authorization process is related to but distinct from the Authorization to Operate (ATO) process and is referred to as the **Cloud Service Authorization** (CSA) process.
+
+A Cloud Service Authorization is a determination by an authorizing official or their delegate that the protections documented in a FedRAMP Certification Package for a particular cloud service offering are commensurate with the risk and magnitude of the harm that is likely to result from unauthorized access, use, disclosure, disruption, modification, or destruction of the cloud service offering or the agency customer information it handles.[^/20x/phase4/use/framework/#8] This determination is made in the context of the specific federal information that the cloud service will handle, the specific agency use case(s), the agency's configuration of the cloud service, and the compensating controls that the agency deploys to secure their use of the cloud service.
+
+Cloud Service Authorizations are intended to be used in support of the agency's development of a federal information system following FIPS 199, FIPS 200 and the OMB A-130. These and other statutory and regulatory requirements define the agency's responsibility for managing risk. The Cloud Service Authorization will be referenced by the Authorizations to Operate and System Security and Privacy Plans for related federal information systems to show that the agency has met these obligations with regard to the cloud services used in their information systems.
+
+In some instances, the cloud service may represent the majority of the federal information system. In other cases it may be only a small part. Regardless of the role the cloud service plays in the information system, the Cloud Service Authorization is the mechanism by which the risk of using the cloud service is reviewed and accepted. And the Cloud Authorization Management Framework is the process by which the agency can ensure the external cloud service is implemented, operated, and monitored securely and safely.
+
+## **Alignment with the Risk Management Framework**
+
+Agencies must follow the system life cycle approach documented in the NIST SP 800-37 Risk Management Framework (RMF)[^/20x/phase4/use/framework/#9] to meet statutory and regulatory requirements in the development and oversight of agency information systems.
+
+If an external cloud service within the scope of FedRAMP will be used in the agency information system, they should ALSO complete the following additional tasks in each phase of the RMF process:
+
+| RMF Step | Cloud Authorization Management Framework Tasks |
+| :--- | :--- |
+| Step 1: Prepare | Determine if the agency will likely use cloud services in the agency information system. |
+| Step 2: Categorize | Determine how the cloud service would likely be used (use cases) and what specific information would likely be handled by cloud services. Use this to determine the target FedRAMP Certification Class of cloud services to be used in the information system.<br><br>*Note: Information in cloud services may have different FIPS 199 security categorizations than the overall FIPS 200 impact level of the agency information system.* |
+| Step 3: Select | Document the security capabilities that cloud services must provide for each use case, derived from the selected and tailored control baseline, using the Cloud Security Capabilities Worksheet or by selecting and tailoring a control baseline. *Note: Refer to the CAMF supplemental materials for the latest version of the Cloud Security Capabilities Worksheet.* |
+| Step 4: Implement | Follow the Cloud Authorization Management Framework's Cloud Service Authorization steps to assess the security of cloud services using the FedRAMP Certification materials. This process will include: configure and deploy the cloud service, integrate with agency support systems, document the accepted risks, determine ongoing monitoring requirements, and implement overall agency information system controls (including compensating controls for the cloud service, if applicable). Cloud Service Authorization should be completed prior to completing the RMF Implement Step. *Note: The Cloud Service Authorization Steps are provided below, in this document.* |
+| Step 5: Assess | Ensure that the cloud service is properly configured and implemented. Do **NOT** re-assess the security capabilities of the underlying cloud service itself that was performed for the Cloud Service Authorization, only assess the agency-configured implementation and any mitigating controls operated by the agency. *Note: Use the Secure Configuration Guide supplied by the cloud service to design a service-specific secure configuration.* |
+| Step 6: Authorize | If authorized, notify FedRAMP that a Cloud Service Authorization has been included in an agency Authorization to Operate. *Note: Documented with instructions in the Consolidated Rules for 2026 as [AGU-AGC-NAA (Notify FedRAMP After Authorization)](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#notify-fedramp-after-authorization>)* |
+| Step 7: Monitor | Ensure that the agency's configuration of the cloud service is continuously operated as documented by the agency's risk management decisions, and follow the expectations documented in the Cloud Service Authorization to maintain ongoing situational awareness about the security and privacy posture of the cloud service offering itself. *Note: Agencies should invest less effort and resources into the oversight of low risk services, but more effort and resources into the oversight of high risk services.* |
+
+## **Cloud Service Authorization Steps**
+
+A Cloud Service Authorization follows an abbreviated sub-cycle of the Risk Management Framework that takes place during the Implement & Monitor Steps. Each of these stages are described below.
+
+![Cloud Service Authorization Steps](<https://www.fedramp.gov/20x/phase4/use/framework/CAMF-ring.svg>)
+
+### Risk Management Framework - Implement Step
+
+The Cloud Service Authorization tasks during the **Risk Management Framework Implement Step** are:
+
+| CSA Step | Tasks |
+| :--- | :--- |
+| Review | Review FedRAMP Certification materials for candidate cloud service offerings and compare them against the agency's expected cloud security capabilities to determine if the cloud service provides sufficient protection. Determine if compensating controls, specific feature requests, or other requirements can offset any gaps in protection. Engage with the cloud service provider directly to understand their offering, business goals and assumptions. Engage with FedRAMP and other agency users of the cloud service offering for secondary opinions and additional information to help in a determination. *Note: Refer to the CAMF supplemental materials for the latest version of the Cloud Security Capabilities Worksheet.* |
+| Approve or Deny | **Approval of Cloud Service Authorization**: Document the reasons for the approval and the expectations for implementation and ongoing monitoring. Include documentation of any critical compensating controls that must be in place and any monitoring of particularly sensitive aspects of the cloud service offering. Outline the requirements and expectations for deployment and any special contract requirements. **Denial of Cloud Service Authorization**: Document the reasons for denial and share with FedRAMP if the denial is related to inadequacies in the FedRAMP Certification materials. *Note: Agencies must follow [AGU-AGC-NAI](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#notify-additional-information-requests>) and [AGU-AGC-NAR](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#no-additional-security-requirements>) and any other applicable [Agency Use Rules](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#agency-use-of-fedramp-certified-cloud-services>) as determined by the agency in this step.* |
+| Deploy | Complete the deployment of the cloud service offering within the agency information system, ensuring it is configured properly and that the configuration is documented within the information system's System Security Plan. |
+
+### Risk Management Framework - Monitor Step
+
+The Cloud Service Authorization tasks during the **Risk Management Framework Monitor Step** are:
+
+| CSA Step | Tasks |
+| :--- | :--- |
+| Observe | Ensure that changes in risk and security posture of the cloud service (including features and capabilities that might impact existing decisions), provided in ongoing FedRAMP Collaborative Continuous Monitoring, are monitored as appropriate within the overall monitoring of the agency information system. *Note: Agencies will at a minimum use [AGU-USE-NFC](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#notify-fedramp-of-monitoring-concerns>), [AGU-USE-ROR](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#review-ongoing-certification-reports>), [AGU-USE-NPC](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#designate-senior-official>), and [AGU-USE-DSO](<https://www.fedramp.gov/2026/agencies/rules/agency-use/#designate-senior-official>) in this step.* |
+
+## **Shared Responsibilities**
+
+External cloud services almost always follow the same path for shared responsibilities - the provider is responsible for ongoing security of all aspects of the service that are not configurable by the agency, while the agency is always responsible for securely configuring and operating the service while monitoring its use of the service. FedRAMP is always responsible for ensuring that providers supply sufficient assurance materials and meet ongoing FedRAMP Certification requirements.
+
+Agencies should be aware that FedRAMP does not establish agreements or contracts with cloud service providers. Agencies with established contracts have more options to enforce specific behaviors with cloud service providers than FedRAMP, especially if a cloud service provider may be violating their contract. FedRAMP's only lever is to take administrative action generally limited to the revocation of FedRAMP Certification.
+
+### FedRAMP Certification (Commercial & Commercial GovCloud)
+
+Under the Cloud Authorization Management Framework, agencies do not play a direct role in FedRAMP Program Certification for commercial services including those that offer a distinct service exclusively for government tenants (often referred to as a commercial GovCloud).
+
+| FedRAMP | Cloud Service Provider |
+| :--- | :--- |
+| Develops, coordinates, and implements the cloud security assessment and assurance rules. | Follows the FedRAMP rules to make commitments and provide assessment and assurance materials. |
+| Reviews applications for FedRAMP Certification and grants or denies FedRAMP Certification. | Obtains and maintains FedRAMP Certification. |
+| Regularly updates FedRAMP rules based on emerging trends and risks. | Regularly adopts updated FedRAMP rules. |
+| Develops and maintains relationships with industry, especially industry trade associations, to better understand the needs and expectations of the private sector. | Supplies feedback, updates, questions, and supports partnerships to improve government-wide security. |
+| Sets high-level requirements for machine-readable formatting and data structures to optimize automation. | Implements machine-readable formatting and data structures necessary to share assurance data that is optimized for automation. |
+| Provides guidance for the use of independent assessment services to improve the quality and accuracy of assurance materials. | Follows guidance in the use of independent assessment services to improve the quality and accuracy of assurance materials. |
+| Engages frequently with the public in various forms on all changes to FedRAMP. | Complains about FedRAMP all of the time and asks it to do everything for agencies. |
+
+### Cloud Service Authorization
+
+| FedRAMP | Cloud Service Provider | Agency |
+| :--- | :--- | :--- |
+| Provides the process for agencies to follow, including guidance, templates, and best practices. | Supports agencies through assurance engineering and customer support during the process. | Follows the Cloud Service Authorization process to assess, document, and accept or reject the risk of using the cloud service. |
+| Provides best practices on acquisition contract terms related to security & compliance for cloud services. | Agrees or rejects the contract terms proposed by the agency. | Uses contract terms to enforce cloud service provider responsibility for meeting FedRAMP Certification and any other special requirements. |
+| Collects information from agencies when the materials in the FedRAMP Certification Package are insufficient for the agency's determination. | Decides whether or not to provide additional information to complete the customer acquisition. | Notifies FedRAMP when they determine the FedRAMP Certification Package materials are insufficient. |
+| Provides a base level of continuous monitoring for all Program Certified cloud service providers to ensure they are meeting requirements and to identify trends or other concerns. | Supplies continuous monitoring materials that are optimized for the customer experience to all necessary parties. | Monitors the supplied continuous monitoring materials, as documented in the Cloud Service Authorization commensurate with the risk, to maintain awareness of any changes to circumstances that require an update to the risk determination of the Cloud Service Authorization. |
+| Through the Technical Advisory Group, provides direct guidance and advice to agencies adopting specific cloud services and coordinates multi-agency Cloud Service Authorizations for high-demand products with industry. | Works with FedRAMP to supply assurance engineering resources to support any multi-agency Cloud Service Authorization activities. | Leverages the Technical Advisory Group to understand the full scope and concerns of a FedRAMP Certification decision and to accelerate multi-agency adoption of critical services. |
+| Tracks overall agency use based on information provided by agencies and cloud service providers. | Supplies FedRAMP with information about agency customers and usage as needed. | Supplies FedRAMP with information about agency usage as needed. |
+
+### Agency Authorization to Operate
+
+| FedRAMP | Agency | Cloud Service Provider |
+| :--- | :--- | :--- |
+| Supplies the modular Information Security Program policy templates, a Cloud Default Customer Responsibility Workbook and the Cloud Security Capabilities Worksheet to help agencies meet their obligations. | Follows the statutory and regulatory requirements to develop and deploy secure agency information systems, including FIPS 199, FIPS 200, the OMB A-130, the Risk Management Framework, and the Cloud Authorization Management Framework. | N/A |
+| Provides requirements and enforcement for the Secure Configuration Guide that cloud service providers supply. | Uses the Secure Configuration Guide to securely implement and configure any leveraged cloud services, and document the related controls and enforcement. | Supplies the Secure Configuration Guide and associated capabilities for agencies to use. |
+| Supplies the Cloud Information Security Continuous Monitoring Program policy templates to help agencies meet their obligations. | Follows their Cloud Information Security Continuous Monitoring policy to monitor the overall information system operated by the agency that uses cloud services. | N/A |
+
+### Agency Sponsored FedRAMP Certification
+
+To ensure a consistent process across the federal government and for all cloud service providers, FedRAMP will no longer recognize agency "sponsored" FedRAMP Certifications after June 11, 2027. An agency that is interested in using a cloud service that does not have a FedRAMP Certification may require that service to obtain a FedRAMP Certification directly from FedRAMP as part of a conditional award. In these cases FedRAMP recommends that agencies encourage progressive certification, requiring a FedRAMP Class A or B Certification for initial testing and onboarding with an upgrade to FedRAMP Class C or D being required based on timelines for full operating capacity of the agency information system (if applicable).
+
+## **Cloud Authorization Management Framework Supplemental Materials**
+
+The Cloud Authorization Management Framework will be supplemented by the following materials, to be developed and refined throughout the Pilot:
+
+1. Modular Information Security Program & Information Security Continuous Monitoring Program policy templates for integrating the FedRAMP Cloud Authorization Management Framework into official agency procedures.
+2. Templates for Cloud Service Authorizations, including human-readable and machine-readable versions.
+3. A FedRAMP Cloud Default Customer Responsibility Workbook to help agencies select and tailor controls for federal information systems that use cloud services.
+4. A simple Cloud Security Capabilities Worksheet to help agencies select, tailor, and assess the security capabilities of cloud services to ensure they are commensurate with the protection needed by the agency.
+
+These materials will help agencies consistently and effectively meet their statutory and regulatory requirements for the use of cloud services without needing to separately develop and interpret processes and procedures to follow the FedRAMP process.
+
+Supplemental materials will be provided on the [FedRAMP 20x Phase 4 - Agency Use Pilot](<https://www.fedramp.gov/20x/phase4/use/>) web page at [https://www.fedramp.gov/20x/phase4/use/](<https://www.fedramp.gov/20x/phase4/use/>). These materials will likely be updated based on agency feedback more frequently during the pilot.
+
+## **Next Steps for Adoption**
+
+The FedRAMP Cloud Authorization Management Framework will be piloted with interested agencies to ensure this approach meets agency needs and provides an appropriately reusable policy framework. This pilot will operate from January 2027 to the end of July 2027. Formal final guidance will be approved by OMB and released prior or shortly after the expiration of this pilot based on pilot outcomes.
+
+FedRAMP will provide additional support for each pilot participant, including guided implementation meetings and feedback sessions along with a directly assigned liaison from the FedRAMP PMO during the implementation phase.
+
+FedRAMP is also offering an embedded rotational training opportunity for interested agencies by accepting fully reimbursable detail assignments to FedRAMP from agencies. Participants will be expected to work 24-32 hours per week with FedRAMP for 3-6 months and will participate directly in reviews and oversight while receiving training from the FedRAMP team on the full review process and the FedRAMP Cloud Authorization Management Framework.
+
+Participating agencies should use the CAMF and supplemental materials in conjunction with the applicable FedRAMP Consolidated Rules, including Agency Use, Collaborative Continuous Monitoring, and Vulnerability Evaluation and Reporting. Agencies **must** also maintain agency-wide policy aligned with M-24-15.
+
+The details of the pilot will change over time. Please see the [FedRAMP 20x Phase 4 - Agency Use Pilot](<https://www.fedramp.gov/20x/phase4/use/>) web page at [https://www.fedramp.gov/20x/phase4/use/](<https://www.fedramp.gov/20x/phase4/use/>) for details.
+
+[^/20x/phase4/use/framework/#1]: The FedRAMP Authorization Act: [https://www.fedramp.gov/2026/authority/law/](<https://www.fedramp.gov/2026/authority/law/>)
+
+[^/20x/phase4/use/framework/#2]: OMB Memorandum M-24-15: [https://www.fedramp.gov/2026/authority/m-24-15/](<https://www.fedramp.gov/2026/authority/m-24-15/>)
+
+[^/20x/phase4/use/framework/#3]: 44 USC § 3609 (a) The Administrator shall - (1) in consultation with the Secretary, develop, coordinate, and implement a process to support agency review, reuse, and standardization, where appropriate, of security assessments of cloud computing products and services, including, as appropriate, oversight of continuous monitoring of cloud computing products and services, pursuant to guidance issued by the Director pursuant to section 3614; ... (3) develop and publish templates, best practices, technical assistance, and other materials to support the authorization of cloud computing products and services and increase the speed, effectiveness, and transparency of the authorization process, consistent with standards and guidelines established by the Director of the National Institute of Standards and Technology and relevant statutes; ... (7) coordinate with the FedRAMP Board, the Director of the Cybersecurity and Infrastructure Security Agency, and other entities identified by the Administrator, with the concurrence of the Director and the Secretary, to establish and regularly update a framework for continuous monitoring under section 3553;
+
+[^/20x/phase4/use/framework/#4]: 44 USC § 3613 (e) (1) In general.--The assessment of security controls and materials within the authorization package for a FedRAMP \[Certification\] shall be presumed adequate for use in an agency authorization to operate cloud computing products and services.
+
+[^/20x/phase4/use/framework/#5]: 44 USC § 3608 Federal Risk and Authorization Management Program
+
+[^/20x/phase4/use/framework/#6]: OMB Memorandum M-24-15 Section II. Vision
+
+[^/20x/phase4/use/framework/#7]: OMB Memorandum M-24-15 Section VII. Roles and Responsibilities, (d) Agencies: "To further strengthen the FedRAMP program, each agency must: ... (5) Continuously diagnose and mitigate against cyber threats and vulnerabilities associated with usage of cloud service offerings; ... (10) Regularly review continuous monitoring materials provided by CSPs, and provide timely and actionable feedback as necessary to manage risk to the Government."
+
+[^/20x/phase4/use/framework/#8]: 44 USC § 3554 (a) (1) (A) aka FISMA et al
+
+[^/20x/phase4/use/framework/#9]: https://csrc.nist.gov/pubs/sp/800/37/r2/final
+
+# Cloud Authorization Management Framework Supplemental Materials
+
+> [!CAUTION]
+>
+> **Supplementary materials are not yet available!**
+>
+> These materials are going through final review at FedRAMP. We apologize for the inconvenience.
+>
+> We plan to release these materials no later than the first week of January and will notify the Agency Liaisons list when they are available.
+
+## Proposed Supplemental Materials
+
+| Materials | Purpose |
+| --- | --- |
+| Modular Information Security Program & Information Security Continuous Monitoring Program policy templates | Enables agencies to easily integrate the FedRAMP Cloud Authorization Management Framework into official agency procedures. |
+| Cloud Service Authorizations Templates | Reusable template to document the review and decisions for using a cloud service to prove that relevant policies have been followed, including human-readable and machine-readable versions. |
+| FedRAMP Cloud Default Customer Responsibility Workbook | Helps agencies select and tailor controls for federal information systems that use cloud services. |
+| Cloud Security Capabilities Worksheet (Prototype) | Helps agencies select, tailor, and assess the security capabilities of cloud services to ensure they are commensurate with the protection needed by the agency. |
+
+# PDF Version of the FedRAMP Cloud Authorization Management Framework
+
+> [!WARNING]
+>
+> **This document is available as a PDF but it may be out of date!**
+>
+> FedRAMP does not anticipate making significant changes to the Cloud Authorization Management Framework during the pilot but the latest version will always be available here.
+
+| Version | CR27.v01 |
+| ---: | :--- |
+| **Released** | Thu Dec 10 11:18:08 EST 2026 |
+| **Expires** | July 31, 2027<br>Participating agencies must update to the latest version prior to July 31, 2027. |
+|  | **[Cloud Authorization Management Framework (PDF)](<https://www.fedramp.gov/20x/phase4/use/framework/fedramp-cloud-authorization-management-framework.pdf>)** |
+
+# A-130 Class G Pilot (Government-Only)
+
+# The A-130 Class G Pilot
+
+> [!NOTE]
+>
+> **The A-130 Class G Pilot is an internal government initiative.**
+
+Beginning in January 2027, FedRAMP will pilot Class G Certification for cloud services that federal agencies operate for use by other agencies. The pilot will use the provider agency’s existing authorization to operate under OMB Circular A-130. FedRAMP will work with participating agencies to determine what additional information their customers need to evaluate and use a shared service.
+
+Agency providers with existing Marketplace listings and agency providers seeking their first listing can both participate. FedRAMP will meet with each interested agency to discuss how the rules apply to its offering and support its transition.
+
+---
+
+## **Pilot Overview for Offline Reference**
+
+This document contains a full overview of the A-130 Class G Pilot, including the full Agency-Provided Offerings ruleset, for offline reference by agencies. Agencies should rely on the information on this web page for the latest updates but may use this PDF as needed with stakeholders that expect offline documents.
+
+Download the [A-130 Class G Pilot guide for agency-provided offerings (PDF)](<https://www.fedramp.gov/20x/phase4/g/a-130-class-g-pilot-agency-provided-offerings.pdf>)
+
+---
+
+## **Background**
+
+Agency providers already assess, authorize, and monitor their own systems. The Agency-Provided Offerings rules explain how other agencies can reuse that work.
+
+Learn more at [Background](<https://www.fedramp.gov/20x/phase4/g/background/index.md>)
+
+---
+
+## **Schedule**
+
+The pilot begins in January 2027. Interested agency providers can begin their transition as early as December 2026 after a kickoff meeting with FedRAMP.
+
+Learn more at [Schedule](<https://www.fedramp.gov/20x/phase4/g/schedule/index.md>)
+
+---
+
+## **Participation**
+
+The pilot is open to all agency-provided cloud services that meet the eligibility requirements, including offerings without a FedRAMP Marketplace listing. System owners can contact the [FedRAMP Director](<mailto:pete@fedramp.gov>) to participate.
+
+Learn more at [Participation](<https://www.fedramp.gov/20x/phase4/g/participation/index.md>)
+
+---
+
+## **Who's In**
+
+Federal agencies that operate shared cloud services can participate as agency providers.
+
+Learn more at [Who's In](<https://www.fedramp.gov/20x/phase4/g/who/index.md>)
+
+---
+
+## **Rules**
+
+All Class G offerings follow the same Agency-Provided Offerings rules. The agency authorization determines which impact level the offering carries.
+
+Learn more at [Rules](<https://www.fedramp.gov/20x/phase4/g/rules/index.md>)
+
+---
+
+## **Related RFCs**
+
+FedRAMP proposed the pathway in RFC-0032, Offerings By Government. Public Notice NTC-0019 announced the outcome and the Class G Pilot.
+
+Learn more at [Related RFCs](<https://www.fedramp.gov/20x/phase4/g/rfcs/index.md>)
+
+---
+
+# Background on the A-130 Class G Pilot
+
+When a federal agency operates a cloud service for other agencies, it already has an authorizing official responsible for accepting the risks of operating that service. OMB Circular A-130 and the Federal Information Processing Standards and NIST publications that support it govern how the agency secures, assesses, authorizes, and monitors the system. Offering the service to other agencies also brings it within the scope of FedRAMP under OMB Memorandum M-24-15.
+
+The Agency-Provided Offerings (APO) ruleset establishes a new FedRAMP Certification pathway specifically for agency-provided cloud services that already meet government information security regulations. This ruleset exempts agency-provided cloud services from FedRAMP rules that are designed for the assessment and assurance of commercial cloud services whose operators are not subject to the rules and regulations that apply to agencies.
+
+Under this pathway, FedRAMP relies on the provider agency’s authorization and ongoing oversight. A customer agency can use the provider’s authorization materials to decide whether the service is appropriate for its own use. Each customer agency remains responsible for authorizing the systems in which it uses the service.
+
+## From Offerings By Government to Class G
+
+The ruleset completed initial FedRAMP Board review in June 2026. FedRAMP published it for public comment in August under the name *Offerings By Government*. The proposal mapped an agency’s authorization to an existing FedRAMP Certification Class based on impact level. For example, an offering with a Moderate impact authorization could receive a Class C Certification. The comment period closed in September. [RFC-0032 Offerings By Government](<https://www.fedramp.gov/rfcs/0032/>)
+
+On November 16, 2026, FedRAMP announced a single Certification Profile for agency-provided offerings. Its Certification Type is A-130, its Class is G, and its path is Agency Certification. The agency authorization’s FIPS-200 impact level (Low, Moderate, or High) is recorded separately. All Class G offerings follow the same FedRAMP rules. Each agency provider implements the control baseline appropriate to its offering’s impact level. [NTC-0019 Outcome of RFC-0032 and Class G Pilot Announcement](<https://www.fedramp.gov/notices/0019/>)
+
+## Agency-Provided Offerings
+
+To be eligible for a FedRAMP Class G Certification, agency-provided cloud service offerings must meet all of the following requirements:
+
+1. The cloud service offering is within the scope of FedRAMP (especially, it is a shared service intended to be used by multiple agencies).
+2. The cloud service offering is operated by an agency (including under direct contract where legally relevant).
+3. The authorizing official, system owner, privacy official, and all other key RMF roles are filled by appropriate federal officials or contractors operating under authority and responsibility delegated from federal officials.
+
+System owners who are unsure whether their offering meets these requirements should consult with appropriate counsel.
+
+# A-130 Class G Pilot Schedule
+
+The A-130 Class G Pilot is operating under an informal schedule to maximize participation and convenience for agencies that wish to participate. This pilot will run throughout FedRAMP 20x Phase 4, which began in FY27 Q1 and will end in FY27 Q3.
+
+FedRAMP recommends that agencies plan on developing their Class G Certification Package between January 2027 and April 2027, to submit for a Class G Certification by May 2027. FedRAMP will finalize Class G Rules and open a formal non-pilot pipeline in FY27 Q4.
+
+| Start Date | End Date (2027) | Activities |
+| --- | --- | --- |
+| November 16, 2026 | April 26, 2027 | Agency providers develop Class G Certification packages for agency-provided offerings within the scope of this pilot. |
+| January 1, 2027 | June 10, 2027 | Agency providers may submit their Class G Certification package at any time during this period to apply for a Class G FedRAMP Certification. |
+
+# A-130 Class G Pilot Participation
+
+The pilot is open to federal agencies that operate eligible shared cloud services for other agencies. Agency providers with an existing FedRAMP Marketplace listing and those seeking their first listing can both participate.
+
+## Scope of Agency-Provided Offerings
+
+To be eligible for a FedRAMP Class G Certification, agency-provided cloud service offerings must meet all of the following requirements:
+
+1. The cloud service offering is within the scope of FedRAMP (especially, it is a shared service intended to be used by multiple agencies).
+2. The cloud service offering is operated by an agency (including under direct contract where legally relevant).
+3. The authorizing official, system owner, privacy official, and all other key RMF roles are filled by appropriate federal officials or contractors operating under authority and responsibility delegated from federal officials.
+
+System owners who are unsure whether their offering meets these requirements should consult with appropriate counsel.
+
+## Agency Class G Pilot Participation
+
+If you are the system owner of an eligible offering, email the FedRAMP Director at [pete@fedramp.gov](<mailto:pete@fedramp.gov>) to express interest. FedRAMP will meet with your agency to discuss how the rules apply to your offering and help you plan the transition.
+
+The pilot begins in January 2027. After a kickoff meeting with FedRAMP, your agency may begin its transition as early as December 2026. During the pilot, FedRAMP will work with participating agencies to check that the rules are clear and that customers have the information they need to use a shared service. [NTC-0019 Class G Pilot Announcement](<https://www.fedramp.gov/notices/0019/>)
+
+# Agency Class G Pilot Participants
+
+This page shows the agency-provided offerings that have confirmed their participation in the Class G Pilot.
+
+If you are the system owner of an eligible offering, email the FedRAMP Director at [pete@fedramp.gov](<mailto:pete@fedramp.gov>) to express interest. FedRAMP will meet with your agency to discuss how the rules apply to your offering and help you plan the transition.
+
+## Confirmed Participants
+
+<table>   <colgroup>     <col style="width: 150px">     <col>     <col>   </colgroup>   <thead>     <tr><th scope="col">Logo</th><th scope="col">Agency</th><th scope="col">Offering</th></tr>   </thead>   <tbody>     <tr>       <td><img alt="USDA logo" src="https://www.fedramp.gov/assets/img/logos/CSP_logos/USDA%20Logo.png" width="150"></td>       <td><a href="https://usda.gov">U.S. Department of Agriculture</a></td>       <td><a href="https://www.fedramp.gov/marketplace/products/FR2419559532/">Connect.gov</a></td>     </tr>     <tr>       <td><img alt="Cloud.gov logo" src="https://www.fedramp.gov/assets/img/logos/CSP_logos/Cloud.gov%20Logo.png" width="150"></td>       <td><a href="https://www.gsa.gov/">U.S. General Services Administration</a></td>       <td><a href="https://www.fedramp.gov/marketplace/products/F1607067912/">Cloud.gov</a></td>     </tr>     <tr>       <td><img alt="Login.gov logo" src="https://www.fedramp.gov/assets/img/logos/CSP_logos/Login.gov%20Logo.png" width="150"></td>       <td><a href="https://www.gsa.gov/">U.S. General Services Administration</a></td>       <td><a href="https://www.fedramp.gov/marketplace/products/FR1829538820/">Login.gov</a></td>     </tr>   </tbody> </table>
+
+# Agency-Provided Offerings Rules
+
+## **Definitions**
+
+**FRD-AGP** Agency Provider
+
+> The federal agency provider responsible for a cloud service offering in the context of FedRAMP Certification under the Agency-Provided Offering ruleset.
+
+**FRD-APO** Agency-Provided Offering
+
+> A cloud service offering within the scope of agency-provided offerings; that is, a cloud service offering operated by an agency and offered as a shared service to other agencies.
+
+## **Agency Provider Responsibilities**
+
+**APO-APR-PFR** Pick One FedRAMP Certification
+
+> Agency Providers MUST obtain and maintain only one FedRAMP Certification for an agency-provided offering.
+>
+> *Note: Agency providers may maintain two FedRAMP Certifications during the initial transition to Class G; FedRAMP recommends that all new agency-provided offerings obtain a Class G FedRAMP Certification.*
+
+**APO-APR-ATO** Authorization to Operate
+
+> Agency Providers MUST obtain and maintain an agency authorization to operate for an agency-provided offering, following the requirements and expectations of the OMB A-130 and related requirements, that accepts the risk of allowing other agencies to also use the agency-provided offering.
+
+**APO-APR-POI** Public Offering Information
+
+> Agency Providers MUST publicly share up-to-date information about the agency-provided offering in both human-readable and JSON formats, including at least the following information:
+>
+> 1. FedRAMP ID
+> 2. Service Model
+> 3. Deployment Model
+> 4. Business Category
+> 5. FIPS-200 Information System Impact Level (Low, Moderate, or High)
+> 6. Authorizing Official Position Information (agency, title, etc. - personal name not required)
+> 7. Potential Customer Point of Contact Information
+> 8. Security Contact Information
+> 9. Product Website Link
+> 10. Link to Product Logo
+> 11. Overall Service Description
+> 12. Link to Secure Configuration Guidance
+> 13. Overview of documentation supplied by the agency provider for the agency-provided offering
+> 14. Instructions on how to request authorization materials
+> 15. Date of the next upcoming continuous collaborative monitoring meeting (if the agency provides such)
+>
+> *Note: A JSON schema will be provided for this information. This information would typically be shared on the cloud service offering’s web page.*
+
+**APO-APR-MKT** FedRAMP Marketplace and Application
+
+> Agency Providers MUST apply for a FedRAMP Marketplace listing and a FedRAMP Certification assessment from FedRAMP to have their agency-provided cloud service offering FedRAMP Certified; agency providers are encouraged to engage directly with FedRAMP early in this process and will receive additional support from FedRAMP to complete the process.
+
+**APO-APR-ADS** Authorization Data Sharing
+
+> Agency Providers MUST supply authorization materials to current and prospective agency customers directly, using either a FedRAMP-compatible trust center or similar agency approved mechanism to distribute authorization materials; these materials are likely to include at least the following:
+>
+> 1. System Security and Privacy Plan
+> 2. Incident Response Plan
+> 3. Secure Configuration Guidance
+> 4. Agency Use Template / Customer Responsibility Matrix
+> 5. Agency Customer Support and Security Support Information
+> 6. Collaborative Continuous Monitoring Plan
+> 7. FedRAMP Agency-Provided Offerings Ruleset Implementation Summaries
+>
+> *Note: FedRAMP will not oversee package access or provide a centralized repository for offerings by agency, the overhead of supporting this activity should be baked into the transition to the Agency Provided FedRAMP Certification Path.*
+
+**APO-APR-IMP** Implementation Summary
+
+> Agency Providers MUST supply an implementation summary to all necessary parties that provides a high level summary of the implementation and justification for each rule in this FedRAMP Agency-Provided Offerings ruleset.
+>
+> *Note: This ensures potential agency customers have quick access to information that can be used to make an initial informed decision about potential use of the agency-provided cloud service offering. For example, some agencies may determine they will not use agency-provided cloud services that do not provide quarterly continuous monitoring reports or information on transformative changes.*
+
+**APO-APR-SCG** Secure Configuration Guidance
+
+> Agency Providers MUST supply guidance for agency tenants that explains how to securely configure and operate the cloud service.
+
+**APO-APR-AFC** Addressing FedRAMP Communication
+
+> Agency Providers MUST promptly and appropriately respond to urgent security communications from FedRAMP, preferably by designating a FedRAMP Security Inbox to receive email from FedRAMP and agency partners; this FedRAMP Security Inbox email should be clearly marked in the information provided to FedRAMP.
+
+**APO-APR-AUN** Agency Use Notifications
+
+> Agency Providers MUST promptly notify FedRAMP each time a new agency customer authorizes the use or operation of the agency-provided cloud service, along with any changes to existing customer use.
+>
+> *Note: The FedRAMP Authorization Act requires agencies notify FedRAMP when using a FedRAMP Certification to authorize the use of a cloud service; this rule enables interagency information sharing by ensuring FedRAMP and CISA are aware of which agencies are using what agency-provided services in the event agencies forget to notify FedRAMP.*
+
+**APO-APR-ATU** Authorization to Use Templates
+
+> Agency Providers SHOULD supply template Authorization to Use packages that can be used by agency customers to populate an Authorization to Use, including a template for the application of Secure Configuration Guidance by the agency customer such as a Customer Responsibility Matrix.
+>
+> *Note: This can be in whatever form the agency determines will best serve its customers, but FedRAMP recommends a traditional control implementation responsibilities matrix for critical controls that shows the separation of responsibilities between the agency provider and the agency customer.*
+
+**APO-APR-CCR** Collaborative Continuous Reporting
+
+> Agency Providers SHOULD supply continuous monitoring reports to all necessary parties, at least quarterly, that summarize the information security continuous monitoring program activities performed during the period since the last report; these reports SHOULD have a risk-based focus on relevant information that agency customers will need to make continuous risk decisions and include copies of critical agency Plans of Action and Milestones that might affect agency customers.
+>
+> *Note: Agency providers should be clear with potential customers if they intend to do this or not - it may not be necessary for some services or agency customers, but in most cases it will ensure a high quality customer experience.*
+
+**APO-APR-TCN** Transformative Change Notifications
+
+> Agency Providers SHOULD notify all necessary parties within 1 month of completing an agency-identified transformative change.
+
+**APO-APR-RIS** Responsible Information Sharing
+
+> Agency Providers SHOULD NOT include sensitive information in their shared authorization materials that would likely enable a threat actor to gain unauthorized access, cause harm, disrupt operations, or otherwise have a negative adverse impact on the agency-provided offering.
+
+**APO-APR-TCW** Transformative Change Warnings
+
+> Agency Providers MAY notify all necessary parties of plans to initiate transformative changes at least 31 days before starting the transformative change, including a summary of any likely security impacts or changes in risk.
+>
+> *Note: For potentially sensitive cloud services, notifying agency customers in advance is absolutely the right thing to do.*
+
+**APO-APR-FRA** FedRAMP Recognized Assessor
+
+> Agency Providers MAY use a FedRAMP Recognized Independent Assessment Service to independently assess the security and privacy decisions made in the authorization of the cloud service offering if the authorizing official determines doing so is efficient and in the best interests of the government; however, independent assessments are NOT required or expected by FedRAMP for FedRAMP Class G Certifications as the authorizing official is entirely responsible for the A-130 process and is already independently reviewed by existing government oversight.
+
+**APO-APR-CCM** Collaborative Continuous Meetings
+
+> Agency Providers MAY host persistent collaborative meetings with agency customers to review significant changes and other security information that agency customers would benefit from discussing synchronously.
+
+**APO-APR-IOR** Ignore Other Rules
+
+> Agency Providers with a Class G FedRAMP Certification MAY ignore all other rules that apply to Providers in the Consolidated Rules for 2026, except for those in the Agency-Provided Offerings ruleset.
+
+# A-130 Class G Pilot RFCs and Notices
+
+FedRAMP publishes formal Requests for Comment (RFCs) during the development of new guidance and strategies. These RFCs include FedRAMP's initial proposals for these updates but are never considered official or finalized guidance. FedRAMP is responsive to public comment and often changes the final outcome significantly based on public comment.
+
+Public Notices (NTCs) are formal notifications about RFC outcomes and other intended FedRAMP actions or updates. Public Notices are intended to ensure stakeholders are clearly aware of critical activities that FedRAMP will take.
+
+The following RFCs and NTCs relate specifically to the **FedRAMP A-130 Class G Pilot** initiative:
+
+| Release Date | Type | Link |
+| --- | --- | --- |
+| 2026-08-06 | RFC | [RFC-0032 Offerings By Government](<https://www.fedramp.gov/rfcs/0032/>) |
+| 2026-11-16 | NTC | [NTC-0018 Updates on the FedRAMP Board and Activities Proposed in RFC-0032, RFC-0033 & RFC-0034](<https://www.fedramp.gov/notices/0018/>) |
+| 2026-11-16 | NTC | [NTC-0019 Outcome of RFC-0032 Offerings By Government & Phase 4 Class G Pilot Announcement](<https://www.fedramp.gov/notices/0019/>) |
