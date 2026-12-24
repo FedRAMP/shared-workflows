@@ -67,6 +67,7 @@ def prepare():
         dest = r.ROOT / site['destination']
         dest.mkdir(parents=True, exist_ok=True)
         (dest / '.zensical-source-sha').unlink(missing_ok=True)
+        (dest / '.zensical-header-sha256').unlink(missing_ok=True)
         (dest / 'release-stale.txt').write_text('Must be removed by import\n')
     base = r.commit('Prepare isolated import test base')
     r.push_branch(base, scope + '/base')
@@ -104,11 +105,12 @@ def verify(phase):
         state['environments'].update({phase + '/' + k: v for k, v in environments.items()})
     state.update(pr_number=pr['number'], pr_head=pr['head']['sha'], test_pr_url=pr['html_url'])
     if phase == 'create':
-        marker = sites[0]['destination'] + '/.zensical-source-sha'
+        # Exercise a header-only change while the pending source commits still match.
+        marker = sites[0]['destination'] + '/.zensical-header-sha256'
         content = r.repo_api(f'contents/{marker}?ref={pr["head"]["sha"]}')
         r.repo_api('contents/' + marker, method='PUT', data={
             'message': 'Exercise pending import refresh', 'branch': scope + '/import',
-            'sha': content['sha'], 'content': base64.b64encode(('0' * 40 + '\n').encode()).decode()})
+            'sha': content['sha'], 'content': base64.b64encode(('0' * 64 + '\n').encode()).decode()})
     record = {'id': int(run_id), 'phase': phase, 'conclusion': 'success',
               'url': f'https://github.com/{r.REPOSITORY}/actions/runs/{run_id}'}
     state['runs'].append(record)

@@ -46,13 +46,14 @@ class ImportTests(unittest.TestCase):
             dest.mkdir(parents=True)
             (dest / 'stale.html').write_text('old')
             (dest / '.zensical-source-sha').write_text(previous)
+            (dest / '.zensical-header-sha256').write_text(m.HEADER_SHA256)
         os.environ['SITES'] = json.dumps(sites)
         return sites
 
     def outputs(self):
         return dict(line.split('=', 1) for line in (self.root / 'outputs').read_text().splitlines())
 
-    def fake_run(self, pending=False, failure=False):
+    def fake_run(self, pending=False, failure=False, pending_header=m.HEADER_SHA256):
         def invoke(*args, **kwargs):
             if args[:2] == ('git', 'ls-remote'):
                 return subprocess.CompletedProcess(args, int(failure), SHA + '\trefs/heads/main\n', '')
@@ -61,7 +62,7 @@ class ImportTests(unittest.TestCase):
             elif args[:3] == ('gh', 'pr', 'list'):
                 output = json.dumps([{'headRefOid': OLD, 'url': 'https://example.test/pr'}] if pending else [])
             elif args[:2] == ('gh', 'api'):
-                output = SHA
+                output = pending_header if '.zensical-header-sha256?' in args[2] else SHA
             else:
                 raise AssertionError(args)
             return subprocess.CompletedProcess(args, 0, output, '')
@@ -81,6 +82,32 @@ class ImportTests(unittest.TestCase):
         with patch.object(m, 'run', side_effect=self.fake_run()):
             m.discover()
         self.assertEqual(self.outputs()['changed'], 'false')
+
+    def test_first_header_rollout_and_changed_header_rebuild_unchanged_sites(self):
+        sites = self.sites(previous=SHA)
+        Path('static/join/.zensical-header-sha256').unlink()
+        Path('static/phase4/.zensical-header-sha256').write_text('0' * 64)
+        with patch.object(m, 'run', side_effect=self.fake_run()):
+            m.discover()
+        matrix = json.loads(self.outputs()['matrix'])['include']
+        self.assertEqual([s['id'] for s in matrix], [s['id'] for s in sites])
+
+    def test_header_change_refreshes_stale_pending_pr_then_skips_matching_pr(self):
+        self.sites(previous=SHA)
+        Path('static/phase4/.zensical-header-sha256').write_text('0' * 64)
+        with patch.object(m, 'run', side_effect=self.fake_run(pending=True, pending_header='0' * 64)):
+            m.discover()
+        self.assertEqual(self.outputs()['paths'], 'static/phase4')
+        with patch.object(m, 'run', side_effect=self.fake_run(pending=True)):
+            m.discover()
+        self.assertEqual(self.outputs()['changed'], 'false')
+
+    def test_site_change_still_builds_only_that_site(self):
+        self.sites(previous=SHA)
+        Path('static/join/.zensical-source-sha').write_text(OLD)
+        with patch.object(m, 'run', side_effect=self.fake_run()):
+            m.discover()
+        self.assertEqual(self.outputs()['paths'], 'static/join')
 
     def test_lookup_failure_emits_no_build_matrix(self):
         self.sites()
@@ -130,13 +157,14 @@ class ImportTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             m.destination_path('static/link/child')
 
-    def make_artifacts(self, sites, broken=None):
+    def make_artifacts(self, sites, broken=None, extra_files=None):
         for site in sites:
             site['sha'] = SHA
             dest = self.runner / 'site-artifacts' / ('import-' + site['id'])
             dest.mkdir(parents=True)
             with tarfile.open(dest / 'site.tar.gz', 'w:gz') as archive:
                 files = {'.hidden': b'hidden', 'tool.sh': b'#!/bin/sh\n'}
+                files.update(extra_files or {})
                 if broken != site['id']:
                     files['index.html'] = b'new HTML'
                 for name, value in files.items():
@@ -162,6 +190,38 @@ class ImportTests(unittest.TestCase):
             self.assertEqual((dest / '.hidden').read_text(), 'hidden')
             self.assertTrue((dest / 'tool.sh').stat().st_mode & 0o100)
             self.assertEqual(m.marker(dest), SHA)
+            self.assertEqual(m.marker(dest, m.HEADER_MARKER), m.HEADER_SHA256)
+
+    def test_header_only_collection_records_change_without_cloning_sources(self):
+        sites = self.sites(previous=SHA)
+        Path('static/join/.zensical-header-sha256').unlink()
+        self.make_artifacts(sites[:1])
+        with patch.object(m, 'run', side_effect=AssertionError('unexpected Git operation')):
+            m.collect()
+        body = (self.runner / 'import-pr.md').read_text()
+        self.assertIn('Shared header update only', body)
+        self.assertIn(m.HEADER_SHA256, body)
+        self.assertEqual(m.marker('static/join', m.HEADER_MARKER), m.HEADER_SHA256)
+
+    def test_site_archive_cannot_supply_its_own_header_marker(self):
+        sites = self.sites()
+        self.make_artifacts(sites, extra_files={m.HEADER_MARKER: b'stale'})
+        with self.assertRaisesRegex(ValueError, 'import marker'):
+            m.collect()
+        self.assertEqual(m.marker('static/join'), OLD)
+
+    def test_apply_checks_all_header_markers_before_replacing_any_site(self):
+        sites = self.sites()
+        self.make_artifacts(sites)
+        with patch.object(m, 'commit_notes', return_value=''):
+            m.collect()
+        collected = self.runner / 'collected'
+        collected.mkdir()
+        (self.runner / 'collected-sites.tar.gz').rename(collected / 'collected-sites.tar.gz')
+        Path('static/join/keep.html').write_text('untouched')
+        with patch.object(m, 'HEADER_SHA256', '0' * 64), self.assertRaisesRegex(ValueError, m.HEADER_MARKER):
+            m.apply()
+        self.assertTrue(Path('static/join/keep.html').exists())
 
     def test_bad_second_archive_prevents_all_replacements(self):
         sites = self.sites()

@@ -19,6 +19,24 @@ Clean up any old actions if appropriate, as well as any leftover `requirements.i
 > Note: If it's 2026 or another site with enrichment, uncomment and configure the
 > relevant parts of the action!
 
+## Shared FedRAMP.gov navigation
+
+Edit [the shared header](zensical/overrides/partials/header.html) here to update the
+menu for every site. It includes the logo, links, styles, and menu behavior.
+When updating Zensical, compare the local title bar section with the upstream
+`zensical_ui/templates/partials/header.html`. We omit the duplicate logo link.
+
+The common builder copies this file from the checked-out workflow commit to
+`overrides/partials/header.html` before running either the standard build or a
+site's custom script. Both Pages builds and production imports verify that
+`html/index.html` contains the menu. Sites should set `custom_dir = "overrides"`
+under `[project.theme]`, keep their customizations in `overrides/main.html`,
+and remove the old return link from `nav`. The copy exists only on the runner.
+
+Release the header change through the usual `v1` process. Pages sites pick it up
+on their next publish. Run the fedramp.gov import to refresh production sites
+even when their own repositories have no new commits.
+
 ## Importing multiple sites into fedramp.gov
 
 `build-zensical-artifact.yml` contains the common build environment and requests
@@ -39,9 +57,11 @@ for change discovery, artifact collection, and applying built sites. It checks
 out this helper from the same shared-workflows release; callers do not need to
 copy the script into their repositories.
 
-The importer resolves each source repository's `main` commit and compares it
-with the destination's `.zensical-source-sha`. Changed sites build independently;
-all builds and artifacts must succeed before one draft PR can be prepared.
+The importer compares each resolved source commit with `.zensical-source-sha`
+and the SHA-256 of the shared header with `.zensical-header-sha256` in each
+destination. A missing or different marker triggers a build. The first import
+after rollout will therefore rebuild all sites. All builds and artifacts must
+succeed before one draft PR can be prepared.
 Imports preserve source URLs. Existing Pages callers retain their preview-domain
 rewrite and deployment defaults.
 
@@ -96,7 +116,7 @@ jobs:
   create an import PR targeting `main` or `develop`.
 - `base-branch` defaults to `develop`; `import-branch` defaults to
   `automation/zensical-sites`. A PR-mode run skips builds if the existing open
-  import PR already has all desired source markers. Build-only runs do not skip
+  import PR already has all desired source and header markers. Build-only runs do not skip
   based on pending PRs.
 - `artifact-prefix` defaults to an empty string, preserving existing artifact names.
   Tests set distinct prefixes for each phase and attempt so repeated importer calls
@@ -111,8 +131,8 @@ jobs:
 - A base branch that advances during builds causes PR preparation to fail;
   rerun against the latest base. Imported files are staged only within changed
   destinations. PRs remain drafts and require manual review and merge.
-- Changes to build tooling alone do not trigger imports when source SHAs are
-  unchanged. The 2026 build script also syncs upstream rules, so its source
+- Changes to other build tooling alone do not trigger imports when both markers
+  match. The 2026 build script also syncs upstream rules, so its source
   marker identifies the site commit, not every dependency input.
 
 ### Build-only interface
@@ -182,12 +202,11 @@ so all jobs appear within the same run. The internal pipeline's manual dispatch
 is reserved for release-controller inputs.
 
 Every manual full test deliberately builds all four sites even if no downstream
-SHA has changed. It removes source markers only from the isolated test base, then
+SHA has changed. It removes both markers only from the isolated test base, then
 runs four import builds and four preview builds. The refresh test invalidates a
-pending marker to trigger four more import builds and update the same PR. Normal
-imports skip unchanged sources; the final test verifies that behavior by expecting
+pending header checksum to trigger four more import builds and update the same PR.
+The final test verifies that matching source and header markers result in
 zero builds and no PR changes. The run summary explains this deliberate test behavior.
-Production import behavior is unchanged.
 
 The full suite is one workflow graph with native jobs:
 
@@ -265,11 +284,11 @@ is needed to start the single candidate test pipeline.
    template, and uses the same entry points as both root caller templates. Static
    checks keep those entry points aligned. No test call follows the current `v1`.
 4. Builds all four sites through the actual importer, creates a draft PR in this
-   repository, and verifies its source markers, HTML, notes, changed-path scope,
+   repository, and verifies its source and header markers, HTML, notes, changed-path scope,
    and deletion of deliberately stale output. It separately builds all four
    sites through the Pages wrapper with preview URLs and `deploy: false`, then
    downloads and verifies the real Pages artifacts and canonical URLs.
-5. Corrupts a pending marker on the disposable PR branch, runs the importer again,
+5. Corrupts a header marker on the disposable PR branch, runs the importer again,
    and verifies that it refreshes the **same PR**. The final import phase verifies that an
    unchanged pending import produces no artifacts and does not modify that PR.
 6. Closes the draft PR without merging and deletes this attempt's test branches.

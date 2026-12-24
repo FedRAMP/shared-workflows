@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Import orchestration only; builds run in build-zensical-artifact.yml."""
+import hashlib
 import json
 import os
 from pathlib import Path, PurePosixPath
@@ -11,6 +12,11 @@ import tarfile
 from urllib.parse import quote
 
 SHA = re.compile(r"[0-9a-f]{40}")
+SOURCE_MARKER = '.zensical-source-sha'
+HEADER_MARKER = '.zensical-header-sha256'
+# The builder and all import jobs check out the same shared workflow commit.
+HEADER = Path(__file__).resolve().parents[1] / 'zensical/overrides/partials/header.html'
+HEADER_SHA256 = hashlib.sha256(HEADER.read_bytes()).hexdigest()
 
 
 def run(*args, check=True):
@@ -86,9 +92,24 @@ def sites_from_json(raw):
     return sites
 
 
-def marker(destination):
-    path = Path(destination) / '.zensical-source-sha'
+def expected_markers(site):
+    return {SOURCE_MARKER: site['sha'], HEADER_MARKER: HEADER_SHA256}
+
+
+def marker(destination, name=SOURCE_MARKER):
+    path = Path(destination) / name
     return path.read_text().strip() if path.is_file() and not path.is_symlink() else ''
+
+
+def pending_matches(repository, head, sites):
+    for site in sites:
+        for name, expected in expected_markers(site).items():
+            endpoint = (f"repos/{repository}/contents/{site['destination']}/"
+                        f"{name}?ref={quote(head, safe='')}")
+            pending = run('gh', 'api', endpoint, '-H', 'Accept: application/vnd.github.raw+json', check=False)
+            if pending.returncode or pending.stdout.strip() != expected:
+                return False
+    return True
 
 
 def validate_pr_scope(repository):
@@ -129,8 +150,10 @@ def discover():
                 continue
         site['sha'] = sha
         previous = marker(site['destination'])
-        summary(f"{site['repository']}: {previous or 'not imported'} → {sha}")
-        if previous != sha:
+        header_changed = marker(site['destination'], HEADER_MARKER) != HEADER_SHA256
+        summary(f"{site['repository']}: {previous or 'not imported'} → {sha}" +
+                (' (shared header changed)' if header_changed else ''))
+        if previous != sha or header_changed:
             changed.append(site)
     if failures:
         raise RuntimeError('Source lookup failed; no imports: ' + ', '.join(failures))
@@ -138,19 +161,11 @@ def discover():
         prs = json.loads(run('gh', 'pr', 'list', '--repo', repository,
                              '--base', os.environ['BASE_BRANCH'], '--head', os.environ['IMPORT_BRANCH'],
                              '--state', 'open', '--json', 'headRefOid,url').stdout)
-        if prs:
-            matches = True
-            for site in sites:
-                endpoint = (f"repos/{repository}/contents/{site['destination']}/"
-                            f".zensical-source-sha?ref={quote(prs[0]['headRefOid'], safe='')}")
-                pending = run('gh', 'api', endpoint, '-H', 'Accept: application/vnd.github.raw+json', check=False)
-                if pending.returncode or pending.stdout.strip() != site['sha']:
-                    matches = False
-            if matches:
-                summary('Already awaiting review: ' + prs[0]['url'])
-                changed = []
+        if prs and pending_matches(repository, prs[0]['headRefOid'], sites):
+            summary('Already awaiting review: ' + prs[0]['url'])
+            changed = []
     if not changed:
-        summary('No new source commits to import.')
+        summary('No outstanding source or shared header changes to import.')
     elif not create_pr:
         summary('Build-only run: archives will be retained; no branch or PR will be written.')
     outputs = {'changed': str(bool(changed)).lower(),
@@ -184,6 +199,8 @@ def replace(source, destination):
 
 
 def commit_notes(site, previous, temp):
+    if previous == site['sha']:
+        return '  - Shared header update only. Site source unchanged.\n'
     source = temp / ('source-' + site['id'])
     run('git', 'clone', '--no-checkout', f"https://github.com/{site['repository']}.git", str(source))
     sha = site['sha']
@@ -216,17 +233,19 @@ def collect():
     temp = Path(os.environ['RUNNER_TEMP'])
     staged = temp / 'verified-sites'
     staged.mkdir()
-    body = ['Built the following upstream main commits:\n\n']
+    body = [f'Shared FedRAMP header SHA-256: `{HEADER_SHA256}`\n\n',
+            'Built the following upstream main commits:\n\n']
     # Validate ALL archives and prepare the review body before touching static/.
     for site in sites:
         artifact = temp / 'site-artifacts' / (os.environ.get('ARTIFACT_PREFIX', '') + 'import-' + site['id'])
         output = staged / site['id']
         unpack(artifact / 'site.tar.gz', output)
         verify_output(output)
-        old_marker = output / '.zensical-source-sha'
-        if old_marker.exists() or old_marker.is_symlink():
-            raise ValueError('Build output must not contain a source marker')
-        old_marker.write_text(site['sha'] + '\n')
+        for name, value in expected_markers(site).items():
+            path = output / name
+            if path.exists() or path.is_symlink():
+                raise ValueError(f'Build output must not contain an import marker: {name}')
+            path.write_text(value + '\n')
         body.append(f"- [{site['repository']} @ {site['sha']}](https://github.com/{site['repository']}/commit/{site['sha']}) → {site['destination']}\n")
         body.append(commit_notes(site, marker(site['destination']), temp))
         versions = (artifact / 'build-info.txt').read_text().strip().replace('\n', '; ')
@@ -250,8 +269,9 @@ def apply():
     for site in sites:
         output = staged / site['destination']
         verify_output(output)
-        if marker(output) != site['sha']:
-            raise ValueError('Collected source marker does not match resolved SHA')
+        for name, value in expected_markers(site).items():
+            if marker(output, name) != value:
+                raise ValueError(f'Collected import marker does not match: {name}')
     for site in sites:
         replace(staged / site['destination'], Path(site['destination']))
 

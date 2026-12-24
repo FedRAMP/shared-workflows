@@ -33,7 +33,7 @@ BUILD_POLICY = (
     'source SHAs have not changed. The isolated test base has no source markers, '
     'so the initial phase builds every import and preview. The refresh phase '
     'deliberately invalidates a pending marker to exercise rebuilding and PR updates. '
-    'Normal imports skip unchanged sources; the final phase verifies that behavior '
+    'Normal imports skip unchanged sources when the header also matches. The final phase verifies that behavior '
     'by expecting no builds and no PR changes.'
 )
 
@@ -225,10 +225,13 @@ def verify_pr(namespace, sites, expected_number=None):
     paths = git('diff', '--name-only', pr['base']['sha'], head).splitlines()
     if not paths or any(not any(p.startswith(s['destination'] + '/') for s in sites) for p in paths):
         raise RuntimeError('Import PR changed files outside expected destinations')
+    header_sha = hashlib.sha256((ROOT / 'zensical/overrides/partials/header.html').read_bytes()).hexdigest()
     for site in sites:
         dest = site['destination']
         if git('show', f'{head}:{dest}/.zensical-source-sha') != site['sha']:
             raise RuntimeError('PR has incorrect source marker')
+        if git('show', f'{head}:{dest}/.zensical-header-sha256') != header_sha:
+            raise RuntimeError('PR has incorrect shared header marker')
         if not git('show', f'{head}:{dest}/index.html'):
             raise RuntimeError('PR is missing generated HTML')
         if git('ls-tree', head, dest + '/release-stale.txt'):

@@ -28,7 +28,7 @@ class ReleaseFlowTests(unittest.TestCase):
         self.work = self.folder / 'work'
         self.work.mkdir()
         self.remote = self.folder / 'origin.git'
-        for name in ('.github', 'release-management', 'import-zensical-sites'):
+        for name in ('.github', 'release-management', 'import-zensical-sites', 'zensical'):
             shutil.copytree(ROOT / name, self.work / name, ignore=shutil.ignore_patterns('__pycache__'))
         for name in ('requirements.txt', '.gitignore', 'import-zensical-sites.yml', 'zensical-to-preview.yml'):
             shutil.copy(ROOT / name, self.work / name)
@@ -230,6 +230,7 @@ class ReleaseFlowTests(unittest.TestCase):
             destination = self.work / site['destination']
             destination.mkdir(parents=True, exist_ok=True)
             (destination / '.zensical-source-sha').write_text(site['sha'] + '\n')
+            (destination / '.zensical-header-sha256').write_text('b' * 64 + '\n')
         real_run('git', 'add', 'static')
         real_run('git', 'commit', '-m', 'Record already imported source SHAs')
         self.source = real_run('git', 'rev-parse', 'HEAD').stdout.strip()
@@ -240,6 +241,9 @@ class ReleaseFlowTests(unittest.TestCase):
             marker = site['destination'] + '/.zensical-source-sha'
             self.assertEqual(real_run('git', 'ls-tree', base, marker).stdout, '')
             self.assertEqual(real_run('git', 'show', self.source + ':' + marker).stdout.strip(), site['sha'])
+            header_marker = site['destination'] + '/.zensical-header-sha256'
+            self.assertEqual(real_run('git', 'ls-tree', base, header_marker).stdout, '')
+            self.assertEqual(real_run('git', 'show', self.source + ':' + header_marker).stdout.strip(), 'b' * 64)
         summary = (self.folder / 'summary').read_text()
         self.assertIn('even when their source SHAs have not changed', summary)
         self.assertIn('12 builds', summary)

@@ -90,6 +90,11 @@ jobs:
         run: |
           sed -i '/^[[:space:]]*site_url[[:space:]]*=/s|www\.fedramp\.gov|preview.fedramp.gov|g' zensical.toml
 
+      - name: Install Shared FedRAMP Navigation
+        run: |
+          mkdir -p overrides/partials
+          cp .shared-workflows/zensical/overrides/partials/header.html overrides/partials/header.html
+
       - name: Build Zensical Site
         env:
           BUILD_SCRIPT: ${{ inputs.build-script }}
@@ -101,7 +106,12 @@ jobs:
           fi
 
       - name: Verify Built Site
-        run: test -s html/index.html
+        run: |
+          test -s html/index.html
+          if ! grep -Fq '<nav class="fedramp-nav"' html/index.html; then
+            echo '::error::Shared FedRAMP navigation is missing from html/index.html. Check the Zensical overrides.'
+            exit 1
+          fi
 
       - name: Package Site Archive
         if: inputs.artifact-mode == 'archive'

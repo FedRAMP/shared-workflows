@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / 'release-management'))
 import pipeline
 import release
-from common import yaml_read
+from common import run, yaml_read
 
 
 class PipelineTests(unittest.TestCase):
@@ -33,6 +33,25 @@ class PipelineTests(unittest.TestCase):
         self.state = {'namespace': 'release-tests/123-1', 'release_sha': 'a' * 40,
                       'pipeline_run_id': '123', 'pipeline_run_attempt': '1',
                       'sites': [], 'urls': {}, 'runs': [], 'environments': {}}
+
+    def test_builder_installs_shared_header_before_build_and_checks_output(self):
+        workflow = yaml_read(ROOT / '.github/workflows/build-zensical-artifact.yml')
+        steps = {s['name']: s['run'] for s in workflow['jobs']['build']['steps'] if 'run' in s}
+        install = 'Install Shared FedRAMP Navigation'
+        verify = 'Verify Built Site'
+        self.assertLess(list(steps).index(install), list(steps).index('Build Zensical Site'))
+        self.assertLess(list(steps).index('Build Zensical Site'), list(steps).index(verify))
+
+        (self.folder / '.shared-workflows').symlink_to(ROOT, target_is_directory=True)
+        run('bash', '-ec', steps[install], cwd=self.folder)
+        header = self.folder / 'overrides/partials/header.html'
+        self.assertEqual(header.read_bytes(), (ROOT / 'zensical/overrides/partials/header.html').read_bytes())
+        index = self.folder / 'html/index.html'
+        index.parent.mkdir()
+        index.write_text('<main>No navigation</main>')
+        self.assertNotEqual(run('bash', '-ec', steps[verify], cwd=self.folder, check=False).returncode, 0)
+        index.write_text('<nav class="fedramp-nav" aria-label="FedRAMP.gov"></nav>')
+        run('bash', '-ec', steps[verify], cwd=self.folder)
 
     def test_scope_rejects_arbitrary_main_callers_and_other_repositories(self):
         self.assertEqual(pipeline.namespace(), 'release-tests/123-1')
