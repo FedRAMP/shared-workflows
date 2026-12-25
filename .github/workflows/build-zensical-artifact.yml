@@ -51,14 +51,14 @@ jobs:
         run: |
           case "$MODE" in pages|archive) ;; *) echo "::error::Invalid artifact-mode"; exit 1 ;; esac
       - name: Checkout Repository Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           repository: ${{ inputs.source-repository || github.repository }}
           ref: ${{ inputs.source-ref }}
           submodules: ${{ inputs.submodules && 'recursive' || 'false' }}
           persist-credentials: false
       - name: Checkout Shared Tools
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           repository: ${{ job.workflow_repository }}
           ref: ${{ job.workflow_sha }}
@@ -128,7 +128,7 @@ jobs:
           } > "$RUNNER_TEMP/site-artifact/build-info.txt"
 
       - name: Upload Site Archives
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: inputs.artifact-mode == 'archive'
         with:
           name: ${{ inputs.artifact-name }}
@@ -137,7 +137,7 @@ jobs:
           retention-days: 7
 
       - name: Upload Pages Artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         if: inputs.artifact-mode == 'pages'
         with:
           name: ${{ inputs.artifact-name == 'site-archive' && 'github-pages' || inputs.artifact-name }}

@@ -191,8 +191,9 @@ artifacts without deployment, and **Import** prepares site changes in a draft PR
 The shared Pages workflow supports disabling deployment, as the test harness does.
 
 There are two levels of validation. `local-ci.yml` runs on pull requests targeting
-`main` and pushes to `main`. It performs actionlint, workflow-interface and
-permission checks, Python/shell syntax checks, and offline importer/release tests.
+`main` and pushes to `main`. It checks [action pins](#external-action-pinning),
+workflow interfaces, permissions, and Python and shell syntax. It also runs
+actionlint and the offline importer and release tests.
 It does not build sites, create PRs, deploy Pages, or change tags. The tests in
 `release-management/tests/` are part of CI, not the production import path.
 Each quick-check run writes a summary explaining the setup, workflow/script
@@ -357,6 +358,30 @@ intact. Consumers pinned to a version or SHA keep their original implementation.
 Consumers using `@v1` pick up a promotion or rollback on their next fresh workflow
 run. Moving a tag does not itself run workflows in consuming repositories.
 
+### External action pinning
+
+**Pin every external GitHub Action and external reusable workflow to a full
+40-character commit SHA.** Include the exact release tag in a comment so
+reviewers can identify the version.
+
+```yaml
+- uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+```
+
+When adding or upgrading an action, verify the release tag's commit in the
+upstream repository. Update the SHA and version comment together everywhere
+the action is used, then run the [local quick checks](#local-quick-checks).
+Quick CI checks `uses` references in workflow jobs, steps, and composite actions
+across both `.yml` and `.yaml` files. A `docker://` step requires a SHA-256
+image digest. CI reports each unpinned reference with its file and job or step,
+then fails the check. Reviewers must verify that the SHA matches the release.
+
+**Keep the shared workflow callers on `@v1`.** The root-level templates
+[`import-zensical-sites.yml`](import-zensical-sites.yml) and
+[`zensical-to-preview.yml`](zensical-to-preview.yml) intentionally follow
+`FedRAMP/shared-workflows` releases and rollbacks. Within this repository,
+use relative `./` paths for local actions and reusable workflows.
+
 ### Workflow tool versions
 
 All jobs that run Python use this repository's [`.python-version`](.python-version).
@@ -371,8 +396,8 @@ uv pip compile requirements.in --python-version "$(cat .python-version)" \
 
 ### Local quick checks
 
-GitHub jobs explicitly use `ubuntu-26.04`. Artifact transfers use
-`actions/upload-artifact@v5` and `actions/download-artifact@v6` (Node.js 24).
+GitHub jobs explicitly use `ubuntu-26.04`. Artifact transfers use the Node.js 24
+releases of `actions/upload-artifact` (v7.0.2) and `actions/download-artifact` (v8.0.2).
 Run the full integration workflow on GitHub to verify the runner image and builds;
 local checks do not execute that image.
 

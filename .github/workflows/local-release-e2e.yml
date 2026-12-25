@@ -45,7 +45,7 @@ jobs:
       branch: ${{ steps.prepare.outputs.branch }}
     steps:
       - name: Checkout Candidate Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.sha }}
           fetch-depth: 0
@@ -59,7 +59,7 @@ jobs:
           URLS: ${{ inputs.urls }}
         run: python3 release-management/pipeline.py prepare
       - name: Save Prepared State
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-prepare
           path: ${{ runner.temp }}/release-evidence/state.json
@@ -115,7 +115,7 @@ jobs:
       actions: read
     steps:
       - name: Checkout Candidate Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.sha }}
           fetch-depth: 0
@@ -124,7 +124,7 @@ jobs:
         with:
           python-version-file: .python-version
       - name: Restore Pipeline State
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-prepare
           path: ${{ runner.temp }}/release-evidence
@@ -134,7 +134,7 @@ jobs:
           IMPORT_CHANGED: ${{ needs.import.outputs.changed }}
         run: python3 release-management/pipeline.py create
       - name: Save Verified State
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-create
           path: ${{ runner.temp }}/release-evidence/state.json
@@ -167,7 +167,7 @@ jobs:
       actions: read
     steps:
       - name: Checkout Candidate Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.sha }}
           fetch-depth: 0
@@ -176,7 +176,7 @@ jobs:
         with:
           python-version-file: .python-version
       - name: Restore Pipeline State
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-create
           path: ${{ runner.temp }}/release-evidence
@@ -186,7 +186,7 @@ jobs:
           IMPORT_CHANGED: ${{ needs.refresh.outputs.changed }}
         run: python3 release-management/pipeline.py refresh
       - name: Save Verified State
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-refresh
           path: ${{ runner.temp }}/release-evidence/state.json
@@ -219,7 +219,7 @@ jobs:
       actions: read
     steps:
       - name: Checkout Candidate Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.sha }}
           fetch-depth: 0
@@ -228,7 +228,7 @@ jobs:
         with:
           python-version-file: .python-version
       - name: Restore Pipeline State
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-refresh
           path: ${{ runner.temp }}/release-evidence
@@ -238,7 +238,7 @@ jobs:
           IMPORT_CHANGED: ${{ needs.skip.outputs.changed }}
         run: python3 release-management/pipeline.py skip
       - name: Save Verified State
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-skip
           path: ${{ runner.temp }}/release-evidence/state.json
@@ -256,7 +256,7 @@ jobs:
       pull-requests: write
     steps:
       - name: Checkout Candidate Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
@@ -284,7 +284,7 @@ jobs:
           printf '## Pipeline outcome\n\nVerification: %s\n\nCleanup: %s\n' "$CHECK_RESULT" "$CLEANUP_RESULT" >> "$GITHUB_STEP_SUMMARY"
           test "$CHECK_RESULT" = success && test "$CLEANUP_RESULT" = success
       - name: Checkout Candidate Sources
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
         with:
           ref: ${{ github.sha }}
           persist-credentials: false
@@ -293,7 +293,7 @@ jobs:
         with:
           python-version-file: .python-version
       - name: Restore Verified State
-        uses: actions/download-artifact@v6
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-skip
           path: ${{ runner.temp }}/release-evidence
@@ -303,7 +303,7 @@ jobs:
           CLEANUP_RESULT: ${{ needs.cleanup.result }}
         run: python3 release-management/pipeline.py finish
       - name: Save Test Evidence
-        uses: actions/upload-artifact@v5
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: pipeline-${{ github.run_attempt }}-result
           path: ${{ runner.temp }}/release-evidence/test-manifest.json
